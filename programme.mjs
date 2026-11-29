@@ -125,8 +125,8 @@ export const FAQ = [
   {
     q: { fr: 'Comment lancer le programme dans mon village ?', en: 'How can I start the programme in my village?' },
     r: {
-      fr: 'Il faut une association locale (ou quelques habitants prêts à en créer une), des archives consultables en ligne, quelques bénévoles curieux, un ordinateur et un abonnement d’IA. Nous apportons la méthode de lecture et de vérification, les outils, le modèle de site bilingue et le retour d’expérience de Chaumeré. Écrivez-nous depuis la section « Lancer votre village ».',
-      en: 'You need a local association (or a few residents ready to start one), archives available online, a few curious volunteers, a computer and an AI subscription. We provide the reading and checking method, the tools, the bilingual website template and the experience of Chaumeré. Write to us from the “Start your village” section.',
+      fr: 'Il faut une association locale (ou quelques habitants prêts à en créer une), des archives consultables en ligne, quelques bénévoles curieux, un ordinateur et un abonnement d’IA. Nous apportons la méthode de lecture et de vérification, les outils, le modèle de site bilingue et le retour d’expérience de Chaumeré. Écrivez-nous depuis le bloc « Et votre village ? », en bas de l’accueil.',
+      en: 'You need a local association (or a few residents ready to start one), archives available online, a few curious volunteers, a computer and an AI subscription. We provide the reading and checking method, the tools, the bilingual website template and the experience of Chaumeré. Write to us from the “What about your village?” block at the bottom of the home page.',
     },
   },
   {

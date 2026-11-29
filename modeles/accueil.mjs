@@ -1,14 +1,8 @@
-// Page d'accueil du programme : presentation, methode, liste des villages, lancer son village, soutenir.
+// Page d'accueil. But n°1 : financer l'association du village pilote (l'A3PC) ; chaque section mene au don ou au contact.
+// La duplication a d'autres villages n'est qu'un argument secondaire, en bas de page.
 import { PROGRAMME, SEO, FAQ, REPERES } from '../programme.mjs';
-import { t, tx, bloc, attr, page, sectionFaq, donneesFaq, sectionMethode, MONOGRAMME, nomOrne, racineDe, lien } from './commun.mjs';
+import { t, tx, bloc, attr, page, sectionFaq, donneesFaq, sectionMethode, MONOGRAMME, nomOrne, racineDe, lien, villagePilote, lienDon, boutonHautDon } from './commun.mjs';
 
-// Ce qu'il faut pour lancer un village, et ce que le programme apporte.
-const IL_FAUT = [
-  { fr: 'Une association locale (ou quelques habitants prêts à en créer une)', en: 'A local association (or a few residents ready to start one)' },
-  { fr: 'Des archives du village consultables en ligne (registres, recensements, cadastre…)', en: 'Village archives available online (registers, censuses, land surveys…)' },
-  { fr: 'Quelques bénévoles curieux, même sans connaissance en écriture ancienne', en: 'A few curious volunteers, no knowledge of old handwriting needed' },
-  { fr: 'Un ordinateur et un abonnement d’IA', en: 'A computer and an AI subscription' },
-];
 // « Le plus ancien registre de X date de 1602 : avant Jamestown (1607), le Mayflower (1620) et Harvard (1636). »
 // Seuls les reperes posterieurs au premier registre sont cites ; rien si le village n'en a aucun.
 function phraseAnciennete(v) {
@@ -24,39 +18,35 @@ function phraseAnciennete(v) {
   };
 }
 
-const ON_APPORTE = (pilote) => [
-  { fr: 'La méthode de lecture et de vérification, testée sur le village pilote', en: 'The reading and checking method, tested in the pilot village' },
-  { fr: 'Des outils, comme ThotSync, développé par l’A3PC pour télécharger les archives en ligne d’Ille-et-Vilaine : gratuit pour tous les adhérents, où qu’ils vivent (tant que le site des archives ne change pas d’interface)', en: 'Tools, such as ThotSync, developed by A3PC to download the online archives of Ille-et-Vilaine: free for all members, wherever they live (as long as the archives website keeps its interface)' },
-  { fr: 'Ce modèle de site bilingue, prêt à remplir pour votre village', en: 'This bilingual website template, ready to fill in for your village' },
-  { fr: `Le retour d’expérience de ${pilote.nom} : ce qui marche, ce qui coince`, en: `The ${pilote.nom} experience: what works, what doesn’t` },
-];
-
 export function pageAccueil(villages) {
   const racine = racineDe(0);
   const p = PROGRAMME.porteur;
-  // Le village pilote illustre l'accueil : celui marque « pilote: true », sinon le premier.
-  const pilote = villages.find((v) => v.pilote) ?? villages[0];
+  const pilote = villagePilote(villages);
+  const a = pilote.association;
   const L = lien(racine);
+  const don = lienDon(racine, pilote);
   const anciennete = phraseAnciennete(pilote);
+  const boutonDonner = (classe = 'bouton-or') => `<a href="${don}" class="bouton ${classe}">${t({ fr: `Donner à l’${a.sigle}`, en: `Donate to ${a.sigle}` })} →</a>`;
+  const boutonPartenariat = (classe) => `<a class="bouton ${classe} courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : partenariat / partnership">${t({ fr: 'Proposer un partenariat', en: 'Discuss a partnership or a grant' })}</a>`;
 
   const contenu = `
 <!-- ============ EN-TETE ============ -->
 <section class="heros heros-programme" style="background-image: linear-gradient(180deg, rgba(15,29,48,.72) 0%, rgba(15,29,48,.85) 60%, rgba(15,29,48,.98) 100%), url('${racine}images/${pilote.slug}/${pilote.recit.figure.src}')">
   <div class="conteneur">
-    <span class="dates">${t({ fr: 'Un programme pour la mémoire des villages', en: 'Four centuries of European village archives' })}</span>
+    <span class="dates">${t({ fr: `${pilote.lieu.fr} · registres depuis ${pilote.premierRegistre ?? pilote.periode}`, en: `Four centuries of European village archives` })}</span>
     <h1 class="titre-programme">${nomOrne()}</h1>
     ${bloc('p', PROGRAMME.accroche, 'sous-titre')}
     ${bloc('p', {
-      fr: 'Dans des milliers de villages, quatre siècles de vies dorment dans des registres numérisés que presque personne ne sait plus lire. Nomina Memoria associe l’intelligence artificielle et des bénévoles pour les déchiffrer, les vérifier et les partager, village par village.',
-      en: 'Across Europe, four centuries of ordinary lives lie in parish registers written in quill and ink, some older than the Mayflower. They have been digitised, yet almost no one can read them anymore. Nomina Memoria combines artificial intelligence and volunteers to decipher, verify and publish them, so that researchers and descendants can finally use them.',
+      fr: `Quatre siècles de vies dorment dans les registres de ${pilote.nom}, écrits à la plume, que presque personne ne sait plus lire. L’${a.sigle}, une association de bénévoles, les déchiffre avec l’intelligence artificielle, les vérifie et les publie gratuitement. Pour aller plus loin, elle a besoin de vous.`,
+      en: `Across Europe, four centuries of ordinary lives lie in parish registers written in quill and ink, some older than the Mayflower. In ${pilote.nom}, France, ${a.sigle}, a volunteer association, is reading them again with artificial intelligence, checking them and publishing them free of charge. To go further, it needs your support.`,
     }, 'accroche')}
     <div class="actions">
-      <a href="${L}${pilote.slug}/" class="bouton bouton-or">${t({ fr: `Découvrir le village pilote : ${pilote.nom}`, en: `Discover the pilot village: ${pilote.nom}` })} →</a>
-      <a href="#${t({ fr: 'lancer', en: 'recherche' })}" class="bouton bouton-clair">${t({ fr: 'Lancer votre village', en: 'Fund the research' })}</a>
+      ${boutonDonner()}
+      <a href="#recherche" class="bouton bouton-clair">${t({ fr: 'Universités et mécènes', en: 'Fund the research' })}</a>
     </div>
     <a class="porte-par" href="${L}a-propos/">
       <img src="${racine}${p.logo}" alt="" width="34" height="34">
-      <span>${t({ fr: `Un programme lancé par l’<strong>${p.nom}</strong>, association de ${p.commune} (France) · Qui sommes-nous ?`, en: `A programme launched by <strong>${p.nom}</strong>, a non-profit in ${p.commune}, France · About us` })}</span>
+      <span>${t({ fr: `Porté par l’<strong>${p.nom}</strong>, association de ${p.commune} (France) · Qui sommes-nous ?`, en: `Run by <strong>${p.nom}</strong>, a non-profit in ${p.commune}, France · About us` })}</span>
     </a>
     <!-- Legende du document en fond, dans l'espace libre a droite (sous les boutons sur petit ecran) -->
     <aside class="credit">
@@ -80,25 +70,51 @@ export function pageAccueil(villages) {
     ${anciennete ? bloc('p', anciennete, 'anciennete') : ''}
     ${bloc('p', { fr: 'Si vos ancêtres viennent d’Europe, leurs noms sont dans un de ces registres.', en: 'If your ancestors came from Europe, their names are in one of these registers.' }, 'citation')}
     ${bloc('p', {
-      fr: 'L’intelligence artificielle change la donne : elle rend ce travail possible pour de simples bénévoles, à condition de rester honnête sur ses erreurs.',
+      fr: 'L’intelligence artificielle change la donne : elle rend ce travail possible pour une petite équipe de bénévoles, à condition de rester honnête sur ses erreurs. Ce qui manque aujourd’hui, ce sont les moyens.',
       en: 'Artificial intelligence changes everything: it makes this work possible for a small team of volunteers, as long as we stay honest about its mistakes. What is missing now is funding.',
     })}
   </div>
 </section>
 
+<!-- ============ UNIVERSITES ET MECENES (cible principale de la version anglaise) ============ -->
+<section class="transparence" id="recherche">
+  <div class="conteneur etroit">
+    <span class="surtitre">${t({ fr: 'Universités, chercheurs, mécènes', en: 'Universities, foundations, patrons' })}</span>
+    ${bloc('h2', { fr: 'Financer quatre siècles de recherche', en: 'Fund four centuries of research' })}
+    <div class="carte apparait">
+      ${bloc('p', {
+        fr: `Humanités numériques, démographie historique, paléographie assistée par IA, histoire sociale : ${pilote.nom} offre une série continue de sources sur quatre siècles (registres paroissiaux, état civil, recensements, cadastre), assez complète pour une vraie recherche, assez petite pour en voir le bout.`,
+        en: `Digital humanities, historical demography, AI-assisted palaeography, social history: ${pilote.nom} offers an unbroken run of sources across four centuries (parish registers, civil records, censuses, land surveys), complete enough for real research and small enough to finish.`,
+      })}
+      ${bloc('p', {
+        fr: 'Votre soutien finance ce qui rend ce travail possible : les abonnements d’IA, le matériel des bénévoles et le temps de vérifier chaque acte sur l’original. Les universités peuvent aussi s’associer par des projets d’étudiants, des stages ou une relecture experte.',
+        en: 'Your support pays for what makes this work possible: AI subscriptions, equipment for volunteers, and the time to check every record against the original. Universities can also take part through student projects, internships and expert review.',
+      })}
+      ${bloc('p', {
+        fr: `Le projet est porté par l’<strong>${p.nom}</strong> (${p.nomComplet}), association loi 1901 de ${p.commune}, en France. <a href="${L}a-propos/">Qui sommes-nous ?</a>`,
+        en: `The project is run by <strong>${p.nom}</strong> (${p.nomComplet}), a French non-profit based in ${p.commune}, France. <a href="${L}a-propos/">About us</a>`,
+      })}
+      <div class="actions">
+        ${boutonPartenariat('bouton-bleu')}
+        ${boutonDonner()}
+      </div>
+    </div>
+  </div>
+</section>
+
 ${sectionMethode({
-    fr: '<strong>Un village pilote, puis des milliers.</strong> Tout ce qui est appris dans un village (méthode, outils, erreurs à éviter) est partagé pour que le suivant aille plus vite.',
-    en: '<strong>One pilot village, then thousands.</strong> Everything learned in one village (method, tools, mistakes to avoid) is shared so that the next one goes faster.',
+    fr: `<strong>Ce qui est financé à ${pilote.nom} profite à tous.</strong> La méthode et les outils sont publiés librement : votre soutien aide aussi les autres villages qui voudront s’en servir.`,
+    en: `<strong>What you fund in ${pilote.nom} benefits everyone.</strong> The method and tools are published openly, so your support also helps every other village that wants to use them.`,
   })}
 
-<!-- ============ LES VILLAGES ============ -->
-<section class="dons" id="villages">
+<!-- ============ SOUTENIR LE PROJET ============ -->
+<section class="dons" id="soutenir">
   <div class="conteneur">
-    <span class="surtitre">${t({ fr: 'Les villages', en: 'The villages' })}</span>
-    ${bloc('h2', { fr: 'Choisissez un village à soutenir', en: 'Choose where your gift goes' })}
+    <span class="surtitre">${t({ fr: 'Votre soutien', en: 'Your support' })}</span>
+    ${bloc('h2', { fr: `Votre don va directement à l’${a.sigle}`, en: `Your gift goes directly to ${a.sigle}` })}
     ${bloc('p', {
-      fr: `Chaque village est porté par une association locale : votre don va directement à elle (pour ${pilote.nom} : l’${pilote.association.sigle}). <a href="${L}a-propos/">Qui sommes-nous ?</a>`,
-      en: `Each village is run by a local association: your gift goes directly to it (for ${pilote.nom}: ${pilote.association.sigle}). <a href="${L}a-propos/">About us</a>`,
+      fr: `L’${a.sigle} est l’association de bénévoles qui mène les recherches à ${pilote.nom}. Ce que vous donnez sert directement au travail : abonnements d’IA, ordinateurs, temps de vérification. <a href="${L}a-propos/">Qui sommes-nous ?</a>`,
+      en: `${a.sigle} is the volunteer association that carries out the research in ${pilote.nom}. What you give goes straight into the work: AI subscriptions, computers, time to check every record. <a href="${L}a-propos/">About us</a>`,
     }, 'intro')}
     <div class="grille grille-villages">
       ${villages.map((v) => `
@@ -109,74 +125,34 @@ ${sectionMethode({
           <h3>${v.nom}</h3>
           <span class="lieu">${t(v.lieu)} · ${v.periode}</span>
           ${bloc('p', v.resume)}
-          <span class="lien-fleche">${t({ fr: `Soutenir ${v.nom}`, en: `Support ${v.nom}` })} →</span>
+          <span class="lien-fleche">${t({ fr: `Découvrir le projet et donner`, en: `See the project and donate` })} →</span>
         </div>
       </a>`).join('')}
-      <a class="village village-vide apparait" href="#lancer">
-        <div class="village-texte">
-          <span class="etiquette">${t({ fr: 'Bientôt', en: 'Coming soon' })}</span>
-          <h3>${t({ fr: 'Votre village ?', en: 'Your village?' })}</h3>
-          ${bloc('p', { fr: 'Le village de vos ancêtres, de votre enfance ou de vos vacances peut être le prochain.', en: 'The village of your ancestors, your childhood or your holidays could be next.' })}
-          <span class="lien-fleche">${t({ fr: 'Lancer votre village', en: 'Start your village' })} →</span>
-        </div>
-      </a>
     </div>
-  </div>
-</section>
-
-<!-- ============ LANCER SON VILLAGE ============ -->
-<section class="universites" id="lancer">
-  <div class="conteneur">
-    <span class="surtitre">${t({ fr: 'Lancer votre village', en: 'Start your village' })}</span>
-    ${bloc('h2', { fr: 'Le programme est fait pour être copié', en: 'The programme is made to be copied' })}
-    <div class="grille deux-colonnes">
-      <div class="apparait">
-        <h3>${t({ fr: 'Ce qu’il vous faut', en: 'What you need' })}</h3>
-        <ul>${IL_FAUT.map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-      </div>
-      <div class="apparait">
-        <h3>${t({ fr: 'Ce que le programme vous apporte', en: 'What the programme gives you' })}</h3>
-        <ul>${ON_APPORTE(pilote).map((x) => `<li>${t(x)}</li>`).join('')}</ul>
-      </div>
-    </div>
-    <div class="actions centre">
-      <a class="bouton bouton-or courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : lancer mon village / start my village">${t({ fr: 'Nous parler de votre village', en: 'Tell us about your village' })}</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ UNIVERSITES ET MECENES (cible principale de la version anglaise) ============ -->
-<section class="transparence" id="recherche">
-  <div class="conteneur etroit">
-    <span class="surtitre">${t({ fr: 'Universités, chercheurs, mécènes', en: 'Universities, foundations, patrons' })}</span>
-    ${bloc('h2', { fr: 'Un laboratoire ouvert', en: 'Fund four centuries of research' })}
-    <div class="carte apparait">
-      ${bloc('p', {
-        fr: 'Humanités numériques, démographie historique, paléographie assistée par IA, généalogie : chaque village est un terrain d’étude complet et à taille humaine, ouvert aux projets d’étudiants et aux regards experts.',
-        en: 'Digital humanities, historical demography, AI-assisted palaeography, social history: each village offers an unbroken run of sources across four centuries (parish registers, civil records, censuses, land surveys), complete enough for real research and small enough to finish.',
-      })}
-      ${bloc('p', {
-        fr: 'Votre soutien finance ce qui rend ce travail possible : les abonnements d’IA, le matériel des bénévoles et le temps de vérifier chaque acte sur l’original. Les universités peuvent aussi s’associer par des projets d’étudiants, des stages ou une relecture experte.',
-        en: 'Your support pays for what makes this work possible: AI subscriptions, equipment for volunteers, and the time to check every record against the original. Universities can also take part through student projects, internships and expert review.',
-      })}
-      ${bloc('p', {
-        fr: `Le programme a été lancé par l’<strong>${p.nom}</strong> (${p.nomComplet}), association loi 1901 de ${p.commune}, en France. <a href="${p.site}" target="_blank" rel="noopener">En savoir plus sur l’association</a>.`,
-        en: `The programme was launched by <strong>${p.nom}</strong> (${p.nomComplet}), a French non-profit based in ${p.commune}, France. <a href="${p.site}" target="_blank" rel="noopener">Learn more about the association</a> (in French).`,
-      })}
-      <a class="bouton bouton-bleu courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : partenariat / partnership">${t({ fr: 'Proposer un partenariat', en: 'Discuss a partnership or a grant' })}</a>
-    </div>
+    <div class="actions centre">${boutonDonner()}</div>
   </div>
 </section>
 
 ${sectionFaq(FAQ, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently asked questions' }, titre: { fr: 'Tout savoir sur Nomina Memoria', en: 'Everything about Nomina Memoria' } })}
 
+<!-- ============ ET AILLEURS ? (but secondaire : la duplication) ============ -->
+<section class="ailleurs" id="lancer">
+  <div class="conteneur etroit">
+    ${bloc('p', {
+      fr: `<strong>Et votre village ?</strong> La méthode est faite pour être reprise : une association locale, des archives en ligne, quelques bénévoles, et le retour d’expérience de ${pilote.nom}.`,
+      en: `<strong>What about your village?</strong> The method is made to be reused: a local association, archives online, a few volunteers, and the experience of ${pilote.nom}.`,
+    })}
+    <a class="courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : lancer mon village / start my village">${t({ fr: 'Nous parler de votre village', en: 'Tell us about your village' })} →</a>
+  </div>
+</section>
+
 <!-- ============ APPEL FINAL ============ -->
 <section class="final" style="background-image: linear-gradient(180deg, rgba(15,29,48,.88), rgba(15,29,48,.96)), url('${racine}images/${pilote.slug}/${pilote.images.final}')">
   <div class="conteneur etroit">
-    ${bloc('h2', { fr: 'Ils ont vécu, aimé, travaillé dans nos villages. Aidez-nous à ne pas les oublier.', en: 'They lived, loved and worked four centuries ago. Help us give them back their names.' })}
+    ${bloc('h2', { fr: 'Ils ont vécu, aimé, travaillé il y a quatre siècles. Aidez-nous à leur rendre leur nom.', en: 'They lived, loved and worked four centuries ago. Help us give them back their names.' })}
     <div class="actions">
-      <a href="#villages" class="bouton bouton-or">${t({ fr: 'Soutenir un village', en: 'Support the research' })}</a>
-      <a href="#lancer" class="bouton bouton-clair">${t({ fr: 'Lancer votre village', en: 'Start your village' })}</a>
+      ${boutonDonner()}
+      ${boutonPartenariat('bouton-clair')}
     </div>
   </div>
 </section>
@@ -185,10 +161,10 @@ ${sectionFaq(FAQ, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently ask
   const pied = `
     <div>
       <strong class="clair">${PROGRAMME.nom}</strong> · ${t(PROGRAMME.accroche)}<br>
-      ${t({ fr: 'Programme lancé par l’', en: 'Programme launched by ' })}<a href="${p.site}" target="_blank" rel="noopener">${p.nom}</a> · ${p.commune}, France
+      ${t({ fr: 'Porté par l’', en: 'Run by ' })}<a href="${p.site}" target="_blank" rel="noopener">${p.nom}</a> · ${p.commune}, France
     </div>
     <div>
-      ${t({ fr: 'Villages :', en: 'Villages:' })}
+      <a href="${don}">${t({ fr: `Donner à l’${a.sigle}`, en: `Donate to ${a.sigle}` })}</a> ·
       ${villages.map((v) => `<a href="${L}${v.slug}/">${v.nom}</a>`).join(' · ')}
     </div>`;
 
@@ -201,7 +177,7 @@ ${sectionFaq(FAQ, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently ask
     imageAlt: tx(pilote.recit.figure.alt),
     donnees: [donneesFaq(FAQ)],
     marque: `<a href="${L}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
-    boutonHaut: `<a href="#villages" class="bouton bouton-or bouton-petit">${t({ fr: 'Soutenir', en: 'Support' })}</a>`,
+    boutonHaut: boutonHautDon(racine, pilote),
     contenu,
     pied,
   });

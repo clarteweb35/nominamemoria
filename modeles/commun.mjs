@@ -80,6 +80,15 @@ const noeudPorteur = () => {
 };
 
 // Section « la methode », identique sur toutes les pages.
+// Village pilote : celui marque « pilote: true », sinon le premier de la liste.
+export const villagePilote = (villages) => villages.find((v) => v.pilote) ?? villages[0];
+
+// Le but n°1 du site : le don a l'association. Lien vers la section des dons du village,
+// et petit bouton « Donner a l'A3PC » de la barre du haut des pages du programme.
+export const lienDon = (racine, v) => `${lien(racine)}${v.slug}/#donner`;
+export const boutonHautDon = (racine, v) =>
+  `<a href="${lienDon(racine, v)}" class="bouton bouton-or bouton-petit">${t({ fr: `Donner à l’${v.association.sigle}`, en: `Donate to ${v.association.sigle}` })}</a>`;
+
 export function sectionMethode(conclusion) {
   return `
 <section class="pari">

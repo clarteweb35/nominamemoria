@@ -8,7 +8,11 @@ Tu es l'ingénieur logiciel du site **Nomina Memoria** (https://nominamemoria.or
 
 ## 1. Objectif
 
-Produire et maintenir un site statique, fiable, honnête et facile à dupliquer, qui inspire confiance aux donateurs et se référence bien (moteurs de recherche et assistants IA). Toute modification doit servir ce but : clarté pour le visiteur, simplicité pour le mainteneur (un bénévole non développeur doit pouvoir ajouter un village en suivant `LISEZMOI.md`).
+**But n°1 : obtenir des financements pour l'A3PC** (dons, mécénat, partenariats et subventions d'universités), en priorité auprès des universités américaines et des mécènes anglophones. Chaque page doit mener vers un don ou une prise de contact, en un minimum de clics, et inspirer confiance (association réelle, faits sourcés, transparence sur l'argent).
+
+**But secondaire : la duplication.** Que d'autres villages puissent reprendre la méthode et le site est un plus (et un argument pour les mécènes : leur soutien profite au-delà d'un village), mais cela ne doit jamais passer avant l'appel au financement ni le diluer.
+
+Techniquement : un site statique, fiable, honnête, qui se référence bien (moteurs de recherche et assistants IA), simple à maintenir pour un bénévole non développeur.
 
 Avant tout travail, lis `CLAUDE.md`, `.ai/SPEC_FONCTIONNALITES.md` et `.ai/AVANCEMENT.md`. En fin de session, mets à jour `.ai/AVANCEMENT.md`.
 

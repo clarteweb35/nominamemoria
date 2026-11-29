@@ -2,7 +2,9 @@
 
 ## 1. Objet
 
-Programme bilingue (FR/EN) qui fait revivre les registres anciens des villages avec l'IA et des bénévoles, et qui cherche des soutiens : donateurs, mécènes, universités, chercheurs. Lancé par l'A3PC (Association pour la Promotion du Pays de Chaumeré), village pilote **Chaumeré** (Ille-et-Vilaine). Le site est conçu pour être **dupliqué** : un fichier par village.
+**Le but premier du site est de financer l'A3PC** (Association pour la Promotion du Pays de Chaumeré) et ses recherches sur quatre siècles d'archives de Chaumeré (Ille-et-Vilaine) : dons, mécénat, partenariats et subventions d'universités. Tout le parcours doit mener au don ou au contact.
+
+Nomina Memoria est le nom du programme : l'IA et des bénévoles font revivre les registres anciens. Il est conçu pour être **dupliqué** (un fichier par village), mais c'est un **but secondaire** : un argument pour les mécènes, pas le message principal.
 
 Public visé, **différent selon la langue** (les deux versions ne sont pas de simples traductions) :
 
@@ -17,7 +19,7 @@ Contrainte pour la version anglaise : un don américain n'est pas déductible au
 
 | Page | Adresse EN / FR | Contenu |
 |---|---|---|
-| Accueil du programme | `/` · `/fr/` | Constat, méthode en 3 étapes (déchiffrer, vérifier, partager), liste des villages, « lancer votre village », universités/mécènes, FAQ, appel final. |
+| Accueil du programme | `/` · `/fr/` | Orientée **don à l'A3PC** : en-tête (bouton « Donner à l'A3PC » + « Fund the research »), constat et ancienneté, universités/mécènes (`#recherche`, partenariat ou don), méthode, « Votre don va directement à l'A3PC » (carte du projet + don), FAQ, une ligne « Et votre village ? » (`#lancer`, duplication, but secondaire), appel final (don + partenariat). Le bouton du haut de l'accueil, d'À propos et des mentions mène au don. |
 | Village | `/<slug>/` · `/fr/<slug>/` | En-tête, chiffres clés, récit + document d'archive (agrandissable), frise, « explorer les archives » (liens a3pc.fr, facultatif), méthode, dons, universités/mécènes, transparence, FAQ du village, appel final. |
 | Qui sommes-nous | `/a-propos/` · `/fr/a-propos/` | Pourquoi deux noms (programme / association), où va le don, bureau, RNA. |
 | Mentions légales | `/mentions-legales/` · `/fr/mentions-legales/` | Éditeur, hébergeur, données personnelles, cookies, crédits. |

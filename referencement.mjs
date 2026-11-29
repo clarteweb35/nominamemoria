@@ -1,7 +1,7 @@
 // Fichiers pour les moteurs de recherche et les assistants IA : robots.txt et llms.txt (le sitemap est dans construire.mjs).
 import { writeFile } from 'node:fs/promises';
 import { PROGRAMME, FAQ } from './programme.mjs';
-import { DATE_MAJ, texteBrut } from './modeles/commun.mjs';
+import { DATE_MAJ, texteBrut, villagePilote } from './modeles/commun.mjs';
 
 // Le contenu est fait pour etre partage : les moteurs de recherche ET les assistants IA sont expressement les bienvenus.
 // Pour en exclure un, remplacer « Allow: / » par « Disallow: / » sous son nom dans robots.txt.
@@ -18,7 +18,7 @@ export async function ecrireReferencement({ sortie, villages, urlDe }) {
   // llms.txt : presentation du site pour les assistants IA (format propose par llmstxt.org).
   // Ecrit en anglais, avec le lien vers la version francaise de chaque page.
   const p = PROGRAMME.porteur;
-  const pilote = villages.find((v) => v.pilote) ?? villages[0];
+  const pilote = villagePilote(villages);
   const ligne = (nom, chemin, desc) => `- [${nom}](${urlDe('en', chemin)}) · [FR](${urlDe('fr', chemin)}): ${desc}`;
   const questions = (liste) => liste.flatMap((x) => [`### ${texteBrut(x.q.en)}`, texteBrut(x.r.en), '']);
   const llms = [

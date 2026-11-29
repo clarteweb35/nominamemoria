@@ -12,6 +12,7 @@ Dernière mise à jour : 23/11/2026. À tenir à jour à la fin de chaque sessio
 - Sitemap soumis dans Google Search Console (fait par l'utilisateur).
 - Référencement et IA : `referencement.mjs` (robots.txt avec robots d'IA, `llms.txt`), titres/descriptions SEO et FAQ (accueil et village, schema.org `FAQPage`), `lastmod`, contrôle des descriptions ≤ 160 caractères. FAQ sur la fiabilité de l'IA, ThotSync gratuit pour les adhérents.
 - **29/11/2026 : version anglaise repositionnée** pour les universités américaines et mécènes anglophones (financer quatre siècles de recherche, levier : ancienneté). Titres, accroches, SEO, section universités/mécènes (`#recherche`), FAQ ; repères américains (`REPERES`) et année du premier registre (`PREMIER_REGISTRE`) en source unique.
+- **29/11/2026 : accueil recentré sur le financement de l'A3PC** (but n°1) : « Donner à l'A3PC » partout en un clic, universités/mécènes juste après le constat, grille « Your village? » et grande section « Lancer votre village » remplacées par une ligne en bas de page. Fonctions partagées `villagePilote`, `lienDon`, `boutonHautDon` (commun.mjs).
 
 ## En cours
 

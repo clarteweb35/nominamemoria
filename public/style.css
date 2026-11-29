@@ -120,13 +120,10 @@ figcaption { font-size: .8rem; color: var(--doux); margin-top: 10px; }
 .village .lieu { font-size: .9rem; color: var(--doux); }
 .etiquette { align-self: flex-start; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--or-clair); color: var(--nuit); padding: 4px 10px; border-radius: 999px; }
 .lien-fleche { font-weight: 700; color: var(--bleu); }
-.village-vide { border: 2px dashed var(--or); background: var(--creme); justify-content: center; }
-.village-vide .etiquette { background: #fff; }
 
 /* Universites / lancer son village (fond sombre) */
 .universites { background: var(--nuit); color: #fff; }
 .universites .grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.universites .deux-colonnes { align-items: start; margin-top: 32px; }
 .universites h3 { color: var(--or-clair); }
 .universites ul { margin: 0; padding: 0; list-style: none; }
 .universites li { padding: 12px 0 12px 32px; border-bottom: 1px solid rgba(255,255,255,.12); position: relative; color: #dfe5ee; }
@@ -143,6 +140,10 @@ figcaption { font-size: .8rem; color: var(--doux); margin-top: 10px; }
 .final { text-align: center; color: #fff; background-size: cover; background-position: center; }
 .final p { color: #dfe5ee; font-size: 1.1rem; }
 .final .actions { justify-content: center; }
+/* « Et votre village ? » : la duplication, but secondaire, en une ligne discrete avant l'appel final */
+.ailleurs { padding: 40px 0; text-align: center; background: var(--creme); }
+.ailleurs p { margin: 0 0 10px; }
+.ailleurs a { font-weight: 600; }
 
 footer { background: #0a1422; color: #9aa3b2; padding: 18px 0 12px; font-size: .78rem; line-height: 1.5; }
 footer .grille { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; }

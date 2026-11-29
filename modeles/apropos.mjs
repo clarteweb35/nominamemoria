@@ -1,7 +1,7 @@
 // Page « Qui sommes-nous / About us » (/a-propos/) : qui porte le programme, pourquoi deux noms, ou va l'argent.
 // But : qu'un donateur ne soit jamais surpris de voir le nom de l'association locale sur HelloAsso.
 import { PROGRAMME } from '../programme.mjs';
-import { t, bloc, attr, page, MONOGRAMME, nomOrne, racineDe, lien } from './commun.mjs';
+import { t, bloc, attr, page, MONOGRAMME, nomOrne, racineDe, lien, villagePilote, boutonHautDon } from './commun.mjs';
 
 export function pageAPropos(villages) {
   const racine = racineDe(1);
@@ -93,7 +93,7 @@ export function pageAPropos(villages) {
     racine,
     imagePartage: '',
     marque: `<a href="${lien(racine)}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
-    boutonHaut: `<a href="${lien(racine)}#villages" class="bouton bouton-or bouton-petit">${t({ fr: 'Soutenir', en: 'Support' })}</a>`,
+    boutonHaut: boutonHautDon(racine, villagePilote(villages)),
     contenu,
     pied,
   });

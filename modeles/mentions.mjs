@@ -1,6 +1,6 @@
 // Page « Mentions legales et donnees personnelles » (/mentions-legales/), obligatoire pour un site edite en France.
 import { PROGRAMME } from '../programme.mjs';
-import { t, bloc, page, MONOGRAMME, nomOrne, racineDe, lien } from './commun.mjs';
+import { t, bloc, page, MONOGRAMME, nomOrne, racineDe, lien, villagePilote, boutonHautDon } from './commun.mjs';
 
 export function pageMentions(villages) {
   const racine = racineDe(1);
@@ -99,7 +99,7 @@ export function pageMentions(villages) {
     racine,
     imagePartage: '',
     marque: `<a href="${lien(racine)}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
-    boutonHaut: `<a href="${lien(racine)}#villages" class="bouton bouton-or bouton-petit">${t({ fr: 'Soutenir', en: 'Support' })}</a>`,
+    boutonHaut: boutonHautDon(racine, villagePilote(villages)),
     contenu,
     pied,
   });

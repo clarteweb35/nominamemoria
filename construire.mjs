@@ -6,7 +6,7 @@ import { readdir, readFile, mkdir, writeFile, cp, rm, access } from 'node:fs/pro
 import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { PROGRAMME, SEO } from './programme.mjs';
-import { LANGUES, contexte, DATE_MAJ } from './modeles/commun.mjs';
+import { LANGUES, contexte, DATE_MAJ, villagePilote } from './modeles/commun.mjs';
 import { pageAccueil } from './modeles/accueil.mjs';
 import { pageVillage } from './modeles/village.mjs';
 import { pageMentions } from './modeles/mentions.mjs';
@@ -72,7 +72,7 @@ for (const v of villages) {
 // Referencement : une description de plus de 160 caracteres est tronquee par Google
 const LONGUEUR_MAX_DESCRIPTION = 160;
 for (const lang of LANGUES) {
-  const longueur = (d) => d.replace('{village}', villages[0]?.nom ?? '').length;
+  const longueur = (d) => d.replace('{village}', villages.length ? villagePilote(villages).nom : '').length;
   if (longueur(SEO.accueil.description[lang]) > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`programme.mjs : la description de l'accueil (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
   for (const v of villages) if (v.seo && v.seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${v.nom} : la description « seo » (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères (${v.seo.description[lang].length}).`);
 }
