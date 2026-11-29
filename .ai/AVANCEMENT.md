@@ -32,7 +32,6 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Activer « Enforce HTTPS » dans GitHub Pages si ce n'est pas fait ; passer les liens d'a3pc.fr en https.
 - Changer le mot de passe FTP OVH (il a circulé en clair) ou résilier l'hébergement OVH gratuit devenu inutile ; vérifier que le titulaire du domaine est l'A3PC.
 - Rescrit mécénat (don déductible) : en préparation côté association ; le site ne promet rien tant qu'il n'est pas obtenu.
-
 - Pistes : mot du président (FR/EN), vraie campagne de dons HelloAsso dédiée, d'autres villages, dictionnaire central des textes d'interface (aujourd'hui écrits dans les modèles), test de liens externes en ligne, tests du HTML produit (validité).
 
 ## Décisions importantes
