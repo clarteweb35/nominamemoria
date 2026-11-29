@@ -4,7 +4,14 @@
 
 Programme bilingue (FR/EN) qui fait revivre les registres anciens des villages avec l'IA et des bénévoles, et qui cherche des soutiens : donateurs, mécènes, universités, chercheurs. Lancé par l'A3PC (Association pour la Promotion du Pays de Chaumeré), village pilote **Chaumeré** (Ille-et-Vilaine). Le site est conçu pour être **dupliqué** : un fichier par village.
 
-Public visé : descendants et généalogistes (surtout hors de France), donateurs, universités et chercheurs, habitants d'autres villages qui voudraient lancer le programme.
+Public visé, **différent selon la langue** (les deux versions ne sont pas de simples traductions) :
+
+- **Anglais (version par défaut)** : universités américaines et mécènes anglophones. But : **financer la recherche sur quatre siècles d'archives**, pas présenter un village. Le levier principal est **l'ancienneté** : registres depuis 1602, avant Jamestown (1607) et le Mayflower (1620) ; écriture à la plume ; l'« Old World » ; les ancêtres des Américains d'origine européenne ; un terrain de recherche (démographie historique, paléographie assistée par IA, humanités numériques). Le village est la preuve que la méthode marche.
+- **Français** : habitants, association locale, généalogistes, autres villages qui voudraient lancer le programme.
+
+Mise en oeuvre : l'accueil anglais met en avant l'ancienneté (« some older than the Mayflower »), un bouton « Fund the research » vers la section universités/mécènes (`#recherche`), et une phrase calculée : le premier registre du village pilote (`premierRegistre`) comparé aux repères `REPERES` de `programme.mjs` (Jamestown 1607, Mayflower 1620, Harvard 1636), seuls les repères postérieurs étant cités. FAQ dédiées : intérêt pour un public américain, partenariat université/fondation, pas de 501(c)(3).
+
+Contrainte pour la version anglaise : un don américain n'est pas déductible aux États-Unis (l'A3PC n'est pas une 501(c)(3)). Aucune promesse fiscale ; une structure intermédiaire (« Friends of », parrainage fiscal) est une décision de l'association, pas encore prise.
 
 ## 2. Pages
 

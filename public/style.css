@@ -75,6 +75,8 @@ section { padding: 88px 0; }
 .recit .grille { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
 .recit p { font-size: 1.1rem; }
 .citation { font-family: Fraunces, serif; font-size: 1.45rem !important; color: var(--bleu); border-left: 4px solid var(--or); padding-left: 20px; margin: 28px 0; }
+/* Anciennete des registres comparee aux reperes de l'histoire americaine (accueil) */
+.anciennete { font-weight: 600; color: var(--bleu); background: var(--or-clair); border-left: 4px solid var(--or); border-radius: 8px; padding: 14px 18px; margin: 24px 0; }
 figure { margin: 0; }
 figure img { border-radius: 14px; box-shadow: 0 25px 50px rgba(30,58,95,.22); }
 figcaption { font-size: .8rem; color: var(--doux); margin-top: 10px; }

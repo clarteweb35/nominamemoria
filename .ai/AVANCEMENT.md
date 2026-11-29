@@ -10,11 +10,12 @@ Dernière mise à jour : 23/11/2026. À tenir à jour à la fin de chaque sessio
 - Identité : lettrines Cinzel Decorative, icône d'onglet NM, pied de page et bandeau compacts, légende du document en fond.
 - **Architecture (commit 9ae8eca)** : une URL par langue (EN racine, FR sous `/fr/`) avec `hreflang` ; accueil découplé de Chaumeré (village `pilote: true`, `porteur.commune`) ; `sitemap.xml`, `robots.txt`, données structurées `NGO` ; contrôles de build étendus (images, https, liens internes, ancres, ids).
 - Sitemap soumis dans Google Search Console (fait par l'utilisateur).
+- Référencement et IA : `referencement.mjs` (robots.txt avec robots d'IA, `llms.txt`), titres/descriptions SEO et FAQ (accueil et village, schema.org `FAQPage`), `lastmod`, contrôle des descriptions ≤ 160 caractères. FAQ sur la fiabilité de l'IA, ThotSync gratuit pour les adhérents.
+- **29/11/2026 : version anglaise repositionnée** pour les universités américaines et mécènes anglophones (financer quatre siècles de recherche, levier : ancienneté). Titres, accroches, SEO, section universités/mécènes (`#recherche`), FAQ ; repères américains (`REPERES`) et année du premier registre (`PREMIER_REGISTRE`) en source unique.
 
-## En cours (modifié dans l'arbre de travail, NON commité)
+## En cours
 
-- Référencement et IA : `referencement.mjs` (robots.txt avec robots d'IA, `llms.txt`), `SEO` et `FAQ` dans `programme.mjs`, `seo` et `faq` dans `villages/chaumere.mjs`, `FAQPage` et `DATE_MAJ`/`lastmod` dans `modeles/commun.mjs`, contrôle des descriptions ≤ 160 caractères dans `construire.mjs`.
-- État : `node construire.mjs` réussit. À relire, commiter et pousser quand l'utilisateur le décide.
+- Rien.
 
 ## À faire / à décider
 

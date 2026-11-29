@@ -2,6 +2,9 @@
 // mettre ses photos dans images/<nom>/, puis remplacer chaque texte. Regle : ne publier que des faits sources.
 // Faits repris du site de l'A3PC (a3pc.fr : Histoire, Archives, Adhesion, mentions legales).
 
+// Annee du plus ancien registre conserve : source unique, reprise dans tous les textes de ce fichier.
+const PREMIER_REGISTRE = 1602;
+
 const HELLOASSO = 'https://www.helloasso.com/associations/association-pour-la-promotion-du-pays-de-chaumere/adhesions/campagne-d-adhesion-a3pc-2026-adhesions-a3pc-lancement-2026';
 
 export default {
@@ -14,12 +17,14 @@ export default {
   pilote: true,
   statut: { fr: 'Village pilote', en: 'Pilot village' },
   lieu: { fr: 'Chaumeré, Bretagne', en: 'Chaumeré, Brittany, France' },
-  periode: '1602 – 2026',
+  periode: `${PREMIER_REGISTRE} – 2026`,
+  // Annee du plus ancien registre (l'accueil la compare aux reperes de l'histoire americaine).
+  premierRegistre: PREMIER_REGISTRE,
 
   // Resume affiche sur la carte du village, page d'accueil du programme.
   resume: {
-    fr: 'Ancienne paroisse bretonne, registres depuis 1602. Plus de 150 registres et documents déjà déchiffrés.',
-    en: 'A former Breton parish with registers from 1602. Over 150 registers and documents already deciphered.',
+    fr: `Ancienne paroisse bretonne, registres depuis ${PREMIER_REGISTRE}. Plus de 150 registres et documents déjà déchiffrés.`,
+    en: `A former Breton parish with registers from ${PREMIER_REGISTRE}. Over 150 registers and documents already deciphered.`,
   },
 
   association: {
@@ -40,15 +45,15 @@ export default {
 
   titre: {
     fr: 'Rendre leur nom aux oubliés d’un village.',
-    en: 'Giving a name back to a village’s forgotten people.',
+    en: 'Four hundred years of names, written before the Mayflower sailed.',
   },
   accroche: {
     fr: 'Quatre siècles de baptêmes, de mariages et de deuils dorment dans les registres d’un minuscule village breton. Avec l’intelligence artificielle et une poignée de bénévoles, nous les faisons revivre. Pour Chaumeré, et pour montrer que c’est possible dans des milliers d’autres villages.',
-    en: 'Four centuries of baptisms, weddings and burials lie dormant in the registers of a tiny village in Brittany, France. With artificial intelligence and a handful of volunteers, we are bringing them back to life. For Chaumeré, and to prove it can be done in thousands of other villages.',
+    en: `Since ${PREMIER_REGISTRE}, before Jamestown, before the Mayflower, the priests of a tiny village in Brittany, France, recorded its baptisms, weddings and burials in quill and ink. Four centuries of lives survive in these registers. With artificial intelligence and a handful of volunteers, we are reading them again, and proving it can be done for thousands of villages.`,
   },
 
   chiffres: [
-    { valeur: '1602', fr: 'premier registre conservé', en: 'oldest surviving register' },
+    { valeur: `${PREMIER_REGISTRE}`, fr: 'premier registre conservé', en: 'oldest surviving register' },
     { valeur: '1 191', fr: 'documents repérés aux Archives', en: 'documents found in the archives' },
     { valeur: '150+', fr: 'registres et documents déjà déchiffrés', en: 'registers and documents already deciphered' },
     { valeur: '4', fr: 'siècles d’histoire à faire revivre', en: 'centuries of history to bring back' },
@@ -56,7 +61,7 @@ export default {
 
   recit: {
     surtitre: { fr: 'Une histoire qui vous concerne', en: 'A story that is also yours' },
-    titre: { fr: 'Un village comme des milliers d’autres', en: 'A village like thousands of others' },
+    titre: { fr: 'Un village comme des milliers d’autres', en: 'An ordinary village, an extraordinary record' },
     avant: [
       {
         fr: 'Chaumeré n’a rien d’exceptionnel. Une église, quelques hameaux, des vergers. Paroisse, puis commune pendant près de deux siècles, le village s’est vidé au fil du XXᵉ siècle : le curé est parti, l’école à classe unique et le dernier café-épicerie ont fermé. Le 1ᵉʳ janvier 1974, Chaumeré s’est associé à sa voisine Domagné.',
@@ -111,7 +116,7 @@ export default {
         icone: '📜',
         href: 'https://a3pc.fr/archives/',
         titre: { fr: 'Les actes transcrits', en: 'The transcribed records' },
-        texte: { fr: 'Les registres de Chaumeré déchiffrés un par un depuis 1602, avec la cote et le lien vers l’image d’origine.', en: 'Chaumeré registers deciphered one by one since 1602, with the archive reference and a link to the original image.' },
+        texte: { fr: `Les registres de Chaumeré déchiffrés un par un depuis ${PREMIER_REGISTRE}, avec la cote et le lien vers l’image d’origine.`, en: `Chaumeré registers deciphered one by one since ${PREMIER_REGISTRE}, with the archive reference and a link to the original image.` },
       },
       {
         icone: '🗂️',
@@ -123,7 +128,7 @@ export default {
         icone: '🌳',
         href: 'https://a3pc.fr/archives/familles/',
         titre: { fr: 'Les familles de Chaumeré', en: 'The families of Chaumeré' },
-        texte: { fr: 'Des noms présents dans les registres de 1602 comme dans le recensement de 1911.', en: 'Names found both in the 1602 registers and in the 1911 census.' },
+        texte: { fr: `Des noms présents dans les registres de ${PREMIER_REGISTRE} comme dans le recensement de 1911.`, en: `Names found both in the ${PREMIER_REGISTRE} registers and in the 1911 census.` },
       },
     ],
   },
@@ -132,7 +137,7 @@ export default {
     surtitre: { fr: 'Ce que les registres nous ont déjà appris', en: 'What the registers have already told us' },
     titre: { fr: 'Quatre siècles, page après page', en: 'Four centuries, page by page' },
     etapes: [
-      { annee: '1602', fr: 'Premier baptême inscrit dans le plus ancien registre conservé du village.', en: 'First baptism recorded in the village’s oldest surviving register.' },
+      { annee: `${PREMIER_REGISTRE}`, fr: 'Premier baptême inscrit dans le plus ancien registre conservé du village.', en: 'First baptism recorded in the village’s oldest surviving register.' },
       { annee: '1609', fr: 'L’évêque visite Chaumeré : son passage est noté entre deux baptêmes.', en: 'The bishop visits Chaumeré: his visit is noted between two baptisms.' },
       { annee: '1639', fr: 'Une année noire : les sépultures se multiplient. Elle reviendra en 1662.', en: 'A dark year: burials multiply. Another one will come in 1662.' },
       { annee: '1657', fr: 'Mort du recteur René Morin, le prêtre de la paroisse, notée au registre des sépultures.', en: 'Death of the rector René Morin, the parish priest, recorded in the burial register.' },
@@ -182,15 +187,15 @@ export default {
   },
 
   recherche: {
-    surtitre: { fr: 'Universités, chercheurs, mécènes', en: 'Universities, researchers, patrons' },
-    titre: { fr: 'Un terrain d’étude complet, à taille humaine', en: 'A complete, human-scale case study' },
+    surtitre: { fr: 'Universités, chercheurs, mécènes', en: 'Universities, foundations, patrons' },
+    titre: { fr: 'Un terrain d’étude complet, à taille humaine', en: 'Four centuries of sources, one village: fund the research' },
     textes: [
       { fr: 'Quatre siècles de sources sur un seul village : registres paroissiaux, état civil, recensements, cadastre, presse ancienne. Assez pour une vraie recherche, assez petit pour en voir le bout.', en: 'Four centuries of sources on a single village: parish registers, civil records, censuses, land surveys, old newspapers. Enough for real research, small enough to complete.' },
-      { fr: 'Ici, le mécène n’est pas seulement un financeur : il suit les recherches et voit ce que son soutien permet de découvrir.', en: 'Here a patron is more than a funder: they follow the research and see what their support helps uncover.' },
+      { fr: 'Ici, le mécène n’est pas seulement un financeur : il suit les recherches et voit ce que son soutien permet de découvrir.', en: 'Here a patron is more than a funder: they follow the research and see what their support helps uncover, name after name, generation after generation.' },
     ],
     pistes: [
       { fr: 'Humanités numériques et paléographie assistée par IA', en: 'Digital humanities and AI-assisted palaeography' },
-      { fr: 'Démographie historique : familles suivies de 1602 au XXᵉ siècle', en: 'Historical demography: families traced from 1602 to the 20th century' },
+      { fr: `Démographie historique : familles suivies de ${PREMIER_REGISTRE} au XXᵉ siècle`, en: `Historical demography: families traced from ${PREMIER_REGISTRE} to the 20th century` },
       { fr: 'Histoire rurale de la France de l’Ouest', en: 'Rural history of western France' },
       { fr: 'Projets d’étudiants, stages, relecture experte', en: 'Student projects, internships, expert review' },
       { fr: 'Généalogie : retrouver des ancêtres venus de Bretagne', en: 'Genealogy: tracing ancestors from Brittany' },
@@ -208,12 +213,12 @@ export default {
   // Referencement : titre et description de la page (description : 160 caracteres au maximum).
   seo: {
     titre: {
-      fr: 'Chaumeré (Bretagne) : registres paroissiaux depuis 1602 | Nomina Memoria',
-      en: 'Chaumeré, Brittany: parish registers since 1602 | Nomina Memoria',
+      fr: `Chaumeré (Bretagne) : registres paroissiaux depuis ${PREMIER_REGISTRE} | Nomina Memoria`,
+      en: `Chaumeré parish registers since ${PREMIER_REGISTRE}, older than the Mayflower | Nomina Memoria`,
     },
     description: {
-      fr: 'Registres de Chaumeré (Bretagne) depuis 1602 : l’IA et des bénévoles déchiffrent quatre siècles de baptêmes, mariages et sépultures. Soutenez le projet.',
-      en: 'Parish registers of Chaumeré, Brittany, since 1602: AI and volunteers decipher four centuries of baptisms, weddings and burials. Support the project.',
+      fr: `Registres de Chaumeré (Bretagne) depuis ${PREMIER_REGISTRE} : l’IA et des bénévoles déchiffrent quatre siècles de baptêmes, mariages et sépultures. Soutenez le projet.`,
+      en: `Parish registers kept since ${PREMIER_REGISTRE}, before the Mayflower: AI and volunteers read four centuries of baptisms, weddings and burials. Fund the research.`,
     },
   },
 
@@ -229,8 +234,8 @@ export default {
     {
       q: { fr: 'Depuis quand existent les registres de Chaumeré, et combien sont déchiffrés ?', en: 'How old are the Chaumeré registers, and how many are deciphered?' },
       r: {
-        fr: 'Le plus ancien registre conservé date de 1602. 1 191 documents ont été repérés aux Archives départementales d’Ille-et-Vilaine, et plus de 150 registres et documents sont déjà déchiffrés.',
-        en: 'The oldest surviving register dates from 1602. 1,191 documents have been found in the Archives départementales d’Ille-et-Vilaine, and over 150 registers and documents are already deciphered.',
+        fr: `Le plus ancien registre conservé date de ${PREMIER_REGISTRE}. 1 191 documents ont été repérés aux Archives départementales d’Ille-et-Vilaine, et plus de 150 registres et documents sont déjà déchiffrés.`,
+        en: `The oldest surviving register dates from ${PREMIER_REGISTRE}. 1,191 documents have been found in the Archives départementales d’Ille-et-Vilaine, and over 150 registers and documents are already deciphered.`,
       },
     },
     {
@@ -257,7 +262,7 @@ export default {
   ],
 
   final: {
-    titre: { fr: 'Ils ont vécu, aimé, travaillé ici. Aidez-nous à ne pas les oublier.', en: 'They lived, loved and worked here. Help us remember them.' },
+    titre: { fr: 'Ils ont vécu, aimé, travaillé ici. Aidez-nous à ne pas les oublier.', en: 'They lived, loved and worked here, four centuries ago. Help us give them back their names.' },
     texte: { fr: 'Un don, un ordinateur, un abonnement, une heure de relecture : tout compte.', en: 'A gift, a computer, a subscription, an hour of proofreading: it all counts. You are welcome to write to us in English.' },
     sujet: 'Nomina Memoria Chaumeré / Support Chaumeré',
   },

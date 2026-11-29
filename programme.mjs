@@ -8,7 +8,7 @@ export const PROGRAMME = {
   adresse: 'https://nominamemoria.org/',
   accroche: {
     fr: 'Rendre leur nom aux oubliés, un village après l’autre.',
-    en: 'Giving forgotten people their names back, one village at a time.',
+    en: 'Giving four centuries of forgotten people their names back.',
   },
   // Google Tag Manager : charge UNIQUEMENT apres l'accord du visiteur dans le bandeau de cookies (RGPD).
   idGoogleTagManager: 'GTM-P55LC6PV',
@@ -35,6 +35,14 @@ export const PROGRAMME = {
     courrielInverse: 'moc.liamg@cp3a.tcatnoc',
   },
 };
+
+// Reperes de l'histoire americaine, pour situer l'anciennete des registres (public anglophone, surtout americain).
+// Dates historiques etablies. L'accueil affiche ceux qui sont posterieurs au premier registre du village pilote.
+export const REPERES = [
+  { annee: 1607, fr: 'la fondation de Jamestown', en: 'Jamestown' },
+  { annee: 1620, fr: 'le Mayflower', en: 'the Mayflower' },
+  { annee: 1636, fr: 'Harvard', en: 'Harvard' },
+];
 
 // La methode, la meme dans tous les villages (affichee sur l'accueil et sur chaque page de village).
 export const METHODE = [
@@ -67,11 +75,11 @@ export const SEO = {
   accueil: {
     titre: {
       fr: 'Nomina Memoria — Registres anciens de village, généalogie et IA',
-      en: 'Nomina Memoria — Old village registers, genealogy and AI',
+      en: 'Nomina Memoria — Saving four centuries of European parish registers with AI',
     },
     description: {
       fr: 'Nomina Memoria fait revivre les registres anciens de village : l’IA déchiffre, des bénévoles vérifient, tout est gratuit. Village pilote : {village}.',
-      en: 'Nomina Memoria brings old village registers back to life: AI deciphers the handwriting, volunteers check it, all free. Pilot village: {village}.',
+      en: 'Four centuries of European parish registers, some older than the Mayflower: AI and volunteers rescue forgotten names. Fund the research. Pilot: {village}.',
     },
   },
 };
@@ -129,6 +137,20 @@ export const FAQ = [
     },
   },
   {
+    q: { fr: 'Pourquoi un public américain s’intéresserait-il à des registres de villages européens ?', en: 'Why should Americans care about European village registers?' },
+    r: {
+      fr: 'Parce que beaucoup d’Américains descendent d’Européens dont ces registres sont souvent la seule trace écrite. Les registres paroissiaux des XVIᵉ et XVIIᵉ siècles sont plus anciens que les États-Unis eux-mêmes, et certains plus anciens que le Mayflower : ils racontent les familles d’avant le départ.',
+      en: 'Because many Americans descend from Europeans whose only written trace is often in these registers. Parish registers from the 16th and 17th centuries are older than the United States itself, some older than the Mayflower: they tell the story of families before anyone set sail.',
+    },
+  },
+  {
+    q: { fr: 'Comment une université ou une fondation peut-elle s’associer au programme ?', en: 'How can a university or a foundation get involved?' },
+    r: {
+      fr: 'En finançant la recherche (abonnements d’IA, matériel, temps de vérification), en proposant des projets d’étudiants, des stages ou une relecture experte, ou en étudiant les données : démographie historique, paléographie assistée par IA, humanités numériques. Écrivez-nous depuis la section « Universités, chercheurs, mécènes ».',
+      en: 'By funding the research (AI subscriptions, equipment, time to verify every record), by offering student projects, internships or expert review, or by studying the data: historical demography, AI-assisted palaeography, digital humanities. Write to us from the “Universities, foundations, patrons” section.',
+    },
+  },
+  {
     q: { fr: 'Qui est derrière le programme, et où va mon don ?', en: 'Who is behind the programme, and where does my gift go?' },
     r: {
       fr: 'Le programme est lancé par l’<strong>A3PC</strong> (Association pour la Promotion du Pays de Chaumeré), association loi 1901 de Chaumeré, en France (RNA W351007269). Votre don va directement à l’association locale du village que vous choisissez ; sur HelloAsso, vous verrez son nom complet.',
@@ -139,7 +161,7 @@ export const FAQ = [
     q: { fr: 'Mon don donne-t-il droit à un reçu fiscal ?', en: 'Does my gift entitle me to a tax receipt?' },
     r: {
       fr: 'Pas à ce stade. Une demande de rescrit mécénat est en préparation : aucun reçu fiscal ni avantage fiscal n’est garanti, en France comme à l’étranger.',
-      en: 'Not at this stage. A request for a tax-deductibility ruling is being prepared: no tax receipt or tax benefit can be promised, in France or abroad.',
+      en: 'Not at this stage. A request for a tax-deductibility ruling is being prepared with the French tax authorities: no tax receipt or tax benefit can be promised, in France or abroad. A3PC is a French non-profit, not a US 501(c)(3) organisation.',
     },
   },
 ];
