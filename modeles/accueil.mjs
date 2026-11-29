@@ -1,7 +1,7 @@
 // Page d'accueil. But n°1 : financer l'association du village pilote (l'A3PC) ; chaque section mene au don ou au contact.
 // La duplication a d'autres villages n'est qu'un argument secondaire, en bas de page.
 import { PROGRAMME, SEO, FAQ, REPERES } from '../programme.mjs';
-import { t, tx, bloc, attr, page, sectionFaq, donneesFaq, sectionMethode, MONOGRAMME, nomOrne, racineDe, lien, villagePilote, lienDon, boutonHautDon } from './commun.mjs';
+import { attr, MONOGRAMME, nomOrne, villagePilote } from './commun.mjs';
 
 // « Le plus ancien registre de X date de 1602 : avant Jamestown (1607), le Mayflower (1620) et Harvard (1636). »
 // Seuls les reperes posterieurs au premier registre sont cites ; rien si le village n'en a aucun.
@@ -18,10 +18,14 @@ function phraseAnciennete(v) {
   };
 }
 
-export function pageAccueil(villages) {
+// o : outils de la langue de la page (voir outils() dans commun.mjs) ; dateMaj : calculee par construire.mjs.
+export function pageAccueil(villages, o, dateMaj) {
+  const { t, bloc, page, sectionFaq, donneesFaq, sectionMethode, racineDe, lien, lienDon, boutonHautDon, actionDon } = o;
   const racine = racineDe(0);
   const p = PROGRAMME.porteur;
   const pilote = villagePilote(villages);
+  const faq = FAQ(pilote);
+  const fond = `${racine}images/${pilote.slug}/${pilote.recit.figure.src}`;
   const a = pilote.association;
   const L = lien(racine);
   const don = lienDon(racine, pilote);
@@ -31,7 +35,7 @@ export function pageAccueil(villages) {
 
   const contenu = `
 <!-- ============ EN-TETE ============ -->
-<section class="heros heros-programme" style="background-image: linear-gradient(180deg, rgba(15,29,48,.72) 0%, rgba(15,29,48,.85) 60%, rgba(15,29,48,.98) 100%), url('${racine}images/${pilote.slug}/${pilote.recit.figure.src}')">
+<section class="heros heros-programme" style="background-image: linear-gradient(180deg, rgba(15,29,48,.72) 0%, rgba(15,29,48,.85) 60%, rgba(15,29,48,.98) 100%), url('${fond}')">
   <div class="conteneur">
     <span class="dates">${t({ fr: `${pilote.lieu.fr} · registres depuis ${pilote.premierRegistre ?? pilote.periode}`, en: `Four centuries of European village archives` })}</span>
     <h1 class="titre-programme">${nomOrne()}</h1>
@@ -133,7 +137,7 @@ ${sectionMethode({
   </div>
 </section>
 
-${sectionFaq(FAQ, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently asked questions' }, titre: { fr: 'Tout savoir sur Nomina Memoria', en: 'Everything about Nomina Memoria' } })}
+${sectionFaq(faq, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently asked questions' }, titre: { fr: 'Tout savoir sur Nomina Memoria', en: 'Everything about Nomina Memoria' } })}
 
 <!-- ============ ET AILLEURS ? (but secondaire : la duplication) ============ -->
 <section class="ailleurs" id="lancer">
@@ -169,13 +173,16 @@ ${sectionFaq(FAQ, { surtitre: { fr: 'Questions fréquentes', en: 'Frequently ask
     </div>`;
 
   return page({
-    titre: tx(SEO.accueil.titre),
-    description: tx(SEO.accueil.description).replace('{village}', pilote.nom),
+    titre: t(SEO.accueil.titre),
+    description: t(SEO.accueil.description).replace('{village}', pilote.nom),
     chemin: '',
     racine,
-    imagePartage: `images/${pilote.slug}/${pilote.recit.figure.src}`,
-    imageAlt: tx(pilote.recit.figure.alt),
-    donnees: [donneesFaq(FAQ)],
+    dateMaj,
+    imagePartage: `images/${pilote.slug}/${pilote.images.partage}`,
+    imageFond: fond,
+    action: actionDon(pilote),
+    imageAlt: t(pilote.recit.figure.alt),
+    donnees: [donneesFaq(faq)],
     marque: `<a href="${L}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
     boutonHaut: boutonHautDon(racine, pilote),
     contenu,

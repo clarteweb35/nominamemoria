@@ -1,8 +1,10 @@
 // Page « Mentions legales et donnees personnelles » (/mentions-legales/), obligatoire pour un site edite en France.
 import { PROGRAMME } from '../programme.mjs';
-import { t, bloc, page, MONOGRAMME, nomOrne, racineDe, lien, villagePilote, boutonHautDon } from './commun.mjs';
+import { dateLongue, MONOGRAMME, nomOrne, villagePilote } from './commun.mjs';
 
-export function pageMentions(villages) {
+// o : outils de la langue de la page (voir outils() dans commun.mjs) ; dateMaj : calculee par construire.mjs.
+export function pageMentions(villages, o, dateMaj) {
+  const { lang, t, bloc, page, racineDe, lien, boutonHautDon } = o;
   const racine = racineDe(1);
   const p = PROGRAMME.porteur;
 
@@ -12,8 +14,8 @@ export function pageMentions(villages) {
       titre: { fr: 'Éditeur du site', en: 'Publisher' },
       textes: [
         {
-          fr: `<strong>${p.nom}</strong> – ${p.nomComplet}, association loi 1901, ${p.declaration.fr}. Siège : ${p.siege}. Numéro RNA : ${p.rna}. Site : <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a>.`,
-          en: `<strong>${p.nom}</strong> – ${p.nomComplet}, a French non-profit association under the 1901 law, ${p.declaration.en}. Registered office: ${p.siege}. RNA number: ${p.rna}. Website: <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a>.`,
+          fr: `<strong>${p.nom}</strong> – ${p.nomComplet}, association loi 1901, déclarée en préfecture le ${dateLongue(p.dateDeclaration, lang)}. Siège : ${p.siege}. Numéro RNA : ${p.rna}. Site : <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a>.`,
+          en: `<strong>${p.nom}</strong> – ${p.nomComplet}, a French non-profit association under the 1901 law, registered with the prefecture on ${dateLongue(p.dateDeclaration, lang)}. Registered office: ${p.siege}. RNA number: ${p.rna}. Website: <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a>.`,
         },
         { fr: `Directeur de la publication : ${p.directeurPublication.fr}.`, en: `Publication director: ${p.directeurPublication.en}.` },
         {
@@ -42,10 +44,8 @@ export function pageMentions(villages) {
           fr: `Les textes sont la propriété de l’${p.nom}, sauf mention contraire. Les faits historiques sont repris du site <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a>, qui cite ses sources.`,
           en: `Texts are the property of ${p.nom} unless stated otherwise. Historical facts come from the <a href="${p.site}" target="_blank" rel="noopener">a3pc.fr</a> website, which cites its sources.`,
         },
-        {
-          fr: 'Documents des Archives départementales d’Ille-et-Vilaine (registre paroissial de 1609, cote 10 NUM 35074/1 ; cadastre de 1830, cote 3 P 74) : réutilisation libre à condition de citer la source et la cote. Photographie de l’église Saint-Médard de Chaumeré : reprise du site de l’A3PC.',
-          en: 'Documents from the Archives départementales d’Ille-et-Vilaine (1609 parish register, reference 10 NUM 35074/1; 1830 land survey, reference 3 P 74): free reuse provided the source and reference are cited. Photograph of the Saint-Médard church in Chaumeré: taken from the A3PC website.',
-        },
+        // Sources et droits des documents de chaque village (champ « credits » de son fichier).
+        ...villages.map((v) => v.credits),
       ],
     },
     {
@@ -61,8 +61,8 @@ export function pageMentions(villages) {
           en: '<strong>Audience measurement (Google Tag Manager)</strong>: only if you accept it in the banner shown on your first visit. It uses Google tools (Google Tag Manager and the measurement tools it activates, such as Google Analytics), which set cookies and receive browsing information (pages viewed, origin, device type, IP address). Purpose: to know how many people visit the site and where they come from. Legal basis: your consent. Google may process this data outside the European Union. <strong>Without your consent, no Google tool is loaded and no cookie is set.</strong>',
         },
         {
-          fr: 'Votre choix est mémorisé dans votre navigateur (sans cookie). Vous pouvez le changer à tout moment avec le lien « Cookies » en bas de chaque page : un refus efface les cookies de mesure déjà déposés. Pour s’afficher, le site charge aussi des polices de caractères depuis Google Fonts, qui reçoit votre adresse IP. L’hébergeur GitHub conserve des journaux de connexion.',
-          en: 'Your choice is stored in your browser (without a cookie). You can change it at any time with the “Cookie settings” link at the bottom of every page: declining deletes any measurement cookies already set. To display properly, the site also loads fonts from Google Fonts, which receives your IP address. The host, GitHub, keeps connection logs.',
+          fr: 'Votre choix est mémorisé dans votre navigateur (sans cookie). Vous pouvez le changer à tout moment avec le lien « Cookies » en bas de chaque page : un refus efface les cookies de mesure déjà déposés. Les polices de caractères sont hébergées sur le site lui-même : aucune n’est demandée à Google. L’hébergeur GitHub conserve des journaux de connexion.',
+          en: 'Your choice is stored in your browser (without a cookie). You can change it at any time with the “Cookie settings” link at the bottom of every page: declining deletes any measurement cookies already set. Fonts are hosted on this site itself: none are requested from Google. The host, GitHub, keeps connection logs.',
         },
         {
           fr: `Conformément au RGPD, vous pouvez demander l’accès, la rectification ou la suppression des données vous concernant en écrivant à l’association, et adresser une réclamation à la CNIL (cnil.fr).`,
@@ -99,6 +99,7 @@ export function pageMentions(villages) {
     racine,
     imagePartage: '',
     marque: `<a href="${lien(racine)}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
+    dateMaj,
     boutonHaut: boutonHautDon(racine, villagePilote(villages)),
     contenu,
     pied,

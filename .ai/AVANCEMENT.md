@@ -1,6 +1,6 @@
 # Avancement — Nomina Memoria
 
-Dernière mise à jour : 23/11/2026. À tenir à jour à la fin de chaque session.
+Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque session.
 
 ## Fait (commité et en ligne)
 
@@ -14,6 +14,14 @@ Dernière mise à jour : 23/11/2026. À tenir à jour à la fin de chaque sessio
 - **29/11/2026 : version anglaise repositionnée** pour les universités américaines et mécènes anglophones (financer quatre siècles de recherche, levier : ancienneté). Titres, accroches, SEO, section universités/mécènes (`#recherche`), FAQ ; repères américains (`REPERES`) et année du premier registre (`PREMIER_REGISTRE`) en source unique.
 - **29/11/2026 : accueil recentré sur le financement de l'A3PC** (but n°1) : « Donner à l'A3PC » partout en un clic, universités/mécènes juste après le constat, grille « Your village? » et grande section « Lancer votre village » remplacées par une ligne en bas de page. Fonctions partagées `villagePilote`, `lienDon`, `boutonHautDon` (commun.mjs).
 
+## Fait, pas encore commité (30/11/2026)
+
+- Polices hébergées sur le site (`public/polices/`), plus d'appel à Google Fonts ; mentions légales mises à jour.
+- Image de partage dédiée (`images.partage`, JPG 1200 × 630 vérifié au build), `og:locale` en_US, données structurées enrichies (date de fondation, bureau, `DonateAction`), préchargement de l'image d'en-tête.
+- Date « Mis à jour le » et `lastmod` par page, tirées du dernier commit Git de ses fichiers (workflow : `fetch-depth: 0`).
+- **Architecture** : table unique `LANGUES` (plus de `'fr'`/`'en'` en dur dans le code, script.js compris) ; plus d'état global de langue (`outils(lang)` passé aux modèles) ; textes de Chaumeré sortis des modèles (`apropos`, `mentions`) et de la FAQ (`FAQ(pilote)`) ; A3PC décrite une seule fois (`association: 'porteur'`) ; nouveaux champs village `archives`, `credits`, `images.partage`.
+- Build plus strict : champs imbriqués, textes vides, langues de `programme.mjs`, cartes de don sans lien ni sujet, « undefined » dans le HTML, slugs réservés dérivés des listes.
+
 ## En cours
 
 - Rien.
@@ -24,6 +32,7 @@ Dernière mise à jour : 23/11/2026. À tenir à jour à la fin de chaque sessio
 - Activer « Enforce HTTPS » dans GitHub Pages si ce n'est pas fait ; passer les liens d'a3pc.fr en https.
 - Changer le mot de passe FTP OVH (il a circulé en clair) ou résilier l'hébergement OVH gratuit devenu inutile ; vérifier que le titulaire du domaine est l'A3PC.
 - Rescrit mécénat (don déductible) : en préparation côté association ; le site ne promet rien tant qu'il n'est pas obtenu.
+
 - Pistes : mot du président (FR/EN), vraie campagne de dons HelloAsso dédiée, d'autres villages, dictionnaire central des textes d'interface (aujourd'hui écrits dans les modèles), test de liens externes en ligne, tests du HTML produit (validité).
 
 ## Décisions importantes

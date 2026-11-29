@@ -26,14 +26,15 @@ Chaque information est définie **à un seul endroit** ; tout le reste la lit.
 | Nom, accroche, adresse du site, GTM, SEO et FAQ de l'accueil, méthode, porteur (nom, RNA, siège, bureau, e-mail, commune) | `programme.mjs` |
 | Tout ce qui est propre à un village (textes, chiffres, frise, dons, association locale, FAQ, SEO) | `villages/<slug>.mjs` |
 | Domaine | `public/CNAME` et `PROGRAMME.adresse` (les deux doivent concorder) |
-| Liste des langues | `LANGUES` dans `modeles/commun.mjs` |
+| Liste des langues (préfixe, locale, format de date ; langue par défaut `LANGUE_DEFAUT`) | `LANGUES` dans `modeles/commun.mjs` |
 | Liste des pages et des villages | `construire.mjs` (le sitemap, `llms.txt` et les liens en sont **dérivés**, jamais écrits à la main) |
-| Date de mise à jour | `DATE_MAJ` |
+| Date de mise à jour d'une page | dernier commit Git de ses fichiers sources (`dateSources()` dans `construire.mjs`) |
+| Association d'un village qui est le porteur | `association: 'porteur'` → `PROGRAMME.porteur` |
 
 Règles : ne jamais recopier un fait (adresse, RNA, montant, nom d'association, URL de paiement) dans un second fichier ; référencer la constante. Un fait qui apparaît deux fois en dur est un bug à corriger. Les textes de l'accueil et de `programme.mjs` ne citent pas un village précis : ils utilisent le village pilote (`pilote: true`).
 
 ### DRY — ne te répète pas
-- Les blocs de page communs vivent dans `modeles/commun.mjs` (`page()`, `sectionMethode()`, `t()`, `bloc()`, `lien()`, `racineDe()`). Un morceau de HTML utilisé par deux pages devient une fonction partagée.
+- Les blocs de page communs vivent dans `modeles/commun.mjs` (`outils(lang)` fournit `page()`, `sectionMethode()`, `t()`, `bloc()`, `lien()`, `racineDe()`). Un morceau de HTML utilisé par deux pages devient une fonction partagée.
 - Les listes répétitives sont des tableaux de données rendus par une boucle, pas du HTML copié.
 - Un contrôle de cohérence se fait **dans le build** (une fois), pas dans chaque modèle.
 - Avant d'ajouter une constante, un style CSS ou une fonction : cherche d'abord s'il en existe une équivalente (`Grep`) et réutilise-la.
@@ -43,7 +44,7 @@ Règles : ne jamais recopier un fait (adresse, RNA, montant, nom d'association, 
 - **Séparation données / présentation** : les villages sont des données (`villages/`), les modèles sont de la mise en page (`modeles/`). Pas de texte de village dans un modèle, pas de logique dans un fichier de village.
 - **KISS / YAGNI** : la solution la plus simple qui marche ; pas de fonctionnalité, de paramètre ou de configuration « au cas où ». Node pur, **aucune dépendance** (pas de `npm install`, pas de framework) sans raison solide et accord de l'utilisateur.
 - **Fail fast** : une erreur de contenu (champ, langue, image, lien interne manquant) doit **faire échouer `node construire.mjs`** avec un message en français qui dit quoi corriger, plutôt que produire un site cassé. Quand tu ajoutes une règle métier, ajoute son contrôle au build.
-- **Pureté du rendu** : les modèles sont des fonctions `données → HTML`, sans effet de bord ; la langue courante est le seul état (`contexte(lang)`).
+- **Pureté du rendu** : les modèles sont des fonctions `données → HTML`, sans effet de bord ni état global : la langue arrive par les outils `o = outils(lang)` passés en paramètre.
 - **Convention plutôt que configuration** : noms de fichiers et slugs prévisibles (`villages/<slug>.mjs`, `images/<slug>/`).
 - **Moindre surprise** : respecte les noms, le style et la structure existants avant d'en inventer.
 
@@ -76,8 +77,7 @@ Règles : ne jamais recopier un fait (adresse, RNA, montant, nom d'association, 
 
 ## 6. Dettes connues à ne pas aggraver (à résorber quand l'occasion se présente)
 
-- L'association A3PC est décrite **deux fois** : `PROGRAMME.porteur` et `villages/chaumere.mjs › association` (nom, e-mail inversé, RNA, logo). Cible : une seule source, l'autre la référence.
-- `FAQ` dans `programme.mjs` et `IL_FAUT` / `ON_APPORTE` dans `modeles/accueil.mjs` contiennent des textes de contenu et des mentions de Chaumeré/ThotSync : ils devraient être des données (programme ou village pilote), pas du code de modèle.
+- `FAQ` (`programme.mjs`) décrit ThotSync, outil propre à l'Ille-et-Vilaine : à revoir si le porteur change ou si l'outil s'étend.
 - L'URL HelloAsso est une constante locale de `villages/chaumere.mjs` : OK tant qu'elle y reste seule.
 - Les libellés d'interface communs (« Soutenir », « Refuser »…) sont dispersés dans les modèles : un dictionnaire central serait préférable si une troisième langue arrivait.
 - Les liens externes ne sont vérifiés que syntaxiquement, pas en ligne.

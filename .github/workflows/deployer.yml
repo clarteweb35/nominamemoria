@@ -18,6 +18,9 @@ jobs:
     steps:
       - name: Recuperer le code
         uses: actions/checkout@v4
+        with:
+          # Historique complet : la date de mise a jour de chaque page vient du dernier commit de ses fichiers.
+          fetch-depth: 0
       - name: Installer Node.js
         uses: actions/setup-node@v4
         with:

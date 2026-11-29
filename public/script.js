@@ -6,15 +6,17 @@
   // Ce script ne fait que (1) memoriser le choix quand on clique sur un des liens, (2) rediriger vers l'autre version si
   // l'adresse contient ?lang=fr (liens depuis a3pc.fr) ou si le visiteur avait deja choisi cette langue.
   function lireChoix() { try { return localStorage.getItem('langue'); } catch (e) { return null; } }
-  var langueDeLaPage = racine.lang === 'fr' ? 'fr' : 'en';
+  // Les langues possibles sont celles du selecteur (liste unique : LANGUES dans modeles/commun.mjs).
+  var liensLangue = Array.prototype.slice.call(document.querySelectorAll('.choix-langue a'));
+  var langueDeLaPage = racine.lang;
   var parametre = new URLSearchParams(location.search).get('lang');
-  // Le choix memorise ne redirige que depuis la page anglaise (page par defaut) ; ?lang= s'applique partout.
-  var voulue = parametre === 'fr' || parametre === 'en' ? parametre : (langueDeLaPage === 'en' ? lireChoix() : null);
+  // Le choix memorise ne redirige que depuis la page par defaut (a la racine) ; ?lang= s'applique partout.
+  var voulue = parametre || (langueDeLaPage === racine.dataset.langueDefaut ? lireChoix() : null);
   if (voulue && voulue !== langueDeLaPage) {
-    var lienVoulu = document.querySelector('.choix-langue a[data-langue="' + voulue + '"]');
+    var lienVoulu = liensLangue.filter(function (a) { return a.dataset.langue === voulue; })[0];
     if (lienVoulu) { location.replace(lienVoulu.href + location.hash); return; }
   }
-  document.querySelectorAll('.choix-langue a').forEach(function (a) {
+  liensLangue.forEach(function (a) {
     a.addEventListener('click', function () {
       try { localStorage.setItem('langue', a.dataset.langue); } catch (e) {}
     });

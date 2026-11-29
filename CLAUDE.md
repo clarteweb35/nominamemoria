@@ -19,13 +19,13 @@ Site statique bilingue (anglais à la racine, français sous `/fr/`) du programm
 
 - `programme.mjs` : réglages communs (nom, adresse, porteur, méthode, SEO de l'accueil, FAQ).
 - `villages/<slug>.mjs` : **tout** ce qui est propre à un village. Un fichier par village, un seul `pilote: true`.
-- `modeles/` : mise en page (`commun.mjs` = en-tête, pied, langue, `t()`/`bloc()`/`lien()`/`racineDe()` ; `accueil`, `village`, `apropos`, `mentions`).
-- `construire.mjs` : lit les villages, les vérifie, rend chaque page **une fois par langue** (`contexte(lang)` avant chaque rendu), écrit sitemap, robots, llms.txt (`referencement.mjs`), puis contrôle le HTML produit.
+- `modeles/` : mise en page (`commun.mjs` = `LANGUES` (table unique des langues), `outils(lang)` qui fournit `t()`/`bloc()`/`lien()`/`racineDe()`/`page()`… ; `accueil`, `village`, `apropos`, `mentions`). Chaque modèle reçoit `(données, o, dateMaj)` : aucun état global.
+- `construire.mjs` : lit les villages, les vérifie, rend chaque page **une fois par langue** (`outils(lang)` passé à chaque modèle, avec la date de mise à jour de la page tirée de Git), écrit sitemap, robots, llms.txt (`referencement.mjs`), puis contrôle le HTML produit.
 - `public/` : `style.css`, `script.js`, `CNAME`, `icones/` (copiés tels quels dans `dist/`). `images/<slug>/` : photos.
 
 ## Règles à respecter
 
-- **Langue** : tout texte visible existe en `{ fr, en }`. Dans les modèles, passer par `t()`, `bloc()` ou `tx()` ; jamais de texte d'une seule langue en dur (sauf noms propres). Les liens entre pages internes passent par `lien(racine)` (préfixe `/fr/` automatique) ; les ressources (images, CSS) par `racine`.
+- **Langue** : tout texte visible existe en `{ fr, en }`. Dans les modèles, passer par `t()` ou `bloc()` (tirés de `o`) ; jamais de texte d'une seule langue en dur (sauf noms propres). Les liens entre pages internes passent par `lien(racine)` (préfixe `/fr/` automatique) ; les ressources (images, CSS) par `racine`.
 - **Pas de texte propre à un village dans `accueil.mjs`** ni dans `programme.mjs` : il vient du fichier du village (pilote) ou de `PROGRAMME.porteur`.
 - **Faits sourcés uniquement** ; citer la source des archives (Archives départementales d'Ille-et-Vilaine, cote…). Ne jamais promettre d'avantage fiscal (rescrit mécénat en préparation). L'argent va à l'association locale du village, pas au programme.
 - **RGPD** : Google Tag Manager n'est chargé qu'après « Accepter » dans le bandeau de cookies. Ne jamais coller la balise Google en dur. Mettre à jour les mentions légales si un outil collectant des données est ajouté.

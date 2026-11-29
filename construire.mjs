@@ -1,48 +1,83 @@
 // Fabrique le site dans le dossier dist/ : node construire.mjs
 // Lit chaque fichier de villages/, verifie qu'il est complet, puis ecrit chaque page DANS CHAQUE LANGUE :
 // anglais a la racine (/, /chaumere/...) et francais sous /fr/ (/fr/, /fr/chaumere/...).
-// Pour finir, il controle le HTML produit (liens internes, ancres) et ecrit sitemap.xml et robots.txt.
+// Pour finir, il controle le HTML produit (liens internes, ancres, textes manquants) et ecrit sitemap.xml, robots.txt et llms.txt.
 import { readdir, readFile, mkdir, writeFile, cp, rm, access } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { PROGRAMME, SEO } from './programme.mjs';
-import { LANGUES, contexte, DATE_MAJ, villagePilote } from './modeles/commun.mjs';
+import { execFileSync } from 'node:child_process';
+import { PROGRAMME, SEO, FAQ, METHODE, REPERES } from './programme.mjs';
+import { LANGUES, CODES_LANGUES, LANGUE_DEFAUT, PARTAGE, outils, villagePilote } from './modeles/commun.mjs';
 import { pageAccueil } from './modeles/accueil.mjs';
 import { pageVillage } from './modeles/village.mjs';
 import { pageMentions } from './modeles/mentions.mjs';
-import { ecrireReferencement } from './referencement.mjs';
 import { pageAPropos } from './modeles/apropos.mjs';
+import { ecrireReferencement } from './referencement.mjs';
 
 const SORTIE = 'dist';
 const erreurs = [];
 const existe = (chemin) => access(chemin).then(() => true, () => false);
+// Arrete tout avec la liste des erreurs, en francais, s'il y en a.
+function arreterSiErreurs(message) {
+  if (!erreurs.length) return;
+  console.error(`${message}\n- ${erreurs.join('\n- ')}`);
+  process.exit(1);
+}
+
+// Pages du programme (hors villages) : modele et fichiers sources (pour la date de mise a jour).
+const PAGES_PROGRAMME = [
+  { chemin: '', modele: 'accueil', rendu: pageAccueil },
+  { chemin: 'a-propos/', modele: 'apropos', rendu: pageAPropos },
+  { chemin: 'mentions-legales/', modele: 'mentions', rendu: pageMentions },
+];
 
 // 1. Lire les villages
 const fichiers = (await readdir('villages')).filter((f) => f.endsWith('.mjs'));
 const villages = [];
 for (const fichier of fichiers) {
   const v = (await import(pathToFileURL(`villages/${fichier}`).href)).default;
-  villages.push(v);
+  villages.push({ ...v, fichier: `villages/${fichier}` });
 }
 villages.sort((a, b) => (a.ordre ?? 99) - (b.ordre ?? 99));
 if (!villages.length) erreurs.push('Aucun village dans le dossier villages/.');
 if (villages.filter((v) => v.pilote).length > 1) erreurs.push('Plusieurs villages sont marqués « pilote: true » : un seul est permis.');
 const slugs = villages.map((v) => v.slug);
 for (const s of new Set(slugs)) if (slugs.indexOf(s) !== slugs.lastIndexOf(s)) erreurs.push(`Le slug « ${s} » est utilisé par deux villages.`);
-for (const reserve of ['fr', 'a-propos', 'mentions-legales', 'images', 'icones']) {
-  if (slugs.includes(reserve)) erreurs.push(`Le slug « ${reserve} » est réservé (dossier ou page du site).`);
-}
+// Noms deja pris par une page ou un dossier du site (derives des listes, jamais recopies).
+const RESERVES = [
+  ...PAGES_PROGRAMME.map((p) => p.chemin.replace(/\/$/, '')).filter(Boolean),
+  ...CODES_LANGUES.map((l) => LANGUES[l].prefixe.replace(/\/$/, '')).filter(Boolean),
+  'images', 'icones', 'polices',
+];
+for (const s of slugs) if (RESERVES.includes(s)) erreurs.push(`Le slug « ${s} » est réservé (dossier ou page du site).`);
 
-// 2. Verifier chaque village : champs obligatoires, images presentes, liens externes, deux langues partout
-const OBLIGATOIRES = ['slug', 'nom', 'statut', 'lieu', 'periode', 'resume', 'association', 'images', 'titre', 'accroche', 'chiffres', 'recit', 'frise', 'dons', 'recherche', 'transparence', 'final', 'liens'];
+// 2. Verifier chaque village : champs obligatoires, images presentes, liens externes, toutes les langues partout
+// Champs obligatoires, notes en chemin : « recit.figure.src » = v.recit.figure.src.
+const OBLIGATOIRES = [
+  'slug', 'nom', 'statut', 'lieu', 'periode', 'resume', 'association', 'archives', 'credits',
+  'images.entete', 'images.final', 'images.partage', 'titre', 'accroche', 'chiffres',
+  'recit.surtitre', 'recit.titre', 'recit.avant', 'recit.citation', 'recit.apres',
+  'recit.figure.src', 'recit.figure.largeur', 'recit.figure.hauteur', 'recit.figure.alt', 'recit.figure.legende', 'recit.figure.source',
+  'frise.surtitre', 'frise.titre', 'frise.etapes', 'dons.intro', 'dons.cartes',
+  'recherche.surtitre', 'recherche.titre', 'recherche.textes', 'recherche.pistes', 'recherche.sujet',
+  'transparence', 'final.titre', 'final.texte', 'final.sujet', 'liens',
+];
+// Association propre au village (quand ce n'est pas 'porteur').
+const OBLIGATOIRES_ASSOCIATION = ['sigle', 'nom', 'logo', 'site', 'courrielInverse', 'adresse', 'numero'];
+const OBLIGATOIRES_CARTE = ['montant', 'titre', 'texte', 'bouton'];
 const EXTENSION_IMAGE = /\.(webp|jpe?g|png|gif|svg|avif)$/i;
+const valeurA = (objet, chemin) => chemin.split('.').reduce((o, cle) => o?.[cle], objet);
 
-function verifierLangues(objet, chemin, nomVillage) {
-  if (Array.isArray(objet)) return objet.forEach((x, i) => verifierLangues(x, `${chemin}[${i}]`, nomVillage));
-  if (objet && typeof objet === 'object') {
-    if (('fr' in objet) !== ('en' in objet)) erreurs.push(`${nomVillage} : « ${chemin} » n'a pas ses deux langues (fr et en).`);
-    for (const [cle, valeur] of Object.entries(objet)) verifierLangues(valeur, `${chemin}.${cle}`, nomVillage);
+// Tout objet qui contient une langue doit les contenir toutes, avec un texte non vide.
+function verifierLangues(objet, chemin, nom) {
+  if (Array.isArray(objet)) return objet.forEach((x, i) => verifierLangues(x, `${chemin}[${i}]`, nom));
+  if (!objet || typeof objet !== 'object') return;
+  if (CODES_LANGUES.some((l) => l in objet)) {
+    for (const l of CODES_LANGUES) {
+      if (typeof objet[l] !== 'string' || !objet[l].trim()) erreurs.push(`${nom} : « ${chemin} » n'a pas de texte en « ${l} ».`);
+    }
   }
+  for (const [cle, valeur] of Object.entries(objet)) verifierLangues(valeur, `${chemin}.${cle}`, nom);
 }
 
 // Parcourt tout le fichier du village : chaque nom d'image et chaque adresse externe cites sont controles.
@@ -59,65 +94,112 @@ async function verifierValeurs(objet, chemin, v, nom) {
   }
 }
 
+// Largeur et hauteur d'un JPG (lues dans son en-tete « SOF »), ou null si ce n'est pas un JPG lisible.
+function tailleJpg(octets) {
+  if (octets[0] !== 0xff || octets[1] !== 0xd8) return null;
+  for (let i = 2; i + 9 < octets.length; i += 2 + octets.readUInt16BE(i + 2)) {
+    const marqueur = octets[i + 1];
+    if (marqueur >= 0xc0 && marqueur <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marqueur)) {
+      return { largeur: octets.readUInt16BE(i + 7), hauteur: octets.readUInt16BE(i + 5) };
+    }
+  }
+  return null;
+}
+
 for (const v of villages) {
   const nom = v.nom || v.slug || '(village sans nom)';
-  for (const champ of OBLIGATOIRES) if (v[champ] === undefined) erreurs.push(`${nom} : le champ « ${champ} » manque.`);
+  for (const champ of OBLIGATOIRES) if (valeurA(v, champ) === undefined) erreurs.push(`${nom} : le champ « ${champ} » manque.`);
   if (v.slug && !/^[a-z0-9-]+$/.test(v.slug)) erreurs.push(`${nom} : le slug « ${v.slug} » ne doit contenir que des minuscules sans accent, chiffres et tirets.`);
-  for (const photo of [v.images?.entete, v.images?.final, v.recit?.figure?.src, v.association?.logo].filter(Boolean)) {
-    if (!(await existe(`images/${v.slug}/${photo}`))) erreurs.push(`${nom} : la photo images/${v.slug}/${photo} est introuvable.`);
+  if (v.association !== 'porteur' && typeof v.association === 'object') {
+    for (const champ of OBLIGATOIRES_ASSOCIATION) if (!v.association[champ]) erreurs.push(`${nom} : le champ « association.${champ} » manque.`);
+  } else if (v.association !== undefined && v.association !== 'porteur') {
+    erreurs.push(`${nom} : « association » doit être 'porteur' ou un objet { sigle, nom, logo... }.`);
+  }
+  for (const [i, carte] of (v.dons?.cartes ?? []).entries()) {
+    for (const champ of OBLIGATOIRES_CARTE) if (!carte[champ]) erreurs.push(`${nom} : le champ « dons.cartes[${i}].${champ} » manque.`);
+    if (!carte.lien && !carte.sujet) erreurs.push(`${nom} : « dons.cartes[${i}] » a besoin d'un « lien » (paiement) ou d'un « sujet » (e-mail).`);
   }
   await verifierValeurs(v, 'village', v, nom);
   verifierLangues(v, 'village', nom);
+  // Image de partage : JPG a la taille annoncee aux reseaux sociaux.
+  const partage = `images/${v.slug}/${v.images?.partage}`;
+  if (v.images?.partage && (await existe(partage))) {
+    const taille = tailleJpg(await readFile(partage));
+    if (!taille) erreurs.push(`${nom} : l'image de partage ${partage} doit être un JPG.`);
+    else if (taille.largeur !== PARTAGE.largeur || taille.hauteur !== PARTAGE.hauteur) {
+      erreurs.push(`${nom} : l'image de partage ${partage} mesure ${taille.largeur} x ${taille.hauteur} au lieu de ${PARTAGE.largeur} x ${PARTAGE.hauteur}.`);
+    }
+  }
 }
+arreterSiErreurs('Le site n’a PAS été construit :');
+
+// Association du village : 'porteur' renvoie a PROGRAMME.porteur (source unique) ; le logo devient un chemin depuis la racine du site.
+const p = PROGRAMME.porteur;
+for (const v of villages) {
+  v.association = v.association === 'porteur'
+    ? { sigle: p.nom, nom: p.nomComplet, logo: p.logo, site: p.site, courrielInverse: p.courrielInverse, adresse: p.siege, numero: `RNA ${p.rna}` }
+    : { ...v.association, logo: `images/${v.slug}/${v.association.logo}` };
+}
+const pilote = villagePilote(villages);
+
+// Textes du programme : toutes les langues partout (la FAQ est celle du village pilote).
+verifierLangues({ PROGRAMME, METHODE, SEO, REPERES, FAQ: FAQ(pilote) }, 'programme', 'programme.mjs');
 // Referencement : une description de plus de 160 caracteres est tronquee par Google
 const LONGUEUR_MAX_DESCRIPTION = 160;
-for (const lang of LANGUES) {
-  const longueur = (d) => d.replace('{village}', villages.length ? villagePilote(villages).nom : '').length;
-  if (longueur(SEO.accueil.description[lang]) > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`programme.mjs : la description de l'accueil (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
+for (const lang of CODES_LANGUES) {
+  if (SEO.accueil.description[lang].replace('{village}', pilote.nom).length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`programme.mjs : la description de l'accueil (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
   for (const v of villages) if (v.seo && v.seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${v.nom} : la description « seo » (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères (${v.seo.description[lang].length}).`);
 }
 // Fichiers communs que les pages reclament
-for (const fichier of [PROGRAMME.porteur.logo, 'public/icones/icone-32.png', 'public/icones/icone-180.png', 'public/icones/icone-512.png', 'public/style.css', 'public/script.js', 'public/CNAME']) {
+for (const fichier of [p.logo, 'public/icones/icone-32.png', 'public/icones/icone-180.png', 'public/icones/icone-512.png', 'public/style.css', 'public/script.js', 'public/CNAME']) {
   if (!(await existe(fichier))) erreurs.push(`Fichier commun introuvable : ${fichier}`);
 }
 if (!/^https:\/\/.+\/$/.test(PROGRAMME.adresse)) erreurs.push('programme.mjs : « adresse » doit être une adresse https:// terminée par « / ».');
+arreterSiErreurs('Le site n’a PAS été construit :');
 
-if (erreurs.length) {
-  console.error('Le site n’a PAS été construit :\n- ' + erreurs.join('\n- '));
-  process.exit(1);
+// 3. Date de mise a jour de chaque page : dernier commit qui a touche ses fichiers sources,
+// ou aujourd'hui s'ils ont des modifications pas encore commitees (ou si Git est absent).
+const AUJOURDHUI = new Date().toISOString().slice(0, 10);
+function dateSources(sources) {
+  try {
+    const git = (args) => execFileSync('git', [...args, '--', ...sources], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    if (git(['status', '--porcelain'])) return AUJOURDHUI;
+    return git(['log', '-1', '--format=%cs']) || AUJOURDHUI;
+  } catch { return AUJOURDHUI; }
 }
+const SOURCES_COMMUNES = ['programme.mjs', 'modeles/commun.mjs'];
+const fichiersVillages = villages.map((v) => v.fichier);
 
-// 3. Ecrire le site : chaque page, une fois par langue
+// 4. Ecrire le site : chaque page, une fois par langue
 const PAGES = [
-  { chemin: '', rendu: () => pageAccueil(villages) },
-  ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: () => pageVillage(v) })),
-  { chemin: 'a-propos/', rendu: () => pageAPropos(villages) },
-  { chemin: 'mentions-legales/', rendu: () => pageMentions(villages) },
+  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...fichiersVillages] })),
+  ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`] })),
 ];
-const dossierPage = (lang, chemin) => join(SORTIE, lang === 'fr' ? 'fr' : '', chemin);
+for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
+const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
 
 await rm(SORTIE, { recursive: true, force: true });
 await mkdir(SORTIE, { recursive: true });
 await cp('public', SORTIE, { recursive: true });
 await cp('images', `${SORTIE}/images`, { recursive: true });
-for (const lang of LANGUES) {
-  contexte(lang);
-  for (const p of PAGES) {
-    const dossier = dossierPage(lang, p.chemin);
+for (const lang of CODES_LANGUES) {
+  const o = outils(lang);
+  for (const pg of PAGES) {
+    const dossier = dossierPage(lang, pg.chemin);
     await mkdir(dossier, { recursive: true });
-    await writeFile(join(dossier, 'index.html'), p.rendu());
+    await writeFile(join(dossier, 'index.html'), pg.rendu(o, pg.dateMaj));
   }
 }
 // Le domaine nominamemoria.org est declare dans public/CNAME (copie avec le reste de public/).
 
-// 4. Referencement : sitemap.xml (avec les versions linguistiques) et robots.txt
-const urlDe = (lang, chemin) => `${PROGRAMME.adresse}${lang === 'fr' ? 'fr/' : ''}${chemin}`;
-const entrees = PAGES.flatMap((p) => LANGUES.map((lang) => [
+// 5. Referencement : sitemap.xml (avec les versions linguistiques), robots.txt et llms.txt
+const urlDe = (lang, chemin) => `${PROGRAMME.adresse}${LANGUES[lang].prefixe}${chemin}`;
+const entrees = PAGES.flatMap((pg) => CODES_LANGUES.map((lang) => [
   '  <url>',
-  `    <loc>${urlDe(lang, p.chemin)}</loc>`,
-  `    <lastmod>${DATE_MAJ}</lastmod>`,
-  ...LANGUES.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${urlDe(l, p.chemin)}"/>`),
-  `    <xhtml:link rel="alternate" hreflang="x-default" href="${urlDe('en', p.chemin)}"/>`,
+  `    <loc>${urlDe(lang, pg.chemin)}</loc>`,
+  `    <lastmod>${pg.dateMaj}</lastmod>`,
+  ...CODES_LANGUES.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${urlDe(l, pg.chemin)}"/>`),
+  `    <xhtml:link rel="alternate" hreflang="x-default" href="${urlDe(LANGUE_DEFAUT, pg.chemin)}"/>`,
   '  </url>',
 ].join('\n')));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -126,9 +208,11 @@ ${entrees.join('\n')}
 </urlset>
 `;
 await writeFile(`${SORTIE}/sitemap.xml`, sitemap);
-await ecrireReferencement({ sortie: SORTIE, villages, urlDe });
+const dateSite = PAGES.map((pg) => pg.dateMaj).sort().at(-1);
+await ecrireReferencement({ sortie: SORTIE, villages, urlDe, dateMaj: dateSite });
 
-// 5. Controler le HTML produit : chaque lien interne, chaque ressource et chaque ancre doivent exister
+// 6. Controler le HTML produit : chaque lien interne, chaque ressource et chaque ancre doivent exister,
+// et aucun texte manquant (« undefined ») ne doit apparaitre.
 const problemes = [];
 const cacheIds = new Map();
 const lesIds = (html) => [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
@@ -147,6 +231,7 @@ async function pagesHtml(dossier) {
 }
 for (const fichier of await pagesHtml(SORTIE)) {
   const html = await readFile(fichier, 'utf8');
+  for (const m of html.matchAll(/.{0,40}(?:\bundefined\b|\[object Object\]).{0,40}/g)) problemes.push(`${fichier} : texte manquant (« ${m[0].trim()} »).`);
   const liens = [...html.matchAll(/(?:href|src)="([^"]*)"/g)].map((m) => m[1]);
   liens.push(...[...html.matchAll(/url\('([^']+)'\)/g)].map((m) => m[1]));
   const tous = lesIds(html);
@@ -164,8 +249,8 @@ for (const fichier of await pagesHtml(SORTIE)) {
   }
 }
 if (problemes.length) {
-  console.error('Le site a été écrit mais le contrôle des liens a échoué :\n- ' + problemes.join('\n- '));
+  console.error('Le site a été écrit mais le contrôle du HTML a échoué :\n- ' + problemes.join('\n- '));
   process.exit(1);
 }
 
-console.log(`Site construit dans ${SORTIE}/ : ${PAGES.length} pages x ${LANGUES.length} langues (${villages.length} village(s) : ${villages.map((v) => v.nom).join(', ')}). Liens internes vérifiés.`);
+console.log(`Site construit dans ${SORTIE}/ : ${PAGES.length} pages x ${CODES_LANGUES.length} langues (${villages.length} village(s) : ${villages.map((v) => v.nom).join(', ')}). Liens internes vérifiés.`);

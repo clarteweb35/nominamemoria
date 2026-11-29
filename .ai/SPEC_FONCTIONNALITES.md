@@ -29,10 +29,12 @@ Contrainte pour la version anglaise : un don américain n'est pas déductible au
 ### 3.1 Bilinguisme
 - Une URL par langue : anglais à la racine, français sous `/fr/`. Chaque page a son équivalent dans l'autre langue (`hreflang`, `x-default` = anglais).
 - Sélecteur FR/EN = liens. `?lang=fr` (liens existants d'a3pc.fr) redirige vers le français. Le choix du visiteur est mémorisé (localStorage) et ne redirige que depuis la page anglaise.
-- Aucun texte visible sans ses deux langues : le build le vérifie.
+- Aucun texte visible sans toutes ses langues (texte non vide) : le build le vérifie, dans les villages comme dans `programme.mjs`. Les langues sont déclarées une seule fois (`LANGUES`, `modeles/commun.mjs`).
 
 ### 3.2 Pages village générées depuis `villages/<slug>.mjs`
-- Champs obligatoires : `slug nom statut lieu periode resume association images titre accroche chiffres recit frise dons recherche transparence final liens` ; facultatifs : `explorer`, `seo`, `faq`, `pilote`, `ordre`.
+- Champs obligatoires (y compris imbriqués, liste `OBLIGATOIRES` de `construire.mjs`) : `slug nom statut lieu periode resume association archives credits images.{entete,final,partage} titre accroche chiffres recit.* frise.* dons.{intro,cartes} recherche.* transparence final.* liens` ; facultatifs : `explorer`, `seo`, `faq`, `pilote`, `ordre`, `premierRegistre`.
+- `association: 'porteur'` quand l'association du village est celle qui porte le programme (ses faits viennent de `PROGRAMME.porteur`) ; sinon un objet `{ sigle, nom, logo, site, courrielInverse, adresse, numero }`.
+- `credits` (sources et droits des images) est repris dans les mentions légales ; `images.partage` est l'image des réseaux sociaux (JPG 1200 × 630).
 - Cartes de don : lien de paiement (HelloAsso, nouvel onglet) ou e-mail pré-rempli. Encadré de confiance avant les dons (le nom sur HelloAsso est celui de l'association locale).
 - Document d'archive cliquable en plein écran (`data-agrandir`, balise `dialog`), légende avec source et lien vers la transcription.
 
@@ -55,13 +57,14 @@ Contrainte pour la version anglaise : un don américain n'est pas déductible au
 
 ## 4. Contrôles du build (`node construire.mjs`)
 
-Refus de construire, avec le détail, si : champ obligatoire manquant ; langue manquante (`fr` sans `en`) ; plusieurs villages pilotes ; slug dupliqué, invalide ou réservé (`fr a-propos mentions-legales images icones`) ; image citée absente ; adresse externe non `https://` ou invalide ; fichier commun absent ; description SEO trop longue. Après écriture : chaque lien interne, ressource et ancre du HTML produit doit exister, sans `id` en double. Les liens externes ne sont pas testés en ligne.
+Refus de construire, avec le détail, si : champ obligatoire manquant (y compris imbriqué, et `lien` ou `sujet` sur chaque carte de don) ; texte manquant ou vide dans une langue (villages et `programme.mjs`) ; image de partage qui n'est pas un JPG 1200 × 630 ; plusieurs villages pilotes ; slug dupliqué, invalide ou réservé (pages du programme, dossiers de langue, `images icones polices` : liste dérivée) ; image citée absente ; adresse externe non `https://` ou invalide ; fichier commun absent ; description SEO trop longue. Après écriture : chaque lien interne, ressource et ancre du HTML produit doit exister, sans `id` en double, et aucun « undefined » ni « [object Object] » ne doit apparaître (texte manquant). Les liens externes ne sont pas testés en ligne.
 
 ## 5. Contraintes
 
 - Site 100 % statique, Node pur (aucune dépendance), construit par GitHub Actions et servi par GitHub Pages ; domaine `nominamemoria.org` (fichier `public/CNAME`).
 - Pas de mot de passe ni de FTP ; liens relatifs (le site marche aussi ouvert depuis `dist/`).
-- Polices Google Fonts (Fraunces, Inter, Cinzel Decorative limité aux lettres N et M).
+- Polices hébergées sur le site (`public/polices/`, licence SIL OFL : Fraunces, Inter, Cinzel Decorative réduite aux lettres N et M) : rien n'est demandé à Google.
+- Date « Mis à jour le » et `lastmod` du sitemap : dernier commit des fichiers sources de chaque page (le workflow récupère tout l'historique, `fetch-depth: 0`).
 - Ne publier que des faits sourcés ; citer la cote des archives.
 
 ## 6. Hors périmètre actuel

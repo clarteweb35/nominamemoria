@@ -21,7 +21,17 @@ export const PROGRAMME = {
     site: 'https://a3pc.fr/',
     siege: "4 allée de l'École, Chaumeré, 35113 Domagné, France",
     rna: 'W351007269',
-    declaration: { fr: 'déclarée en préfecture le 27 septembre 2026', en: 'registered with the prefecture on 27 September 2026' },
+    // Date de declaration en prefecture (AAAA-MM-JJ) : ecrite en toutes lettres par les pages, et date de fondation pour les moteurs.
+    dateDeclaration: '2026-09-27',
+    // Assemblee generale constitutive, ou le bureau ci-dessous a ete elu (AAAA-MM-JJ).
+    dateAssemblee: '2026-09-27',
+    // Traduction du nom complet, pour les lecteurs anglophones.
+    nomTraduit: 'Association for the Promotion of the Chaumeré area',
+    // Presentation courte (page « Qui sommes-nous ? »), apres « L'A3PC (nom complet) est une ».
+    presentation: {
+      fr: 'association de bénévoles de Chaumeré, un village de Bretagne. Elle fait vivre le village et a lancé le déchiffrement de ses archives avec l’aide de l’intelligence artificielle.',
+      en: 'volunteer-run association in Chaumeré, a village in Brittany, France. It keeps village life going and started deciphering the village archives with the help of artificial intelligence.',
+    },
     directeurPublication: { fr: 'Julien GUILLOIS, président de l’A3PC', en: 'Julien GUILLOIS, president of A3PC' },
     // Logo (copie dans images/programme/) et bureau elu a l'assemblee generale constitutive du 27/09/2026 (publie sur a3pc.fr).
     logo: 'images/programme/logo-a3pc.jpg',
@@ -86,7 +96,9 @@ export const SEO = {
 
 // Questions frequentes de l'accueil (balises HTML simples permises dans les reponses).
 // Elles sont affichees sur la page ET declarees aux moteurs de recherche et aux IA (schema.org FAQPage).
-export const FAQ = [
+// Fonction du village pilote : aucun nom de village n'est ecrit ici, il vient de son fichier.
+const p = PROGRAMME.porteur;
+export const FAQ = (pilote) => [
   {
     q: { fr: 'Qu’est-ce que Nomina Memoria ?', en: 'What is Nomina Memoria?' },
     r: {
@@ -111,22 +123,22 @@ export const FAQ = [
   {
     q: { fr: 'Où trouver les registres paroissiaux de mon village ?', en: 'Where can I find the parish registers of my village?' },
     r: {
-      fr: 'En France, les registres paroissiaux et d’état civil anciens sont conservés par les services d’archives départementales, et beaucoup sont numérisés et consultables en ligne gratuitement. Pour Chaumeré, ce sont les Archives départementales d’Ille-et-Vilaine. ThotSync, l’outil développé par l’A3PC, télécharge les archives en ligne d’Ille-et-Vilaine : il est gratuit pour tous les adhérents, il n’est pas nécessaire d’être de Chaumeré. Attention : il s’appuie sur le site des archives d’Ille-et-Vilaine et ne fonctionne que tant que son interface ne change pas.',
-      en: 'In France, old parish and civil registers are kept by the departmental archives, and many are digitised and free to browse online. For Chaumeré, that is the Archives départementales d’Ille-et-Vilaine. ThotSync, the tool developed by A3PC, downloads the online archives of Ille-et-Vilaine: it is free for all members, and you do not need to be from Chaumeré. Note that it relies on the Ille-et-Vilaine archives website and only works as long as its interface does not change.',
+      fr: `En France, les registres paroissiaux et d’état civil anciens sont conservés par les services d’archives départementales, et beaucoup sont numérisés et consultables en ligne gratuitement. Pour ${pilote.nom}, ce sont les ${pilote.archives}. ThotSync, l’outil développé par l’${p.nom}, télécharge les archives en ligne d’Ille-et-Vilaine : il est gratuit pour tous les adhérents, il n’est pas nécessaire d’être de ${p.commune}. Attention : il s’appuie sur le site des archives d’Ille-et-Vilaine et ne fonctionne que tant que son interface ne change pas.`,
+      en: `In France, old parish and civil registers are kept by the departmental archives, and many are digitised and free to browse online. For ${pilote.nom}, that is the ${pilote.archives}. ThotSync, the tool developed by ${p.nom}, downloads the online archives of Ille-et-Vilaine: it is free for all members, and you do not need to be from ${p.commune}. Note that it relies on the Ille-et-Vilaine archives website and only works as long as its interface does not change.`,
     },
   },
   {
     q: { fr: 'Puis-je retrouver mes ancêtres dans ces archives ?', en: 'Can I find my ancestors in these archives?' },
     r: {
-      fr: 'Si vos ancêtres viennent d’un village dont nous avons transcrit les registres, oui : pour Chaumeré, la recherche de noms est gratuite en ligne sur le site de l’A3PC. Sinon, vous pouvez lancer le programme dans le village de vos ancêtres : il est fait pour être copié.',
-      en: 'If your ancestors came from a village whose registers we have transcribed, yes: for Chaumeré, name search is free online on the A3PC website. Otherwise you can start the programme in your ancestors’ village: it is made to be copied.',
+      fr: `Si vos ancêtres viennent d’un village dont nous avons transcrit les registres, oui : pour ${pilote.nom}, la recherche de noms est gratuite en ligne sur le site de l’${pilote.association.sigle} (${pilote.association.site}). Sinon, vous pouvez lancer le programme dans le village de vos ancêtres : il est fait pour être copié.`,
+      en: `If your ancestors came from a village whose registers we have transcribed, yes: for ${pilote.nom}, name search is free online on the ${pilote.association.sigle} website (${pilote.association.site}, in French). Otherwise you can start the programme in your ancestors’ village: it is made to be copied.`,
     },
   },
   {
     q: { fr: 'Comment lancer le programme dans mon village ?', en: 'How can I start the programme in my village?' },
     r: {
-      fr: 'Il faut une association locale (ou quelques habitants prêts à en créer une), des archives consultables en ligne, quelques bénévoles curieux, un ordinateur et un abonnement d’IA. Nous apportons la méthode de lecture et de vérification, les outils, le modèle de site bilingue et le retour d’expérience de Chaumeré. Écrivez-nous depuis le bloc « Et votre village ? », en bas de l’accueil.',
-      en: 'You need a local association (or a few residents ready to start one), archives available online, a few curious volunteers, a computer and an AI subscription. We provide the reading and checking method, the tools, the bilingual website template and the experience of Chaumeré. Write to us from the “What about your village?” block at the bottom of the home page.',
+      fr: `Il faut une association locale (ou quelques habitants prêts à en créer une), des archives consultables en ligne, quelques bénévoles curieux, un ordinateur et un abonnement d’IA. Nous apportons la méthode de lecture et de vérification, les outils, le modèle de site bilingue et le retour d’expérience de ${pilote.nom}. Pour commencer, écrivez à l’${p.nom} depuis le lien « Nous parler de votre village » de nominamemoria.org.`,
+      en: `You need a local association (or a few residents ready to start one), archives available online, a few curious volunteers, a computer and an AI subscription. We provide the reading and checking method, the tools, the bilingual website template and the experience of ${pilote.nom}. To get started, write to ${p.nom} through the “Tell us about your village” link on nominamemoria.org.`,
     },
   },
   {
@@ -146,22 +158,22 @@ export const FAQ = [
   {
     q: { fr: 'Comment une université ou une fondation peut-elle s’associer au programme ?', en: 'How can a university or a foundation get involved?' },
     r: {
-      fr: 'En finançant la recherche (abonnements d’IA, matériel, temps de vérification), en proposant des projets d’étudiants, des stages ou une relecture experte, ou en étudiant les données : démographie historique, paléographie assistée par IA, humanités numériques. Écrivez-nous depuis la section « Universités, chercheurs, mécènes ».',
-      en: 'By funding the research (AI subscriptions, equipment, time to verify every record), by offering student projects, internships or expert review, or by studying the data: historical demography, AI-assisted palaeography, digital humanities. Write to us from the “Universities, foundations, patrons” section.',
+      fr: `En finançant la recherche (abonnements d’IA, matériel, temps de vérification), en proposant des projets d’étudiants, des stages ou une relecture experte, ou en étudiant les données : démographie historique, paléographie assistée par IA, humanités numériques. Écrivez à l’${p.nom} depuis le bouton « Proposer un partenariat » de nominamemoria.org.`,
+      en: `By funding the research (AI subscriptions, equipment, time to verify every record), by offering student projects, internships or expert review, or by studying the data: historical demography, AI-assisted palaeography, digital humanities. Write to ${p.nom} through the “Discuss a partnership or a grant” button on nominamemoria.org.`,
     },
   },
   {
     q: { fr: 'Qui est derrière le programme, et où va mon don ?', en: 'Who is behind the programme, and where does my gift go?' },
     r: {
-      fr: 'Le programme est lancé par l’<strong>A3PC</strong> (Association pour la Promotion du Pays de Chaumeré), association loi 1901 de Chaumeré, en France (RNA W351007269). Votre don va directement à l’association locale du village que vous choisissez ; sur HelloAsso, vous verrez son nom complet.',
-      en: 'The programme was launched by <strong>A3PC</strong> (Association pour la Promotion du Pays de Chaumeré), a French non-profit under the 1901 law based in Chaumeré, France (RNA W351007269). Your gift goes directly to the local association of the village you choose; on HelloAsso you will see its full name.',
+      fr: `Le programme est lancé par l’<strong>${p.nom}</strong> (${p.nomComplet}), association loi 1901 de ${p.commune}, en France (RNA ${p.rna}). Votre don va directement à l’association locale du village que vous choisissez ; sur HelloAsso, vous verrez son nom complet.`,
+      en: `The programme was launched by <strong>${p.nom}</strong> (${p.nomComplet}), a French non-profit under the 1901 law based in ${p.commune}, France (RNA ${p.rna}). Your gift goes directly to the local association of the village you choose; on HelloAsso you will see its full name.`,
     },
   },
   {
     q: { fr: 'Mon don donne-t-il droit à un reçu fiscal ?', en: 'Does my gift entitle me to a tax receipt?' },
     r: {
       fr: 'Pas à ce stade. Une demande de rescrit mécénat est en préparation : aucun reçu fiscal ni avantage fiscal n’est garanti, en France comme à l’étranger.',
-      en: 'Not at this stage. A request for a tax-deductibility ruling is being prepared with the French tax authorities: no tax receipt or tax benefit can be promised, in France or abroad. A3PC is a French non-profit, not a US 501(c)(3) organisation.',
+      en: `Not at this stage. A request for a tax-deductibility ruling is being prepared with the French tax authorities: no tax receipt or tax benefit can be promised, in France or abroad. ${p.nom} is a French non-profit, not a US 501(c)(3) organisation.`,
     },
   },
 ];

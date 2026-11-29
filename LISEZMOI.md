@@ -70,7 +70,7 @@ puis ouvrir `dist/index.html` par double-clic.
 
 1. Copier `villages/chaumere.mjs` en `villages/<nom>.mjs` (minuscules, sans accent, ex. `pire.mjs`). Retirer la ligne `pilote: true` (elle désigne Chaumeré, dont la photo illustre l'accueil).
 2. Dans ce fichier : changer `slug` (le même nom, ex. `'pire'`), `ordre` (2, 3…), puis **chaque texte, en français ET en anglais**.
-3. Mettre les photos dans `images/<nom>/` avec les noms indiqués dans le fichier (`images.entete`, `images.final`, `recit.figure.src`, `association.logo`).
+3. Mettre les photos dans `images/<nom>/` avec les noms indiqués dans le fichier (`images.entete`, `images.final`, `images.partage` en JPG de 1200 × 630, `recit.figure.src`, `association.logo`). Remplacer `association: 'porteur'` par la fiche de l'association locale du village (voir le commentaire dans le fichier), et adapter `archives` et `credits`.
 4. Lancer `node construire.mjs` : il refuse de construire si un champ, une photo ou une traduction manque, et dit lequel.
 5. Envoyer sur GitHub : le site se met à jour en quelques minutes.
 

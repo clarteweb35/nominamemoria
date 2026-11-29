@@ -1,6 +1,11 @@
 // Village de Chaumere (village pilote). Pour un nouveau village : copier ce fichier sous villages/<nom>.mjs,
 // mettre ses photos dans images/<nom>/, puis remplacer chaque texte. Regle : ne publier que des faits sources.
 // Faits repris du site de l'A3PC (a3pc.fr : Histoire, Archives, Adhesion, mentions legales).
+import { PROGRAMME } from '../programme.mjs';
+import { dateLongue } from '../modeles/commun.mjs';
+
+// L'association du village est ici le porteur du programme : ses faits (RNA, date) viennent de programme.mjs.
+const A3PC = PROGRAMME.porteur;
 
 // Annee du plus ancien registre conserve : source unique, reprise dans tous les textes de ce fichier.
 const PREMIER_REGISTRE = 1602;
@@ -27,20 +32,24 @@ export default {
     en: `A former Breton parish with registers from ${PREMIER_REGISTRE}. Over 150 registers and documents already deciphered.`,
   },
 
-  association: {
-    sigle: 'A3PC',
-    nom: 'Association pour la Promotion du Pays de Chaumeré',
-    logo: 'logo-association.jpg',
-    site: 'https://a3pc.fr/',
-    courrielInverse: 'moc.liamg@cp3a.tcatnoc',
-    adresse: 'Chaumeré, 35113 Domagné, France',
-    numero: 'RNA W351007269',
-  },
+  // Association locale qui recoit les dons. 'porteur' : c'est l'association qui porte le programme (PROGRAMME.porteur).
+  // Pour un autre village : un objet { sigle, nom, logo, site, courrielInverse, adresse, numero } (logo dans images/<slug>/).
+  association: 'porteur',
 
-  // Photos (dans images/chaumere/).
+  // Service d'archives qui conserve les registres du village (nom propre, identique dans les deux langues).
+  archives: 'Archives départementales d’Ille-et-Vilaine',
+
+  // Photos (dans images/chaumere/). partage : image des reseaux sociaux, JPG de 1200 x 630 (verifie au build).
   images: {
     entete: 'eglise.webp',
     final: 'cadastre-1830.webp',
+    partage: 'partage.jpg',
+  },
+
+  // Sources et droits des documents et photos de cette page (repris dans les mentions legales).
+  credits: {
+    fr: 'Documents des Archives départementales d’Ille-et-Vilaine (registre paroissial de 1609, cote 10 NUM 35074/1 ; cadastre de 1830, cote 3 P 74) : réutilisation libre à condition de citer la source et la cote. Photographie de l’église Saint-Médard de Chaumeré : reprise du site de l’A3PC.',
+    en: 'Documents from the Archives départementales d’Ille-et-Vilaine (1609 parish register, reference 10 NUM 35074/1; 1830 land survey, reference 3 P 74): free reuse provided the source and reference are cited. Photograph of the Saint-Médard church in Chaumeré: taken from the A3PC website.',
   },
 
   titre: {
@@ -205,7 +214,7 @@ export default {
 
   // Paragraphes de l'encart « Qui sommes-nous ? » (le HTML simple comme <strong> est autorise).
   transparence: [
-    { fr: 'Le projet est porté par l’<strong>A3PC</strong>, Association pour la Promotion du Pays de Chaumeré : association loi 1901, siège à Chaumeré (35113 Domagné), déclarée le 27 septembre 2026 et publiée au Journal officiel des associations sous le numéro RNA W351007269.', en: 'The project is run by <strong>A3PC</strong> (Association pour la Promotion du Pays de Chaumeré), a French non-profit under the 1901 law, based in Chaumeré (35113 Domagné, France), registered on 27 September 2026 and published in the French Official Journal of associations, RNA number W351007269.' },
+    { fr: `Le projet est porté par l’<strong>${A3PC.nom}</strong>, ${A3PC.nomComplet} : association loi 1901, siège à Chaumeré (35113 Domagné), déclarée le ${dateLongue(A3PC.dateDeclaration, 'fr')} et publiée au Journal officiel des associations sous le numéro RNA ${A3PC.rna}.`, en: `The project is run by <strong>${A3PC.nom}</strong> (${A3PC.nomComplet}), a French non-profit under the 1901 law, based in Chaumeré (35113 Domagné, France), registered on ${dateLongue(A3PC.dateDeclaration, 'en')} and published in the French Official Journal of associations, RNA number ${A3PC.rna}.` },
     { fr: 'Une demande de rescrit mécénat est en préparation. <strong>Aucun reçu fiscal ni avantage fiscal n’est garanti à ce stade</strong>, en France comme à l’étranger.', en: 'A request for a tax-deductibility ruling is being prepared with the French tax authorities. <strong>No tax receipt or tax benefit can be promised at this stage</strong>, in France or abroad. A3PC is not a US 501(c)(3) organisation.' },
     { fr: 'Pour tout savoir sur l’association, ses fêtes de village et son bureau : <a href="https://a3pc.fr/association/" target="_blank" rel="noopener"><strong>en voir plus sur a3pc.fr</strong></a>.', en: 'To learn more about the association, its village events and its board: <a href="https://a3pc.fr/association/" target="_blank" rel="noopener"><strong>see more on a3pc.fr</strong></a> (in French).' },
   ],
