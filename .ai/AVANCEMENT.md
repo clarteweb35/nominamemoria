@@ -22,6 +22,11 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - **Architecture** : table unique `LANGUES` (plus de `'fr'`/`'en'` en dur dans le code, script.js compris) ; plus d'état global de langue (`outils(lang)` passé aux modèles) ; textes de Chaumeré sortis des modèles (`apropos`, `mentions`) et de la FAQ (`FAQ(pilote)`) ; A3PC décrite une seule fois (`association: 'porteur'`) ; nouveaux champs village `archives`, `credits`, `images.partage`.
 - Build plus strict : champs imbriqués, textes vides, langues de `programme.mjs`, cartes de don sans lien ni sujet, « undefined » dans le HTML, slugs réservés dérivés des listes.
 
+## Fait, pas encore commité (30/11/2026, SEO)
+
+- Analyse SEO : 64/100 (technique solide ; faiblesses : peu de contenu, presque aucun lien entrant, H1 sans mots-clés).
+- H1 avec mots-clés (ligne dorée intégrée au titre, rendu inchangé), page 404 bilingue (`modeles/introuvable.mjs`), images dans le sitemap.
+
 ## En cours
 
 - Rien.
@@ -32,6 +37,8 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Activer « Enforce HTTPS » dans GitHub Pages si ce n'est pas fait ; passer les liens d'a3pc.fr en https.
 - Changer le mot de passe FTP OVH (il a circulé en clair) ou résilier l'hébergement OVH gratuit devenu inutile ; vérifier que le titulaire du domaine est l'A3PC.
 - Rescrit mécénat (don déductible) : en préparation côté association ; le site ne promet rien tant qu'il n'est pas obtenu.
+- SEO, à faire hors code : liens entrants (pages d'a3pc.fr, FamilySearch Research Wiki, Geneanet, Cyndi's List, presse locale, universités) ; Bing Webmaster Tools ; suivi Search Console.
+- SEO, contenu à valider par l'utilisateur : pages par nom de famille (anglais, pour les généalogistes américains), guide « How to read 17th-century French parish registers ».
 - Pistes : mot du président (FR/EN), vraie campagne de dons HelloAsso dédiée, d'autres villages, dictionnaire central des textes d'interface (aujourd'hui écrits dans les modèles), test de liens externes en ligne, tests du HTML produit (validité).
 
 ## Décisions importantes

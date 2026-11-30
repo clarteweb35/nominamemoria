@@ -12,6 +12,7 @@ import { pageAccueil } from './modeles/accueil.mjs';
 import { pageVillage } from './modeles/village.mjs';
 import { pageMentions } from './modeles/mentions.mjs';
 import { pageAPropos } from './modeles/apropos.mjs';
+import { pageIntrouvable } from './modeles/introuvable.mjs';
 import { ecrireReferencement } from './referencement.mjs';
 
 const SORTIE = 'dist';
@@ -171,9 +172,11 @@ const SOURCES_COMMUNES = ['programme.mjs', 'modeles/commun.mjs'];
 const fichiersVillages = villages.map((v) => v.fichier);
 
 // 4. Ecrire le site : chaque page, une fois par langue
+// images : photos montrees par la page, declarees dans le sitemap (recherche d'images).
+const imagesVillage = (v) => [v.images.entete, v.recit.figure.src, v.images.final].map((f) => `images/${v.slug}/${f}`);
 const PAGES = [
-  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...fichiersVillages] })),
-  ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`] })),
+  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
+  ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
 ];
 for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
 const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
@@ -190,6 +193,8 @@ for (const lang of CODES_LANGUES) {
     await writeFile(join(dossier, 'index.html'), pg.rendu(o, pg.dateMaj));
   }
 }
+// Page « introuvable » : une seule, a la racine (GitHub Pages la sert pour toute adresse inconnue), hors sitemap.
+await writeFile(join(SORTIE, '404.html'), pageIntrouvable(villages, outils(LANGUE_DEFAUT), dateSources([...SOURCES_COMMUNES, 'modeles/introuvable.mjs'])));
 // Le domaine nominamemoria.org est declare dans public/CNAME (copie avec le reste de public/).
 
 // 5. Referencement : sitemap.xml (avec les versions linguistiques), robots.txt et llms.txt
@@ -200,10 +205,11 @@ const entrees = PAGES.flatMap((pg) => CODES_LANGUES.map((lang) => [
   `    <lastmod>${pg.dateMaj}</lastmod>`,
   ...CODES_LANGUES.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${urlDe(l, pg.chemin)}"/>`),
   `    <xhtml:link rel="alternate" hreflang="x-default" href="${urlDe(LANGUE_DEFAUT, pg.chemin)}"/>`,
+  ...pg.images.map((img) => `    <image:image><image:loc>${PROGRAMME.adresse}${img}</image:loc></image:image>`),
   '  </url>',
 ].join('\n')));
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entrees.join('\n')}
 </urlset>
 `;

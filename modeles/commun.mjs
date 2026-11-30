@@ -140,10 +140,12 @@ export function outils(lang) {
    * dateMaj : date (AAAA-MM-JJ) du dernier changement des fichiers sources de la page, calculee par construire.mjs.
    * imageFond : grande image de l'en-tete (fond CSS), prechargee pour un affichage plus rapide.
    * action : action schema.org proposee par la page (faire un don).
+   * erreur : page « introuvable » (404) : pas indexee, sans adresse canonique ni versions linguistiques ;
+   *   le selecteur de langue mene a l'accueil de chaque langue.
    */
-  function page({ titre, description, chemin, racine, dateMaj, imagePartage, imageAlt, imageFond, nomFil, aPropos, action, marque, boutonHaut, contenu, pied, donnees = [] }) {
+  function page({ titre, description, chemin, racine, dateMaj, imagePartage, imageAlt, imageFond, nomFil, aPropos, action, marque, boutonHaut, contenu, pied, donnees = [], erreur = false }) {
     const urlLangue = (l) => PROGRAMME.adresse + LANGUES[l].prefixe + chemin;
-    const hrefLangue = (l) => (racine + LANGUES[l].prefixe + chemin) || './';
+    const hrefLangue = (l) => (racine + LANGUES[l].prefixe + (erreur ? '' : chemin)) || './';
     const urlPage = urlLangue(lang);
     const urlImage = imagePartage ? PROGRAMME.adresse + imagePartage : '';
     const autres = CODES_LANGUES.filter((l) => l !== lang);
@@ -154,7 +156,7 @@ export function outils(lang) {
       '@graph': [
         noeudPorteur(),
         { '@type': 'WebSite', '@id': `${PROGRAMME.adresse}#site`, name: PROGRAMME.nom, url: PROGRAMME.adresse, inLanguage: CODES_LANGUES, publisher: { '@id': `${PROGRAMME.porteur.site}#association` } },
-        {
+        ...(erreur ? [] : [{
           '@type': 'WebPage',
           '@id': `${urlPage}#page`,
           url: urlPage,
@@ -167,8 +169,8 @@ export function outils(lang) {
           ...(aPropos ? { about: aPropos } : {}),
           ...(action ? { potentialAction: action } : {}),
           ...(chemin ? { breadcrumb: { '@id': `${urlPage}#fil` } } : {}),
-        },
-        ...(chemin ? [{
+        }]),
+        ...(chemin && !erreur ? [{
           '@type': 'BreadcrumbList',
           '@id': `${urlPage}#fil`,
           itemListElement: [
@@ -186,16 +188,16 @@ export function outils(lang) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${titre}</title>
 <meta name="description" content="${attr(description)}">
-<link rel="canonical" href="${urlPage}">
+${erreur ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${urlPage}">
 ${CODES_LANGUES.map((l) => `<link rel="alternate" hreflang="${l}" href="${urlLangue(l)}">`).join('\n')}
-<link rel="alternate" hreflang="x-default" href="${urlLangue(LANGUE_DEFAUT)}">
+<link rel="alternate" hreflang="x-default" href="${urlLangue(LANGUE_DEFAUT)}">`}
 <meta property="og:locale" content="${LANGUES[lang].locale}">
 ${autres.map((l) => `<meta property="og:locale:alternate" content="${LANGUES[l].locale}">`).join('\n')}
 <meta property="og:site_name" content="${PROGRAMME.nom}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${attr(titre)}">
 <meta property="og:description" content="${attr(description)}">
-<meta property="og:url" content="${urlPage}">
+${erreur ? '' : `<meta property="og:url" content="${urlPage}">`}
 ${urlImage ? `<meta property="og:image" content="${urlImage}">\n<meta property="og:image:width" content="${PARTAGE.largeur}">\n<meta property="og:image:height" content="${PARTAGE.hauteur}">\n<meta property="og:image:alt" content="${attr(imageAlt || titre)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
 <!-- Icone NM en Cinzel Decorative (images faites a partir de la police : une icone ne peut pas charger de police web) -->
 <link rel="icon" type="image/png" sizes="32x32" href="${racine}icones/icone-32.png">

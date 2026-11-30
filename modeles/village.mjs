@@ -18,8 +18,8 @@ export function pageVillage(v, o, dateMaj) {
 <!-- ============ EN-TETE ============ -->
 <section class="heros" style="background-image: linear-gradient(180deg, rgba(15,29,48,.55) 0%, rgba(15,29,48,.75) 55%, rgba(15,29,48,.97) 100%), url('${img(v.images.entete)}')">
   <div class="conteneur">
-    <span class="dates">${t(v.lieu)} · ${v.periode}</span>
-    ${bloc('h1', v.titre)}
+    <!-- La premiere ligne fait partie du titre principal : elle porte les mots que l'on cherche (registres, nom du village) -->
+    <h1><span class="dates">${t({ fr: 'Registres paroissiaux', en: 'Parish registers' })} · ${t(v.lieu)} · ${v.periode}</span>${t(v.titre)}</h1>
     ${bloc('p', v.accroche, 'accroche')}
     <div class="actions">
       <a href="#donner" class="bouton bouton-or">${t({ fr: 'Soutenir le projet', en: 'Support the project' })} →</a>

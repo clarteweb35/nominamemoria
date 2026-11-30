@@ -37,8 +37,8 @@ export function pageAccueil(villages, o, dateMaj) {
 <!-- ============ EN-TETE ============ -->
 <section class="heros heros-programme" style="background-image: linear-gradient(180deg, rgba(15,29,48,.72) 0%, rgba(15,29,48,.85) 60%, rgba(15,29,48,.98) 100%), url('${fond}')">
   <div class="conteneur">
-    <span class="dates">${t({ fr: `${pilote.lieu.fr} · registres depuis ${pilote.premierRegistre ?? pilote.periode}`, en: `Four centuries of European village archives` })}</span>
-    <h1 class="titre-programme">${nomOrne()}</h1>
+    <!-- La premiere ligne fait partie du titre principal : elle porte les mots que l'on cherche (registres paroissiaux, parish registers) -->
+    <h1 class="titre-programme"><span class="dates">${t({ fr: `Registres paroissiaux · ${pilote.lieu.fr} · depuis ${pilote.premierRegistre ?? pilote.periode}`, en: 'Four centuries of European parish registers' })}</span>${nomOrne()}</h1>
     ${bloc('p', PROGRAMME.accroche, 'sous-titre')}
     ${bloc('p', {
       fr: `Quatre siècles de vies dorment dans les registres de ${pilote.nom}, écrits à la plume, que presque personne ne sait plus lire. L’${a.sigle}, une association de bénévoles, les déchiffre avec l’intelligence artificielle, les vérifie et les publie gratuitement. Pour aller plus loin, elle a besoin de vous.`,

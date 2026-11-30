@@ -23,6 +23,7 @@ Contrainte pour la version anglaise : un don américain n'est pas déductible au
 | Village | `/<slug>/` · `/fr/<slug>/` | En-tête, chiffres clés, récit + document d'archive (agrandissable), frise, « explorer les archives » (liens a3pc.fr, facultatif), méthode, dons, universités/mécènes, transparence, FAQ du village, appel final. |
 | Qui sommes-nous | `/a-propos/` · `/fr/a-propos/` | Pourquoi deux noms (programme / association), où va le don, bureau, RNA. |
 | Mentions légales | `/mentions-legales/` · `/fr/mentions-legales/` | Éditeur, hébergeur, données personnelles, cookies, crédits. |
+| Page introuvable | `/404.html` (servie par GitHub Pages pour toute adresse inconnue) | Une seule page, dans toutes les langues, liens depuis la racine `/`, `noindex`, hors sitemap : retour à l'accueil et don. |
 
 ## 3. Fonctionnalités
 
@@ -64,6 +65,7 @@ Refus de construire, avec le détail, si : champ obligatoire manquant (y compris
 - Site 100 % statique, Node pur (aucune dépendance), construit par GitHub Actions et servi par GitHub Pages ; domaine `nominamemoria.org` (fichier `public/CNAME`).
 - Pas de mot de passe ni de FTP ; liens relatifs (le site marche aussi ouvert depuis `dist/`).
 - Polices hébergées sur le site (`public/polices/`, licence SIL OFL : Fraunces, Inter, Cinzel Decorative réduite aux lettres N et M) : rien n'est demandé à Google.
+- Référencement : la ligne dorée au-dessus du grand titre fait partie du `h1` (mots-clés : « Registres paroissiaux » / « Parish registers », lieu, période) ; le sitemap déclare les photos de chaque page (`image:image`).
 - Date « Mis à jour le » et `lastmod` du sitemap : dernier commit des fichiers sources de chaque page (le workflow récupère tout l'historique, `fetch-depth: 0`).
 - Ne publier que des faits sourcés ; citer la cote des archives.
 
