@@ -27,6 +27,12 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Analyse SEO : 64/100 (technique solide ; faiblesses : peu de contenu, presque aucun lien entrant, H1 sans mots-clés).
 - H1 avec mots-clés (ligne dorée intégrée au titre, rendu inchangé), page 404 bilingue (`modeles/introuvable.mjs`), images dans le sitemap.
 
+## Fait, pas encore commité (30/11/2026, contenu SEO)
+
+- Page « Noms de famille » de Chaumeré (`/chaumere/familles/`) : 30 noms, données recopiées du tableau publié sur a3pc.fr/archives/familles/ ; lien depuis la page du village.
+- Guide « Lire les registres paroissiaux anciens » (`guide.mjs`, `/guide/`), lié depuis le pied de toutes les pages.
+- `KIT_LIENS.md` : cibles et messages pour obtenir des liens entrants.
+
 ## En cours
 
 - Rien.
@@ -38,7 +44,7 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Changer le mot de passe FTP OVH (il a circulé en clair) ou résilier l'hébergement OVH gratuit devenu inutile ; vérifier que le titulaire du domaine est l'A3PC.
 - Rescrit mécénat (don déductible) : en préparation côté association ; le site ne promet rien tant qu'il n'est pas obtenu.
 - SEO, à faire hors code : liens entrants (pages d'a3pc.fr, FamilySearch Research Wiki, Geneanet, Cyndi's List, presse locale, universités) ; Bing Webmaster Tools ; suivi Search Console.
-- SEO, contenu à valider par l'utilisateur : pages par nom de famille (anglais, pour les généalogistes américains), guide « How to read 17th-century French parish registers ».
+- SEO, contenu : relire le guide et la page des familles ; plus tard, une page par nom quand il y aura assez de faits sourcés par nom (actes notables, hameaux), sinon ce seraient des pages vides pénalisées par Google.
 - Pistes : mot du président (FR/EN), vraie campagne de dons HelloAsso dédiée, d'autres villages, dictionnaire central des textes d'interface (aujourd'hui écrits dans les modèles), test de liens externes en ligne, tests du HTML produit (validité).
 
 ## Décisions importantes

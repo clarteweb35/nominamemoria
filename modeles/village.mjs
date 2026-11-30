@@ -77,6 +77,7 @@ ${v.explorer ? `
     <span class="surtitre">${t(v.explorer.surtitre)}</span>
     ${bloc('h2', v.explorer.titre)}
     ${bloc('p', v.explorer.intro, 'intro')}
+    ${v.familles ? `<p class="intro"><a href="familles/">${t(v.familles.titre)} →</a></p>` : ''}
     <div class="grille-explorer">
       ${v.explorer.liens.map((l) => `
       <a class="carte-lien apparait" href="${l.href}" target="_blank" rel="noopener">

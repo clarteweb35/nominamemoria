@@ -39,6 +39,8 @@ Aucun autre enregistrement A, AAAA ou CNAME pour `nominamemoria.org` et `www` (s
 | `modeles/` | La mise en page : `accueil.mjs` (page du programme), `village.mjs` (page d'un village), `commun.mjs` (en-tête, langue, pied de page). Les modèles écrivent un texte `{ fr, en }` avec `t()` / `bloc()` dans la langue en cours ; `construire.mjs` rend chaque page une fois par langue. Aucun texte propre à un village dans l'accueil : il vient du fichier du village pilote. |
 | `public/` | `style.css` (couleurs et mise en page), `script.js` (choix de langue, liens e-mail, cookies, animations), `CNAME` (le domaine). |
 | `construire.mjs` | Fabrique le site dans `dist/` (une version par langue), vérifie les villages, écrit `sitemap.xml`, puis contrôle le HTML produit. |
+| `guide.mjs` | Texte du guide « Lire les registres paroissiaux anciens » (page `/guide/`), commun à tous les villages : faits établis uniquement, textes de loi cités. |
+| `KIT_LIENS.md` | Kit pour obtenir des liens vers le site (cibles, messages prêts à envoyer, suivi des démarches). Non publié. |
 | `referencement.mjs` | Écrit `robots.txt` (moteurs de recherche et assistants IA expressément autorisés) et `llms.txt` (présentation du site pour les IA, avec les questions fréquentes). |
 | `.github/workflows/deployer.yml` | À chaque envoi sur GitHub (`main`), le site est reconstruit et publié sur GitHub Pages tout seul. |
 

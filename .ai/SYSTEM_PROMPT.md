@@ -24,7 +24,8 @@ Chaque information est définie **à un seul endroit** ; tout le reste la lit.
 | Information | Source unique |
 |---|---|
 | Nom, accroche, adresse du site, GTM, SEO et FAQ de l'accueil, méthode, porteur (nom, RNA, siège, bureau, e-mail, commune) | `programme.mjs` |
-| Tout ce qui est propre à un village (textes, chiffres, frise, dons, association locale, FAQ, SEO) | `villages/<slug>.mjs` |
+| Tout ce qui est propre à un village (textes, chiffres, frise, dons, association locale, FAQ, SEO, noms de famille) | `villages/<slug>.mjs` |
+| Texte du guide de lecture des registres | `guide.mjs` |
 | Domaine | `public/CNAME` et `PROGRAMME.adresse` (les deux doivent concorder) |
 | Liste des langues (préfixe, locale, format de date ; langue par défaut `LANGUE_DEFAUT`) | `LANGUES` dans `modeles/commun.mjs` |
 | Liste des pages et des villages | `construire.mjs` (le sitemap, `llms.txt` et les liens en sont **dérivés**, jamais écrits à la main) |

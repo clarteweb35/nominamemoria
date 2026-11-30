@@ -1,6 +1,7 @@
 // Fichiers pour les moteurs de recherche et les assistants IA : robots.txt et llms.txt (le sitemap est dans construire.mjs).
 import { writeFile } from 'node:fs/promises';
 import { PROGRAMME, FAQ } from './programme.mjs';
+import { GUIDE } from './guide.mjs';
 import { CODES_LANGUES, LANGUE_DEFAUT, texteBrut, villagePilote } from './modeles/commun.mjs';
 
 // Le contenu est fait pour etre partage : les moteurs de recherche ET les assistants IA sont expressement les bienvenus.
@@ -30,6 +31,8 @@ export async function ecrireReferencement({ sortie, villages, urlDe, dateMaj }) 
     '## Pages', '',
     ligne('Home', '', 'what the programme is, the method, the villages, how to start your village'),
     ...villages.map((v) => ligne(v.nom, `${v.slug}/`, `${texteBrut(v.resume.en)} ${v.periode}.`)),
+    ...villages.filter((v) => v.familles).map((v) => ligne(`${v.nom}: family names`, `${v.slug}/familles/`, texteBrut(v.familles.seo.description.en))),
+    ligne('Guide', 'guide/', texteBrut(GUIDE.seo.description.en)),
     ligne('About us', 'a-propos/', 'who runs the programme and where a gift goes'),
     ligne('Legal notice', 'mentions-legales/', 'publisher, hosting, personal data and cookies'),
     '', '## Frequently asked questions', '',

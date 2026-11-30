@@ -286,3 +286,19 @@ figcaption a { color: var(--bleu); font-weight: 600; }
 .faq summary:focus-visible { outline: 3px solid var(--or); outline-offset: 2px; border-radius: 14px; }
 .faq-reponse { padding: 0 22px 18px; }
 .faq-reponse p { margin: 0; color: var(--doux); }
+
+/* Pages « noms de famille » et « guide » (meme base que les pages de texte .legal) */
+.titre-familles { margin-top: 46px; }
+.index-familles { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+.index-familles a { background: #fff; border: 1px solid var(--bord); border-radius: 999px; padding: 4px 12px; color: var(--bleu); font-weight: 600; text-decoration: none; font-size: .92rem; }
+.index-familles a:hover { border-color: var(--or); }
+.grille-familles { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.famille { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 20px 22px; scroll-margin-top: 90px; }
+.famille h3 { font-size: 1.35rem; margin-bottom: .3em; }
+.famille p { margin: 0 0 .5em; font-size: .95rem; }
+.famille-recensements { color: var(--doux); font-size: .85rem !important; }
+.source-familles { color: var(--doux); font-size: .92rem; margin-top: 26px; }
+.source-familles a, .familles .surtitre a, .familles .intro a, .sommaire a { color: var(--bleu); font-weight: 600; }
+.sommaire { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 18px 28px; margin-top: 22px; }
+.sommaire ol { margin: 0; padding-left: 1.2em; line-height: 1.9; }
+.guide .rubrique em { font-style: italic; }

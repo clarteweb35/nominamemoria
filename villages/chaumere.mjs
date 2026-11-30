@@ -142,6 +142,71 @@ export default {
     ],
   },
 
+  // Noms de famille qui durent (page /chaumere/familles/, facultative). Donnees recopiees telles quelles du tableau
+  // publie sur a3pc.fr/archives/familles/ (releve de l'A3PC dans les registres et recensements transcrits).
+  // registres : nombre de registres transcrits ou le nom apparait (un registre = environ une annee) ; de / a : premiere et
+  // derniere annee dans ces registres ; siecles : siecles ou le nom est present ; habitants : nombre d'habitants portant
+  // ce nom a chaque recensement de `recensements`.
+  familles: {
+    source: 'https://a3pc.fr/archives/familles/',
+    seo: {
+      titre: {
+        fr: 'Noms de famille de Chaumeré depuis 1602 | Nomina Memoria',
+        en: 'Chaumeré, Brittany family names since 1602 | Nomina Memoria',
+      },
+      description: {
+        fr: 'Gendron, Martin, Lucas, Allain… Les 30 noms de famille les plus présents dans les registres de Chaumeré (Bretagne) depuis 1602, et aux recensements.',
+        en: 'Gendron, Martin, Lucas, Allain… The 30 most frequent family names in the Chaumeré (Brittany, France) parish registers since 1602 and censuses.',
+      },
+    },
+    titre: { fr: 'Les noms de famille de Chaumeré, de 1602 à 1911', en: 'Family names of Chaumeré, Brittany, from 1602 to 1911' },
+    intro: [
+      {
+        fr: `Certains noms traversent les siècles. <strong>45 noms de famille</strong> sont présents à la fois dans les registres du XVIIᵉ siècle, dans ceux du XVIIIᵉ et dans au moins un recensement (1872 à 1911). <strong>31 d’entre eux</strong> sont encore là au XXᵉ siècle, et <strong>deux noms</strong>, Martin et Allain, figurent dans les cinq recensements. Le premier registre transcrit est celui de ${PREMIER_REGISTRE}.`,
+        en: `Some names last for centuries. <strong>45 family names</strong> appear in the 17th-century registers, in the 18th-century registers and in at least one census (1872 to 1911). <strong>31 of them</strong> are still there in the 20th century, and <strong>two names</strong>, Martin and Allain, appear in all five censuses. The first transcribed register dates from ${PREMIER_REGISTRE}.`,
+      },
+      {
+        fr: 'Prudence : c’est un repérage par le nom, pas une généalogie. Les prénoms courants et les noms de métier (Thomas, Lucas, Marchand…) ont été écartés des comptes, qui sont donc des minimums. L’orthographe varie d’un acte à l’autre (Thébault, Thibault, Thébaud). Les registres de 1793 à 1891 ne sont pas encore transcrits : les recensements de 1872 et 1896 comblent en partie ce trou.',
+        en: 'A word of caution: this is a survey of names, not a genealogy. Common first names and occupational names (Thomas, Lucas, Marchand…) were left out of the counts, which are therefore minimums. Spelling varies from one record to the next (Thébault, Thibault, Thébaud). The 1793–1891 registers are not transcribed yet; the 1872 and 1896 censuses partly fill that gap.',
+      },
+    ],
+    recensements: [1872, 1896, 1901, 1906, 1911],
+    noms: [
+      { nom: 'Gendron', registres: 120, de: 1602, a: 1811, siecles: [17, 18, 19], habitants: [4, 1, 0, 0, 0] },
+      { nom: 'Martin', registres: 106, de: 1602, a: 1907, siecles: [17, 18, 19, 20], habitants: [6, 5, 4, 3, 2] },
+      { nom: 'Lucas', registres: 94, de: 1602, a: 1811, siecles: [17, 18, 19], habitants: [2, 0, 0, 0, 0] },
+      { nom: 'Morel', registres: 57, de: 1602, a: 1806, siecles: [17, 18, 19], habitants: [1, 0, 0, 0, 0] },
+      { nom: 'Thébault', registres: 45, de: 1673, a: 1907, siecles: [17, 18, 19, 20], habitants: [0, 1, 2, 2, 1] },
+      { nom: 'Renault', registres: 39, de: 1602, a: 1907, siecles: [17, 18, 19, 20], habitants: [0, 8, 7, 5, 7] },
+      { nom: 'Allain', registres: 36, de: 1602, a: 1903, siecles: [17, 18, 19, 20], habitants: [10, 5, 6, 5, 7] },
+      { nom: 'Gaultier', registres: 35, de: 1602, a: 1896, siecles: [17, 18, 19], habitants: [5, 0, 0, 0, 0] },
+      { nom: 'Guérin', registres: 35, de: 1602, a: 1810, siecles: [17, 18, 19, 20], habitants: [1, 1, 1, 1, 0] },
+      { nom: 'Gilbert', registres: 33, de: 1602, a: 1901, siecles: [17, 18, 19, 20], habitants: [3, 2, 2, 1, 0] },
+      { nom: 'Péan', registres: 32, de: 1602, a: 1907, siecles: [17, 18, 20], habitants: [0, 0, 0, 2, 5] },
+      { nom: 'Vissault', registres: 30, de: 1644, a: 1896, siecles: [17, 18, 19, 20], habitants: [0, 0, 1, 1, 1] },
+      { nom: 'Gérard', registres: 28, de: 1602, a: 1785, siecles: [17, 18, 19, 20], habitants: [0, 1, 1, 1, 0] },
+      { nom: 'Coulon', registres: 27, de: 1684, a: 1811, siecles: [17, 18, 19, 20], habitants: [0, 0, 1, 1, 0] },
+      { nom: 'Alain', registres: 26, de: 1657, a: 1789, siecles: [17, 18, 20], habitants: [0, 0, 1, 0, 0] },
+      { nom: 'Fouquet', registres: 24, de: 1644, a: 1811, siecles: [17, 18, 19], habitants: [2, 0, 0, 0, 0] },
+      { nom: 'Pirot', registres: 21, de: 1602, a: 1781, siecles: [17, 18, 19, 20], habitants: [0, 7, 5, 4, 3] },
+      { nom: 'Jamois', registres: 19, de: 1658, a: 1777, siecles: [17, 18, 20], habitants: [0, 0, 1, 0, 0] },
+      { nom: 'Loisel', registres: 18, de: 1602, a: 1904, siecles: [17, 18, 20], habitants: [0, 0, 1, 0, 1] },
+      { nom: 'Taillebois', registres: 18, de: 1602, a: 1905, siecles: [17, 18, 19, 20], habitants: [0, 6, 7, 3, 4] },
+      { nom: 'Morin', registres: 17, de: 1602, a: 1793, siecles: [17, 18, 19, 20], habitants: [1, 0, 0, 2, 2] },
+      { nom: 'Belin', registres: 14, de: 1602, a: 1897, siecles: [17, 18, 19, 20], habitants: [0, 2, 1, 1, 0] },
+      { nom: 'Garnier', registres: 14, de: 1602, a: 1905, siecles: [17, 18, 19, 20], habitants: [2, 1, 1, 1, 0] },
+      { nom: 'Bigot', registres: 13, de: 1602, a: 1766, siecles: [17, 18, 19], habitants: [1, 0, 0, 0, 0] },
+      { nom: 'Hervé', registres: 11, de: 1602, a: 1788, siecles: [17, 18, 19], habitants: [1, 0, 0, 0, 0] },
+      { nom: 'Huet', registres: 10, de: 1602, a: 1898, siecles: [17, 18, 19, 20], habitants: [0, 1, 1, 1, 0] },
+      { nom: 'Brunel', registres: 10, de: 1602, a: 1892, siecles: [17, 18, 19], habitants: [1, 0, 0, 0, 0] },
+      { nom: 'Geffray', registres: 10, de: 1602, a: 1784, siecles: [17, 18, 20], habitants: [0, 0, 1, 0, 0] },
+      { nom: 'Turpin', registres: 10, de: 1676, a: 1811, siecles: [17, 18, 19, 20], habitants: [0, 3, 2, 1, 0] },
+      { nom: 'Sourdrille', registres: 9, de: 1670, a: 1898, siecles: [17, 18, 19], habitants: [1, 0, 0, 0, 0] },
+    ],
+    // Lien vers le moteur de recherche de l'association (le site n'a pas d'adresse par nom).
+    recherche: 'https://a3pc.fr/archives/#recherche',
+  },
+
   frise: {
     surtitre: { fr: 'Ce que les registres nous ont déjà appris', en: 'What the registers have already told us' },
     titre: { fr: 'Quatre siècles, page après page', en: 'Four centuries, page by page' },

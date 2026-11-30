@@ -13,6 +13,9 @@ import { pageVillage } from './modeles/village.mjs';
 import { pageMentions } from './modeles/mentions.mjs';
 import { pageAPropos } from './modeles/apropos.mjs';
 import { pageIntrouvable } from './modeles/introuvable.mjs';
+import { pageGuide } from './modeles/guide.mjs';
+import { pageFamilles } from './modeles/familles.mjs';
+import { GUIDE } from './guide.mjs';
 import { ecrireReferencement } from './referencement.mjs';
 
 const SORTIE = 'dist';
@@ -25,9 +28,10 @@ function arreterSiErreurs(message) {
   process.exit(1);
 }
 
-// Pages du programme (hors villages) : modele et fichiers sources (pour la date de mise a jour).
+// Pages du programme (hors villages) : modele, fichiers de donnees propres (pour la date de mise a jour).
 const PAGES_PROGRAMME = [
   { chemin: '', modele: 'accueil', rendu: pageAccueil },
+  { chemin: 'guide/', modele: 'guide', rendu: pageGuide, donnees: ['guide.mjs'] },
   { chemin: 'a-propos/', modele: 'apropos', rendu: pageAPropos },
   { chemin: 'mentions-legales/', modele: 'mentions', rendu: pageMentions },
 ];
@@ -63,6 +67,9 @@ const OBLIGATOIRES = [
   'recherche.surtitre', 'recherche.titre', 'recherche.textes', 'recherche.pistes', 'recherche.sujet',
   'transparence', 'final.titre', 'final.texte', 'final.sujet', 'liens',
 ];
+// Page des noms de famille (facultative) : champs obligatoires du bloc `familles` et de chaque nom.
+const OBLIGATOIRES_FAMILLES = ['source', 'seo.titre', 'seo.description', 'titre', 'intro', 'recensements', 'noms', 'recherche'];
+const OBLIGATOIRES_NOM = ['nom', 'registres', 'de', 'a', 'siecles', 'habitants'];
 // Association propre au village (quand ce n'est pas 'porteur').
 const OBLIGATOIRES_ASSOCIATION = ['sigle', 'nom', 'logo', 'site', 'courrielInverse', 'adresse', 'numero'];
 const OBLIGATOIRES_CARTE = ['montant', 'titre', 'texte', 'bouton'];
@@ -120,6 +127,13 @@ for (const v of villages) {
     for (const champ of OBLIGATOIRES_CARTE) if (!carte[champ]) erreurs.push(`${nom} : le champ « dons.cartes[${i}].${champ} » manque.`);
     if (!carte.lien && !carte.sujet) erreurs.push(`${nom} : « dons.cartes[${i}] » a besoin d'un « lien » (paiement) ou d'un « sujet » (e-mail).`);
   }
+  if (v.familles) {
+    for (const champ of OBLIGATOIRES_FAMILLES) if (valeurA(v.familles, champ) === undefined) erreurs.push(`${nom} : le champ « familles.${champ} » manque.`);
+    for (const [i, x] of (v.familles.noms ?? []).entries()) {
+      for (const champ of OBLIGATOIRES_NOM) if (x[champ] === undefined) erreurs.push(`${nom} : le champ « familles.noms[${i}].${champ} » manque.`);
+      if (x.habitants?.length !== v.familles.recensements?.length) erreurs.push(`${nom} : « familles.noms[${i}].habitants » (${x.nom}) doit avoir un nombre par recensement (${v.familles.recensements?.length}).`);
+    }
+  }
   await verifierValeurs(v, 'village', v, nom);
   verifierLangues(v, 'village', nom);
   // Image de partage : JPG a la taille annoncee aux reseaux sociaux.
@@ -145,11 +159,13 @@ const pilote = villagePilote(villages);
 
 // Textes du programme : toutes les langues partout (la FAQ est celle du village pilote).
 verifierLangues({ PROGRAMME, METHODE, SEO, REPERES, FAQ: FAQ(pilote) }, 'programme', 'programme.mjs');
+verifierLangues(GUIDE, 'GUIDE', 'guide.mjs');
 // Referencement : une description de plus de 160 caracteres est tronquee par Google
 const LONGUEUR_MAX_DESCRIPTION = 160;
 for (const lang of CODES_LANGUES) {
   if (SEO.accueil.description[lang].replace('{village}', pilote.nom).length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`programme.mjs : la description de l'accueil (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
-  for (const v of villages) if (v.seo && v.seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${v.nom} : la description « seo » (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères (${v.seo.description[lang].length}).`);
+  const descriptions = [['guide.mjs', 'seo', GUIDE.seo], ...villages.flatMap((v) => [[v.nom, 'seo', v.seo], [v.nom, 'familles.seo', v.familles?.seo]])];
+  for (const [qui, champ, seo] of descriptions) if (seo && seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${qui} : la description « ${champ} » (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères (${seo.description[lang].length}).`);
 }
 // Fichiers communs que les pages reclament
 for (const fichier of [p.logo, 'public/icones/icone-32.png', 'public/icones/icone-180.png', 'public/icones/icone-512.png', 'public/style.css', 'public/script.js', 'public/CNAME']) {
@@ -175,8 +191,9 @@ const fichiersVillages = villages.map((v) => v.fichier);
 // images : photos montrees par la page, declarees dans le sitemap (recherche d'images).
 const imagesVillage = (v) => [v.images.entete, v.recit.figure.src, v.images.final].map((f) => `images/${v.slug}/${f}`);
 const PAGES = [
-  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
+  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...(pg.donnees ?? []), ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
   ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
+  ...villages.filter((v) => v.familles).map((v) => ({ chemin: `${v.slug}/familles/`, rendu: (o, d) => pageFamilles(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/familles.mjs', v.fichier], images: [] })),
 ];
 for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
 const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
