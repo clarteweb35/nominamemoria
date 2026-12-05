@@ -177,18 +177,26 @@ arreterSiErreurs('Le site n’a PAS été construit :');
 
 // 2 bis. Registres publies (rubrique Archives) : registres/<slug>.mjs et ses actes dans registres/<slug>.tsv
 const COLONNES = ['n', 'date', 'image', 'epoux', 'epoux_age_metier', 'epoux_naissance', 'epoux_parents', 'epouse', 'epouse_age_metier', 'epouse_naissance', 'epouse_parents', 'temoins', 'confiance', 'notes'];
+// Chaque type de document a ses colonnes (et celles qui peuvent rester vides).
+const TYPES = {
+  mariages: { colonnes: COLONNES, vides: ['notes'] },
+  naissances: { colonnes: ['n', 'nom', 'prenoms', 'date', 'vue', 'note'], vides: ['note'] },
+  soldats: { colonnes: ['matricule', 'vue', 'nom', 'prenoms', 'naissance', 'commune_naissance', 'commune_residence', 'profession', 'deces'], vides: ['matricule', 'prenoms', 'deces'], champs: ['fiches'] },
+};
 const registres = [];
 for (const fichier of (await readdir('registres')).filter((f) => f.endsWith('.mjs'))) {
   const r = (await import(pathToFileURL(`registres/${fichier}`).href)).default;
-  for (const champ of ['slug', 'commune', 'annee', 'nbImages', 'cote', 'archives', 'lien', 'titre', 'seo.titre', 'seo.description', 'intro', 'analyse']) {
+  const type = TYPES[r.type];
+  if (!type) erreurs.push(`${fichier} : « type » doit être ${Object.keys(TYPES).join(' ou ')}.`);
+  for (const champ of [...(type?.champs ?? []), 'resume', 'slug', 'commune', 'annee', 'nbImages', 'cote', 'archives', 'lien', 'titre', 'seo.titre', 'seo.description', 'intro', 'analyse']) {
     if (valeurA(r, champ) === undefined) erreurs.push(`${fichier} : le champ « ${champ} » manque.`);
   }
   arreterSiErreurs('Le site n’a PAS été construit :');
   const [entete, ...lignes] = (await readFile(`registres/${r.slug}.tsv`, 'utf8')).trim().split(/\r?\n/).map((l) => l.split('\t'));
-  if (entete.join() !== COLONNES.join()) erreurs.push(`registres/${r.slug}.tsv : les colonnes attendues sont ${COLONNES.join(', ')}.`);
+  if (entete.join() !== type.colonnes.join()) erreurs.push(`registres/${r.slug}.tsv : les colonnes attendues sont ${type.colonnes.join(', ')}.`);
   const actes = lignes.map((l) => Object.fromEntries(entete.map((c, i) => [c, l[i] ?? ''])));
   for (const a of actes) {
-    for (const c of COLONNES.filter((x) => x !== 'notes')) if (!a[c]) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, « ${c} » est vide.`);
+    for (const c of type.colonnes.filter((x) => !type.vides.includes(x))) if (!a[c]) erreurs.push(`registres/${r.slug}.tsv : ligne ${actes.indexOf(a) + 2}, « ${c} » est vide.`);
     if (a.image && imagesActe(a).some((n) => !(n >= 1 && n <= r.nbImages))) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, image « ${a.image} » hors du registre.`);
   }
   for (const f of ['partage.jpg', ...Array.from({ length: r.nbImages }, (_, i) => `image-${String(i + 1).padStart(2, '0')}.webp`)]) {
@@ -199,6 +207,8 @@ for (const fichier of (await readdir('registres')).filter((f) => f.endsWith('.mj
   registres.push({ ...r, actes, fichier: `registres/${fichier}` });
 }
 registres.sort((a, b) => (a.ordre ?? 99) - (b.ordre ?? 99));
+// Documents d'une meme commune : chaque page renvoie aux autres.
+for (const r of registres) r.voisins = registres.filter((x) => x !== r && x.commune === r.commune);
 arreterSiErreurs('Le site n’a PAS été construit :');
 
 // 3. Date de mise a jour de chaque page : dernier commit qui a touche ses fichiers sources,
@@ -218,7 +228,7 @@ const fichiersVillages = villages.map((v) => v.fichier);
 // images : photos montrees par la page, declarees dans le sitemap (recherche d'images).
 const imagesVillage = (v) => [v.images.entete, v.recit.figure.src, v.images.final].map((f) => `images/${v.slug}/${f}`);
 const PAGES = [
-  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...(pg.donnees ?? []), ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
+  ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d, registres), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...(pg.donnees ?? []), ...(pg.chemin ? [] : ['registres']), ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
   ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
   ...villages.filter((v) => v.familles).map((v) => ({ chemin: `${v.slug}/familles/`, rendu: (o, d) => pageFamilles(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/familles.mjs', v.fichier], images: [] })),
   { chemin: 'archives/', rendu: (o, d) => pageListeArchives(registres, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'registres'], images: [] },

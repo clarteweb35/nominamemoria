@@ -38,6 +38,15 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - `/archives/` et `/archives/grand-fougeray/` (FR/EN) : 41 mariages de 1868, 30 images, recherche ; modèle `modeles/archives.mjs`, données `registres/`. Lien « Archives » dans le pied de page.
 - Avec une analyse du registre (champ `analyse`). Mise en ligne validée par Julien : dons à l’A3PC, mention « pas encore relue », pas de lien depuis l’accueil. Reste : relecture des noms et des lieux sur les images ; table des naissances 10 NUM 35124/657 à lire.
 
+## Fait (05/12/2026) — recherches sur l’accueil
+
+- Section « D’autres recherches » et bouton sur l’accueil ; don : « peut aussi permettre de lire les archives d’autres communes » ; `/archives/pays-de-vitre/` (124 soldats, classe 1895) ; carte postale du donjon sur Grand-Fougeray.
+- À vérifier : l’objet des statuts de l’A3PC couvre-t-il d’autres communes (utile pour le rescrit) ; table des naissances 10 NUM 35124/657 à lire quand le téléchargement sera complet.
+
+## Fait et en ligne (05/12/2026) — naissances de Grand-Fougeray
+
+- `/archives/grand-fougeray-naissances/` (FR/EN) : table décennale 1863-1872, 10 NUM 35124/657, 1 766 naissances (vues 1 à 36), 36 images, analyse. Mois « 7bre » / « 9bre » contrôlés une seconde fois ; noms non relus. Restent à lire : mariages (à partir de la vue 37) et décès (vue 54, téléchargement incomplet).
+
 ## En cours
 
 - Rien.

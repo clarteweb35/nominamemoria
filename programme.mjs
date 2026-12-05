@@ -165,8 +165,8 @@ export const FAQ = (pilote) => [
   {
     q: { fr: 'Qui est derrière le programme, et où va mon don ?', en: 'Who is behind the programme, and where does my gift go?' },
     r: {
-      fr: `Le programme est lancé par l’<strong>${p.nom}</strong> (${p.nomComplet}), association loi 1901 de ${p.commune}, en France (RNA ${p.rna}). Votre don va directement à l’association locale du village que vous choisissez ; sur HelloAsso, vous verrez son nom complet.`,
-      en: `The programme was launched by <strong>${p.nom}</strong> (${p.nomComplet}), a French non-profit under the 1901 law based in ${p.commune}, France (RNA ${p.rna}). Your gift goes directly to the local association of the village you choose; on HelloAsso you will see its full name.`,
+      fr: `Le programme est lancé par l’<strong>${p.nom}</strong> (${p.nomComplet}), association loi 1901 de ${p.commune}, en France (RNA ${p.rna}). Votre don va directement à l’association locale du village que vous choisissez ; sur HelloAsso, vous verrez son nom complet. Le soutien à l’${p.nom} finance d’abord son village, et peut aussi permettre de lire les archives d’autres communes.`,
+      en: `The programme was launched by <strong>${p.nom}</strong> (${p.nomComplet}), a French non-profit under the 1901 law based in ${p.commune}, France (RNA ${p.rna}). Your gift goes directly to the local association of the village you choose; on HelloAsso you will see its full name. Support for ${p.nom} funds its own village first, and can also help read the records of other places.`,
     },
   },
   {

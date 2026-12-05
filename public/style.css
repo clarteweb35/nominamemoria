@@ -312,3 +312,12 @@ figcaption a { color: var(--bleu); font-weight: 600; }
 .noms-registre { line-height: 2; margin-bottom: 40px; }
 .champ-recherche input { width: 100%; max-width: 420px; padding: 10px 14px; border: 1px solid var(--bord); border-radius: 10px; font: inherit; }
 .acte[hidden] { display: none; }
+.liste-naissances { list-style: none; padding: 0; margin: 0 0 40px; columns: 320px; column-gap: 28px; font-size: .93rem; }
+.liste-naissances li { break-inside: avoid; padding: 5px 0; border-bottom: 1px solid var(--bord); }
+.liste-naissances li[hidden] { display: none; }
+.liste-naissances a { color: var(--bleu); }
+.autre-recherche { margin-bottom: 14px; }
+.autre-recherche h3 { margin-top: 0; }
+.autre-recherche p { margin-bottom: 0; }
+.registre figure { margin: 24px 0; }
+.registre figure img { width: 100%; height: auto; border-radius: 12px; cursor: zoom-in; }

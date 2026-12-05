@@ -1,0 +1,125 @@
+matricule	vue	nom	prenoms	naissance	commune_naissance	commune_residence	profession	deces
+1	1	Guérinel	Pierre Marie François Julien [?]	27/03/1875	Mézières	Pendel	laboureur	
+2	3	Beaucé	Auguste François Marie	17/01/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	domestique	
+3	2	Hamon [?]	Louis Marie	9 [?]/05/1875	Saint-Aubin-du-Cormier	Mézières	domestique	02/12/1899 à Saint-Aubin-du-Cormier
+4	4	Binard [?]	Hyacinthe Louis	11/08/1875	Vendel	Vendel	menuisier	
+5 [?]	5	Coupé [?]	Jean	25/02/1875	Saint-Christophe-de-Valains	Saint-Ouen-des-Alleux	couvreur	
+6	6	Bannier [?]	Joseph Alexandre	24/03/1875	Vendel	Vendel ; puis Bruz	domestique	
+7	7	Bégasse	Pierre François	28/03/1875	Mézières	Saint-Jean-sur-Couesnon	domestique	10/11/1914 à Pilkem [?] (Belgique)
+8	8	Masson	Joseph Auguste Jean Marie	7/11/1875	La Chapelle-Saint-Aubert	La Chapelle-Saint-Aubert	laboureur	
+9	9	Condeux [?]	Léon Victor	9/08/1875	Mézières	Mézières	laboureur	
+10	10	Ory [?]	Joseph Jean Marie	4/05/1875	Mecé	Billé ; puis Rennes	laboureur	
+11	11	Ferron	Alexandre François [?] Marie	7/01/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	domestique	
+12	12	Lorgueilleux [?]	Jean Marie Julien	24/07/1875	Saint-Marc-sur-Couesnon	Saint-Marc-sur-Couesnon ; puis Saint-Sauveur-des-Landes	laboureur	
+13	13	Cupif	François Pierre Marie	22/05/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	laboureur	
+14	14	Chalmel	François Marie Joseph	7/05/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	laboureur	
+15	16	Dolias	Joseph	6/02/1875	Saint-Christophe-de-Valains	Saint-Ouen-des-Alleux ; puis Javené	laboureur	
+16	17	Charpentier	Auguste Emmanuel	31/05/1875	Le Theil	Rétiers	domestique	
+17	18	Guesdeux [?]	Joseph Jean Marie	30/07/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	charron	
+18	20	Delamarche	Louis René Joseph Jean Marie	11/03/1875	Billé	La Chapelle-Saint-Aubert	laboureur	
+19	21	Cupif	Hyacinthe Pierre Joseph	11/06/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+20	23	Létanneur	Jean Marie	8/08/1875	Billé	Saint-Georges-de-Chesné	laboureur	
+21	24	Masson	Joseph Pierre	19/03/1875	Vendel	Vendel ; puis Combourtillé	laboureur	
+22	25	Fécelier [?]	Pierre Marie	19/07/1875	Saint-Aubin-du-Cormier	Gosné	laboureur	6/03/1918 [?] à Gosné
+23	26	Houedry	Louis Marie Guillaume	7/09/1875	Mézières	Mézières ; puis Argentré	laboureur	
+24	27	Aubry	Jean Louis	21/04/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	domestique	
+25	29	Martin	Alfred Jules Joseph	24/08/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	scieur de long	
+26	31	Guilloux	François Armand [?]	2/12/1875	Saint-Marc-sur-Couesnon	Liffré	laboureur	
+27	32	Vannier [?]	Jean Louis	24/04/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné ; puis Grand Séminaire de Rennes	cultivateur (mot barré) [?] — étudiant ecclésiastique	
+28	33	Renard	Jean Marie Augustin	19/08/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	menuisier	
+29	34	Simon	Joseph Pierre	7/01/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+30	36	Travers [?]	Jean Marie	19/03/1875	Saint-Georges-de-Chesné	Vendel ; puis Fougères	laboureur	
+31	37	Lendormy [?]	Jean Marie Hyacinthe	22/07/1875	Chauvigné	Saint-Ouen-des-Alleux	journalier	
+32	38	Diotel [?]	Jean Marie Olivier Marie	20/05/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier ; puis Paris	laboureur	
+33	39	Louvigné [?]	Armand Joseph	4/01/1875	La Chapelle-Saint-Aubert	La Chapelle-Saint-Aubert	laboureur	
+34	40	Renault [?]	Jean Marie	28 [?]/08/1875	Saint-Christophe-de-Valains	Saint-Christophe-de-Valains	laboureur	
+35	41	Prioul	Jean Marie	4/04/1875	Saint-Aubin-du-Cormier	Saint-Jean-sur-Couesnon	domestique	26/02/1909 [?] à Fougères
+36	42	Vallier [?]	Joseph Marie Jean Louis	5 [?]/12/1875	La Chapelle-Saint-Aubert	La Chapelle-Saint-Aubert	laboureur	
+37	44	Gauvel [?]	François Ange Michel	16/02/1875	Gosné	Gosné ; puis Mantes	laboureur	
+38	45	Lecoursonnais [?]	Jean Marie	30/09/1875	Saint-Aubin-du-Cormier	Saint-Jean-sur-Couesnon	domestique	4/10/1915 à Oissel (Seine-Inférieure)
+39	46	Bannier	Eugène Jean Marie	24/05/1875	Mézières	Paris	boucher [?]	20/09/1922 à Levallois-Perret
+40	48	Bougon	François Joseph	16/07/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon ; puis Saint-Lô	instituteur ; puis commis des contributions indirectes (Régie)	
+41	49	Lourigné [?]	François Joseph	28/07/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	domestique	1/03/1901 à Mézières
+42	50	Trioul [?]	Jean Marie Ferdinand Alfred	30/05/1875	Saint-Marc-sur-Couesnon	Saint-Brice-en-Coglès ; puis Genêts	laboureur	24/05/1911 à Sartilly
+43	51	Préaux [?]	Jules Jean Marie	8/04/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	boucher	24/12/1897 à Saint-Aubin-du-Cormier
+44	52	Hardy [?]	Jean Marie René	28 [?]/02/1875	Saint-Marc-sur-Couesnon	Saint-Marc-sur-Couesnon ; puis Saint-Hilaire-des-Landes	laboureur	
+45	53	Bouchard	Jean Marie Julien	10/04/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+46	55	Lourigné	Pierre Marie	4/02/1875	La Chapelle-Saint-Aubert	La Chapelle-Saint-Aubert	(non indiquée)	
+47	56	Collet [?]	Emmanuel Pierre Amand Joseph	16/06/1875	Saint-Aubin-du-Cormier	Saint-Pierre-de-Plesguen ; puis Roz-Landrieux	instituteur	
+48	57	Guérel	Jean Marie	22/07/1875	Gosné	Gosné	laboureur	
+49	58	Duchesne	Ambroise Victor Henri	12/03/1875	Fougères	La Chapelle-Saint-Aubert ; domicile de la mère à La Chapelle-Saint-Aubert	boulanger	25/06/1910 à Vendel
+50	59	Lefeuvre	Joseph Marie Auguste	28/04/1875	Saint-Aubin-du-Cormier	Saint-Jean-sur-Couesnon	domestique	21/10/1914 à Langemarck (disparu)
+51	60	Beaulieu	Jean Louis Baptiste	26/04/1875	Saint-Marc-sur-Couesnon	Saint-Marc-sur-Couesnon ; puis Javené	laboureur	22/07/1914 à Fougères
+52	61	Thomas	Constant Jules	13/10/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	domestique	
+53	62	Rogerie [?]	Jean Marie	13/05/1875	Gosné	Gosné	boucher	
+54	63	Beaulieu	Émile François Jean Louis	2/10/1875	Saint-Aubin-du-Cormier	Gosné	tisserand	6/10/1904 à Bornay [?]
+55	64	Beaulieu	François Jean Marie	1/04/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon ; puis Mecé	laboureur	20/07/1904 à Mayenne
+56	65	Pihan	Étienne Pierre Marie	8/03/1875	Izé	Saint-Aubin-du-Cormier	laboureur	
+57	66	Lainé [?]	Jean Marie Joseph	10/03/1875	Saint-Marc-sur-Couesnon	Saint-Marc-sur-Couesnon	laboureur	05/09/1917 à Saint-Jean-sur-Couesnon
+58	68	Ramende [?]	Jean Louis Jules	29/01/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	laboureur	11/12/1908 à Saint-Aubin-du-Cormier
+59	69	Dubois	Clément Frédéric	1/03/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+60 [?]	70	Georgeault [?]	Joseph Pierre [?] Marie (rectifié : « Reine » barré, « Pierre Marie » ajouté)	16/01/1875 (rectifié : ancien chiffre « 10 » barré, « 16 » ajouté)	Livré	Saint-Jean-sur-Couesnon	laboureur	
+61	72	Ory [?]	Alexandre Jules Victor	6/08/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	domestique	10/01/1914 à Saint-Jean-sur-Couesnon
+62	73	Soppée [?]	Pierre Marie	16/07/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+63	75	Serrand	Pierre Marie François [?]	27/07/1875	Mézières	Saint-Ouen-des-Alleux	laboureur	
+64	76	Martin	François Emmanuel Marie Joseph [?] (dernier prénom abrégé « Jh »)	28 [?]/06/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	peintre	
+65	77	Morazé	Constant Charles	11/11/1875	Dourdain	Dourdain	laboureur	
+66	80	Hodemon [?]	Charles Jean Marie	12 [?]/04/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier	menuisier	
+67	81	Chapron	Frédéric Jean Anne Germain	15/01/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	14/03/1916 au Mort-Homme (Meuse)
+68	71	Georgeault	Joseph Reine [?] (barré) Pierre Marie	10/01/1875	Livré	Saint-Jean-sur-Couesnon	laboureur	
+68	82	Boullé	Pierre Marie Jean	8/03/1875	Dourdain	Mézières ; puis Saint-Aubin-du-Cormier	laboureur	
+69	83	Bannier	Jean Marie Claude Pierre	1 [?]/04/1875	Saint-Jean-sur-Couesnon	Vendel	laboureur	1/10/1921 à Saint-Jean-sur-Couesnon
+70	84	Duhamel	Armand Victor [?] Michel	20/07/1875	La Chapelle-Saint-Aubert	La Chapelle-Saint-Aubert ; puis Romagné	laboureur	
+71	85	Simon	Pierre Louis	1/05/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+72	86	Guillard	Michel Jean Marie François	24/10/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier ; puis Fougères	laboureur	
+73	87	Erard	Louis Jean Marie	12/11/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	13/07/1915 à Bouvigny [?] (Pas-de-Calais)
+74	88	Perrouas [?]	Jean Louis	21/06/1875	Gosné	Gosné	charron	
+75	89	Simon	Marie Joseph Aimé	7/05/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+76	90	Déan	Pierre Marie	11/05/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+77	91	Delamarche	Jean Marie François	15/01/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+78	93	Clairay	François Pierre Marie	23/09/1875	Vieux-Vy-sur-Couesnon	Saint-Christophe-de-Valains	chavron [?] (charron ?)	
+79	94	Hurault [?]	Jean Marie François	6 [?]/06/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	charron	
+79	95	Hurault	Jean Marie François	5 [?]/06/1875	Saint-Jean-sur-Couesnon	Saint-Jean-sur-Couesnon	chavron [?] (charron ?)	
+80	97	Labbé	Julien Pierre Marie	3/07/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+81	99	Gastebois	Jean Louis Pierre Marie	2/10/1875	Saint-Jean-sur-Couesnon	Saint-Aubin-du-Cormier	laboureur	
+82	100	Portier	Émile Guillaume Pierre Marie	5 [?]/01/1875	Saint-Aubin-du-Cormier	Saint-Aubin-du-Cormier ; puis Fougères	boulanger	26/12/1908 à Bourré (Loir-et-Cher)
+83	101	Teneur	Pierre Marie	8/02/1875	Dourdain	Saint-Aubin-du-Cormier	domestique	
+84	102	Guénard	Julien François	8/05/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné ; puis Mecé	laboureur	
+85	103	Duval	Joseph François	16/01/1875	Mézières	Tourville	laboureur	10/11/1914 à Pilkem (Belgique)
+86	104	Reuzé	Jean Marie François	28/03/1875	Mézières	Vendel ; puis Rennes	laboureur	
+87	105	Guillois	Marie Joseph Emmanuel	2/01/1875	Mézières	Paris	valet de chambre	
+88	106	Hue [?]	Louis Marie	22/02/1875	Saint-Marc-sur-Couesnon	Épernon ; puis Saint-Étienne-en-Coglès ; parents domiciliés à Mézières	tailleur de pierres	
+89	107	Delamarche	Désiré Marie	5/07/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	9/09/1896 à Saint-Ouen-des-Alleux
+90	108	Pirotais	Michel Jean Marie	23/02/1875	Saint-Hilaire-des-Landes	La Chapelle-Saint-Aubert ; puis Saint-Sauveur-des-Landes	cultivateur	04/11/1914 à Pilkem (Belgique)
+91	109	Collin	Joseph Martin Louis	21/02/1875	Vendel	Vendel	cultivateur	
+92	110	Labé	Jean Marie Armand [?] (lecture « Armand / Obmand » incertaine)	10/08/1875 (jour lu « 10 » [?])	Baillé	Saint-Christophe-de-Valains	laboureur	08/02/1902 à Saint-Christophe-de-Valains
+93	111	Royer	François Jean	15/02/1875	Saint-Jean-sur-Couesnon	Saint-Marc-sur-Couesnon	laboureur	
+94	112	Dumont	François Henri Louis Marie	14/03/1875	Sens-de-Bretagne	Mézières ; puis Saint-Aubin-du-Cormier	laboureur	
+95	113	Simon	Joseph Louis	10/03/1875	Saint-Georges-de-Chesné	Saint-Georges-de-Chesné	laboureur	
+96	116	Seyol [?]	Jean Marie Joseph	3/03/1875	Gosné	Gosné ; puis Rohé [?]	boucher	
+97	115	Létard	Pierre Marie Louis	14/09/1875	Mézières	Mézières	maréchal	
+98	117	Caline	Ferdinand Alphonse Marie	14/02/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	cultivateur	
+99	118	Cornée	Pierre Marie François (« René » barré)	24/08/1875	Vendel	Saint-Georges-de-Chesné	domestique ; puis soldat de carrière (infanterie et artillerie coloniales)	
+101	121	Jourdan	Jean Louis	1/04/1875	Saint-Georges-de-Chesné	Vendel	laboureur	
+102	123	Thermenier	Henri Julien Eugène	3/04/1875	Saint-Ouen-des-Alleux	Saint-Ouen-des-Alleux	laboureur	
+104	125	Coupé	Louis Pierre Gilles	23/05/1875	Poilley	Poilley	cultivateur	23/04/1901 à Poilley
+106	127	David	Charles René	16/05/1875	Saint-Georges-de-Reintembault	Poissy	garçon de café	
+107	129	Hamard	Jean Marie Pierre	4/05/1875	Ferré	Ferré	aspirant ecclésiastique	
+109	131	Dubois	Auguste Victor	27/05/1875	Louvigné-du-Désert	Louvigné-du-Désert	cultivateur	
+110	133	Gourdel	Alexis Jean Marie Armand	20/08/1875	Mellé	Saint-Georges-de-Reintembault	cultivateur	
+113	135	Aussant	Louis Paul Victor	18/01/1875	Mellé	Mellé	cultivateur	
+115	137	Couillard	François Honoré	9/11/1875	Louvigné-du-Désert	Louvigné-du-Désert	tailleur de pierres	
+116	139	Huard	Marie Eugène	8/10/1875	La Bazouge-du-Désert	Laignelet	cultivateur	
+117	141	Fauvelais	Jean Marie Martin Pierre	10/10/1875	Poilley	Dijon	confiseur [?] (confrère ?)	12/03/1912 à Caen
+119	143	Guilloux	François Auguste	26/02/1875	Louvigné-du-Désert	Louvigné-du-Désert	cultivateur	
+120	145	Mancel	Louis Paul	3/04/1875	La Bazouge-du-Désert	La Bazouge-du-Désert	charron [?]	
+121	147	Marion	Louis Victor	29/09/1875	Poilley	Poilley	cultivateur	17/03/1898 au Ferré
+123	149	Brault	Joseph Jean Pierre	7/01/1875	Coglès	Poilley	bûcheron	
+125	151	Bérel	Joseph Henri	27/09/1875	Monthault	Monthault	cultivateur	
+127	153	Briard [?]	Amand Pierre Marie	6/03/1875	Louvigné-du-Désert	Louvigné-du-Désert	cultivateur	10/02/1915 à Woesten (Belgique)
+129	155	Roussel	Joseph Marie Noël	23/06/1875	Saint-Georges-de-Reintembault	Poilley	cultivateur	3/11/1906 à Fougères
+131	157	Michon	Auguste Pierre Jean Marie Paul	29/01/1875	Saint-Georges-de-Reintembault	Saint-Georges-de-Reintembault	cultivateur	
+132	159	Cador	Magloire Toussaint Joseph	26/03/1875	Saint-Georges-de-Reintembault	Saint-Georges-de-Reintembault	cultivateur	
+134	161	Arthur	Léon Amand Clément	28/07/1875	Louvigné-du-Désert	Louvigné-du-Désert	horloger	
+136	163	Carnel	Pierre Marie Jean	27/06/1875	Louvigné-du-Désert	Mellé	cultivateur	19/07/1910 à Mellé
+138	165	Coquelin	Pierre Auguste Joseph	15 [?]/03/1875	Louvigné-du-Désert	Louvigné-du-Désert	cultivateur	31/07/1899 à Louvigné-du-Désert

@@ -19,7 +19,7 @@ function phraseAnciennete(v) {
 }
 
 // o : outils de la langue de la page (voir outils() dans commun.mjs) ; dateMaj : calculee par construire.mjs.
-export function pageAccueil(villages, o, dateMaj) {
+export function pageAccueil(villages, o, dateMaj, registres) {
   const { t, bloc, page, sectionFaq, donneesFaq, sectionMethode, racineDe, lien, lienDon, boutonHautDon, actionDon } = o;
   const racine = racineDe(0);
   const p = PROGRAMME.porteur;
@@ -47,6 +47,7 @@ export function pageAccueil(villages, o, dateMaj) {
     <div class="actions">
       ${boutonDonner()}
       <a href="#recherche" class="bouton bouton-clair">${t({ fr: 'Universités et mécènes', en: 'Fund the research' })}</a>
+      <a href="#archives" class="bouton bouton-clair">${t({ fr: 'Les archives lues', en: 'Search the records' })}</a>
     </div>
     <a class="porte-par" href="${L}a-propos/">
       <img src="${racine}${p.logo}" alt="" width="34" height="34">
@@ -111,14 +112,28 @@ ${sectionMethode({
     en: `<strong>What you fund in ${pilote.nom} benefits everyone.</strong> The method and tools are published openly, so your support also helps every other village that wants to use them.`,
   })}
 
+<!-- ============ LES AUTRES RECHERCHES ============ -->
+<section class="recit" id="archives">
+  <div class="conteneur etroit">
+    <span class="surtitre">${t({ fr: 'Au-delà du village pilote', en: 'Beyond the pilot village' })}</span>
+    ${bloc('h2', { fr: 'D’autres recherches, offertes à tous', en: 'More research, free for everyone' })}
+    ${bloc('p', {
+      fr: 'Un registre lu pour une famille sert à toutes les autres. Ces documents sont publiés avec leur source, pour que chacun cherche, croise et complète.',
+      en: 'A register read for one family serves all the others. These documents are published with their sources, so that anyone can search, cross-check and add to them.',
+    })}
+    ${registres.map((r) => `<div class="carte apparait autre-recherche"><h3><a href="${L}archives/${r.slug}/">${t(r.titre)}</a></h3>${bloc('p', r.resume)}</div>`).join('\n    ')}
+    <p><a class="lien-fleche" href="${L}archives/">${t({ fr: 'Toutes les archives lues', en: 'All records already read' })} →</a></p>
+  </div>
+</section>
+
 <!-- ============ SOUTENIR LE PROJET ============ -->
 <section class="dons" id="soutenir">
   <div class="conteneur">
     <span class="surtitre">${t({ fr: 'Votre soutien', en: 'Your support' })}</span>
     ${bloc('h2', { fr: `Votre don va directement à l’${a.sigle}`, en: `Your gift goes directly to ${a.sigle}` })}
     ${bloc('p', {
-      fr: `L’${a.sigle} est l’association de bénévoles qui mène les recherches à ${pilote.nom}. Ce que vous donnez sert directement au travail : abonnements d’IA, ordinateurs, temps de vérification. <a href="${L}a-propos/">Qui sommes-nous ?</a>`,
-      en: `${a.sigle} is the volunteer association that carries out the research in ${pilote.nom}. What you give goes straight into the work: AI subscriptions, computers, time to check every record. <a href="${L}a-propos/">About us</a>`,
+      fr: `L’${a.sigle} est l’association de bénévoles qui mène les recherches à ${pilote.nom}. Ce que vous donnez sert directement au travail : abonnements d’IA, ordinateurs, temps de vérification. ${pilote.nom} d’abord, mais ce soutien peut aussi permettre de lire les archives d’autres communes. <a href="${L}a-propos/">Qui sommes-nous ?</a>`,
+      en: `${a.sigle} is the volunteer association that carries out the research in ${pilote.nom}. What you give goes straight into the work: AI subscriptions, computers, time to check every record. ${pilote.nom} comes first, but your support can also help read the records of other places. <a href="${L}a-propos/">About us</a>`,
     }, 'intro')}
     <div class="grille grille-villages">
       ${villages.map((v) => `

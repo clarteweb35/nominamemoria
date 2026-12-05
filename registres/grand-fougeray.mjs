@@ -3,6 +3,17 @@
 // Regle : on publie l'archive (tous les actes, toutes les familles), jamais l'arbre genealogique d'un chercheur.
 export default {
   slug: 'grand-fougeray',
+  type: 'mariages',
+  resume: {
+    fr: 'Les 41 mariages de 1868, avec les parents, les témoins, les lieux de naissance et les images du registre.',
+    en: 'All 41 marriages of 1868, with parents, witnesses, birthplaces and images of the register.',
+  },
+  // Carte postale ancienne (collection familiale) : editeur et date non identifies.
+  illustration: {
+    src: 'donjon.jpg', largeur: 948, hauteur: 606,
+    alt: { fr: 'Carte postale ancienne : le donjon du château de Grand-Fougeray au bout d’une allée', en: 'Old postcard: the keep of Grand-Fougeray castle at the end of a driveway' },
+    legende: { fr: 'Le donjon du château de Grand-Fougeray, dit tour Duguesclin. Carte postale ancienne.', en: 'The keep of Grand-Fougeray castle, known as the Duguesclin tower. Old postcard.' },
+  },
   ordre: 1,
   commune: 'Grand-Fougeray',
   annee: 1868,

@@ -71,7 +71,7 @@ export function pageListeArchives(registres, villages, o, dateMaj) {
         en: 'Registers read from cover to cover, with images and exact source, free for every researcher. They may come from any village, beyond those that have joined the programme.',
       }, 'intro')}
       <ul>
-        ${registres.map((r) => `<li><a href="${r.slug}/"><strong>${t(r.titre)}</strong></a> · ${r.actes.length} ${t({ fr: 'actes', en: 'records' })}</li>`).join('\n        ')}
+        ${registres.map((r) => `<li><a href="${r.slug}/"><strong>${t(r.titre)}</strong></a><br>${t(r.resume)}</li>`).join('\n        ')}
       </ul>
     </div>`;
   return page({
@@ -87,6 +87,8 @@ export function pageListeArchives(registres, villages, o, dateMaj) {
 }
 
 export function pageRegistre(r, villages, o, dateMaj) {
+  if (r.type === 'soldats') return pageSoldats(r, villages, o, dateMaj);
+  if (r.type === 'naissances') return pageNaissances(r, villages, o, dateMaj);
   const { lang, t, bloc, page, racineDe } = o;
   const racine = racineDe(2);
   const dossier = `${racine}images/${r.slug}/`;
@@ -114,19 +116,17 @@ export function pageRegistre(r, villages, o, dateMaj) {
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
+      ${r.illustration ? illustration(r, o, dossier) : ''}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
       <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'état civil de', en: 'civil registration of' })} ${r.commune}, ${t({ fr: 'mariages', en: 'marriages' })} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       ${bloc('p', {
         fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms et les lieux peuvent être faux : vérifiez toujours sur l’image. Un point d’interrogation entre crochets signale un doute.',
         en: 'This reading was made with the help of artificial intelligence and has <strong>not been proofread yet</strong>. Names and places may be wrong: always check the image. A question mark in square brackets flags a doubt. Records are given in French, as written.',
       })}
+      ${liensCommune(r, o)}
       <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, un lieu, un métier', en: 'Search a name, a place, a trade' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
     </div>
-    <div class="etroit analyse">
-      <h2 class="titre-familles">${t({ fr: 'Analyse du registre', en: 'What the register tells us' })}</h2>
-      ${r.analyse.map((s) => `${bloc('h3', s.titre)}
-      <ul>${s.points.map((p) => bloc('li', p)).join('')}</ul>`).join('\n      ')}
-    </div>
+${blocAnalyse(r, o)}
     <h2 class="titre-familles">${t({ fr: `Les ${noms.length} noms des époux`, en: `The ${noms.length} surnames of brides and grooms` })}</h2>
     <p class="noms-registre">${noms.map((n) => {
       const a = r.actes.find((x) => patronyme(x.epoux) === n || patronyme(x.epouse) === n);
@@ -138,6 +138,94 @@ export function pageRegistre(r, villages, o, dateMaj) {
     <h2 class="titre-familles">${t({ fr: `Le registre complet, ${r.nbImages} images`, en: `The whole register, ${r.nbImages} images` })}</h2>
     <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => `<a href="${dossier}${numeroImage(i + 1)}" target="_blank" rel="noopener">${i + 1}</a>`).join(' · ')}</p>`;
 
+  return pageDocument(r, villages, o, dateMaj, racine, contenu);
+}
+
+const illustration = (r, o, dossier) => `<figure><img src="${dossier}${r.illustration.src}" alt="${attr(o.t(r.illustration.alt))}" width="${r.illustration.largeur}" height="${r.illustration.hauteur}" data-agrandir>
+        ${o.bloc('figcaption', r.illustration.legende)}</figure>`;
+
+const blocAnalyse = (r, { t, bloc }) => `
+    <div class="etroit analyse">
+      <h2 class="titre-familles">${t({ fr: 'Analyse du registre', en: 'What the register tells us' })}</h2>
+      ${r.analyse.map((s) => `${bloc('h3', s.titre)}
+      <ul>${s.points.map((p) => bloc('li', p)).join('')}</ul>`).join('\n      ')}
+    </div>`;
+
+// Releve de fiches matricules : les hommes ranges par commune de residence, chacun avec la vue du registre.
+function pageSoldats(r, villages, o, dateMaj) {
+  const { t, bloc, racineDe } = o;
+  const racine = racineDe(2);
+  // Une fiche peut noter plusieurs residences (« Bille ; puis Rennes ») : on classe sur la premiere.
+  const premiere = (h) => h.commune_residence.replace('[?]', '').split(/\s*(?:;|,|\(| puis )\s*/)[0].trim();
+  const communes = [...new Set(r.actes.map(premiere))].sort((a, b) => a.localeCompare(b, 'fr'));
+  const homme = (h) => `
+        <li data-fiche="${attr(sansAccent(Object.values(h).join(' ')))}"><strong>${echappe(h.nom)}</strong> ${echappe(h.prenoms)}<br>
+          <span lang="fr">${t({ fr: 'né le', en: 'born' })} ${echappe(h.naissance)} · ${echappe(h.commune_naissance)} · ${echappe(h.profession)}${h.commune_residence.trim() !== premiere(h) ? ` · ${t({ fr: 'résidence', en: 'residence' })} : ${echappe(h.commune_residence)}` : ''}${h.deces ? ` · † ${echappe(h.deces)}` : ''}</span><br>
+          <small>${t({ fr: 'matricule', en: 'service number' })} ${echappe(h.matricule)} · ${t({ fr: 'vue', en: 'page' })} ${h.vue}</small></li>`;
+  const contenu = `
+    <div class="etroit">
+      <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
+      ${bloc('h1', r.titre)}
+      ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'registre matricule du recrutement', en: 'military recruitment register' })}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      <p><a href="${r.fiches}" target="_blank" rel="noopener"><strong>${t({ fr: 'Les fiches complètes (services, campagnes) sur a3pc.fr', en: 'Full files (service, campaigns) on a3pc.fr, in French' })} ↗</strong></a></p>
+      ${bloc('p', {
+        fr: 'Lecture faite avec l’aide de l’intelligence artificielle, <strong>à relire</strong> : vérifiez toujours sur l’image. « Vue » est le numéro de la page dans la visionneuse des Archives.',
+        en: 'Read with the help of artificial intelligence and <strong>still to be proofread</strong>: always check the image. “Page” is the page number in the Archives viewer.',
+      })}
+      <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, une commune, un métier', en: 'Search a name, a parish, a trade' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
+    </div>
+${blocAnalyse(r, o)}
+    <h2 class="titre-familles">${t({ fr: `Les ${r.actes.length} hommes, par commune de résidence`, en: `The ${r.actes.length} men, by parish of residence` })}</h2>
+    <div class="liste-actes">${communes.map((c) => `
+      <article class="acte">
+        <h3>${echappe(c)}</h3>
+        <ul>${r.actes.filter((h) => premiere(h) === c).map(homme).join('')}</ul>
+      </article>`).join('')}
+    </div>`;
+  return pageDocument(r, villages, o, dateMaj, racine, contenu);
+}
+
+// Table decennale des naissances : une ligne par enfant, par ordre alphabetique, avec la vue du registre.
+function pageNaissances(r, villages, o, dateMaj) {
+  const { t, bloc, racineDe } = o;
+  const racine = racineDe(2);
+  const dossier = `${racine}images/${r.slug}/`;
+  const date = (iso) => iso.split('-').reverse().join('/');
+  const lienVue = (n, texte) => `<a href="${dossier}${numeroImage(Number(n))}" target="_blank" rel="noopener">${texte}</a>`;
+  const ligne = (a) => `
+      <li data-fiche="${attr(sansAccent(`${a.nom} ${a.prenoms} ${date(a.date)}`))}"><strong>${echappe(a.nom)}</strong> ${echappe(a.prenoms)} · ${date(a.date)} · ${lienVue(a.vue, `image ${a.vue}`)}${a.note ? ` <em lang="fr">(${echappe(a.note)})</em>` : ''}</li>`;
+  const contenu = `
+    <div class="etroit">
+      <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
+      ${bloc('h1', r.titre)}
+      ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t({ fr: 'naissances', en: 'births' })} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      ${liensCommune(r, o)}
+      ${bloc('p', {
+        fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms peuvent être faux : vérifiez toujours sur l’image.',
+        en: 'This reading was made with the help of artificial intelligence and has <strong>not been proofread yet</strong>. Names may be wrong: always check the image.',
+      })}
+      <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, un prénom, une année', en: 'Search a surname, a first name, a year' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
+    </div>
+${blocAnalyse(r, o)}
+    <h2 class="titre-familles">${t({ fr: 'Les naissances, par nom de famille', en: 'Births by surname' })}</h2>
+    <ul class="liste-naissances">${r.actes.map(ligne).join('')}
+    </ul>
+    <h2 class="titre-familles">${t({ fr: `Les ${r.nbImages} images de la table des naissances`, en: `The ${r.nbImages} images of the birth index` })}</h2>
+    <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => lienVue(i + 1, i + 1)).join(' · ')}</p>`;
+  return pageDocument(r, villages, o, dateMaj, racine, contenu);
+}
+
+// Les autres documents lus pour la meme commune.
+const liensCommune = (r, { t }) => {
+  const autres = r.voisins ?? [];
+  return autres.length ? `<p><strong>${t({ fr: 'Même commune :', en: 'Same parish:' })}</strong> ${autres.map((x) => `<a href="../${x.slug}/">${t(x.titre)}</a>`).join(' · ')}</p>` : '';
+};
+
+// En-tete commun aux pages d'un document.
+function pageDocument(r, villages, o, dateMaj, racine, contenu) {
+  const { lang, t, page } = o;
   return page({
     titre: t(r.seo.titre),
     description: t(r.seo.description),
@@ -147,7 +235,7 @@ export function pageRegistre(r, villages, o, dateMaj) {
     nomFil: t(r.titre),
     aPropos: { '@type': 'Place', name: r.commune },
     imagePartage: `images/${r.slug}/partage.jpg`,
-    imageAlt: t({ fr: `Table alphabétique du registre des mariages de ${r.commune}, ${r.annee}`, en: `Index page of the ${r.commune} marriage register, ${r.annee}` }),
+    imageAlt: t(r.titre),
     donnees: [{ '@type': 'ArchiveComponent', name: t(r.titre), inLanguage: lang, temporalCoverage: `${r.annee}`, spatialCoverage: r.commune, isBasedOn: r.lien }],
     contenu: cadre(villages, o, racine, contenu),
     ...commun(villages, o, racine),
