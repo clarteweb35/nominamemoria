@@ -19,6 +19,7 @@ Site statique bilingue (anglais à la racine, français sous `/fr/`) du programm
 
 - `programme.mjs` : réglages communs (nom, adresse, porteur, méthode, SEO de l'accueil, FAQ).
 - `guide.mjs` : texte du guide de lecture des registres (`/guide/`).
+- `registres/<slug>.mjs` + `<slug>.tsv` : un registre publié (`/archives/<slug>/`) ; le TSV est la source unique des actes, les images sont dans `images/<slug>/` (`image-01.webp`…, `partage.jpg`).
 - `villages/<slug>.mjs` : **tout** ce qui est propre à un village (dont `familles`, facultatif : page `/<slug>/familles/`). Un fichier par village, un seul `pilote: true`.
 - `modeles/` : mise en page (`commun.mjs` = `LANGUES` (table unique des langues), `outils(lang)` qui fournit `t()`/`bloc()`/`lien()`/`racineDe()`/`page()`… ; `accueil`, `village`, `familles`, `guide`, `apropos`, `mentions`, `introuvable` = page 404 unique, liens depuis `/`). Chaque modèle reçoit `(données, o, dateMaj)` : aucun état global.
 - `construire.mjs` : lit les villages, les vérifie, rend chaque page **une fois par langue** (`outils(lang)` passé à chaque modèle, avec la date de mise à jour de la page tirée de Git), écrit sitemap, robots, llms.txt (`referencement.mjs`), puis contrôle le HTML produit.

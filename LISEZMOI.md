@@ -1,5 +1,11 @@
 # Nomina Memoria
 
+## Publier un registre (rubrique Archives)
+
+1. Copier `registres/grand-fougeray.mjs` et `.tsv` sous un nouveau nom ; remplacer les textes et les actes (mêmes colonnes).
+2. Mettre les images dans `images/<slug>/` : `image-01.webp`, `image-02.webp`…, plus `partage.jpg` (1200 × 630).
+3. `node construire.mjs` : il signale tout champ ou image manquant.
+
 **Rendre leur nom aux oubliés, un village après l'autre.**
 *Giving forgotten people their names back, one village at a time.*
 

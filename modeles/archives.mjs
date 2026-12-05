@@ -1,0 +1,155 @@
+// Rubrique « Archives » : la liste des registres publies (/archives/) et une page par registre (/archives/<slug>/).
+// But : donner a tous les chercheurs l'acte, sa transcription et sa source, les inviter a croiser et completer,
+// et rappeler que la lecture se finance. On publie des documents, jamais un arbre genealogique.
+import { PROGRAMME } from '../programme.mjs';
+import { MONOGRAMME, attr, nomOrne, villagePilote } from './commun.mjs';
+
+const echappe = (s) => attr(s).replace(/>/g, '&gt;');
+const sansAccent = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+// Nom de famille : dernier mot, sans les lectures proposees entre crochets.
+const patronyme = (personne) => personne.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).at(-1);
+// « 2-3 » -> [2, 3]
+export const imagesActe = (a) => {
+  const [de, a_ = de] = a.image.split('-').map(Number);
+  return Array.from({ length: a_ - de + 1 }, (_, i) => de + i);
+};
+const numeroImage = (n) => `image-${String(n).padStart(2, '0')}.webp`;
+
+// Ce qui est commun aux deux pages : le don (a l'association qui porte le programme) et l'appel a contribuer.
+function cadre(villages, o, racine, contenu) {
+  const { t, bloc, lien, lienDon } = o;
+  const p = PROGRAMME.porteur;
+  const pilote = villagePilote(villages);
+  return `
+<section class="legal registre">
+  <div class="conteneur">
+${contenu}
+    <div class="etroit">
+      <div class="rubrique encadre-don">
+        ${bloc('h2', { fr: 'Cherchez, croisez, complétez', en: 'Search, cross-check, add to it' })}
+        ${bloc('p', {
+          fr: 'Une erreur de lecture, une famille reconnue, un document pas encore exploité ? Écrivez-nous : ce que l’un trouve sert à tous les autres.',
+          en: 'Spotted a misreading, recognised a family, know of a document nobody has used yet? Write to us: what one researcher finds helps all the others.',
+        })}
+        ${bloc('p', {
+          fr: `Lire les registres demande du temps et des outils. Les dons vont à l’${p.nom}, l’association de ${p.commune} qui porte Nomina Memoria, et soutiennent ce travail.`,
+          en: `Reading these registers takes time and tools. Gifts go to ${p.nom}, the association in ${p.commune}, France, that runs Nomina Memoria, and support this work.`,
+        })}
+        <p>
+          <a href="${lienDon(racine, pilote)}" class="bouton bouton-or">${t({ fr: 'Financer la recherche', en: 'Fund the research' })}</a>
+          <a href="#" class="bouton bouton-bleu courriel" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : archives">${t({ fr: 'Nous écrire', en: 'Write to us' })}</a>
+        </p>
+      </div>
+      <p class="retour"><a href="${lien(racine)}">← ${PROGRAMME.nom}</a></p>
+    </div>
+  </div>
+</section>
+`;
+}
+
+function commun(villages, o, racine) {
+  const { t, lien, boutonHautDon } = o;
+  return {
+    marque: `<a href="${lien(racine)}" class="marque">${MONOGRAMME}<span>${nomOrne()}</span></a>`,
+    boutonHaut: boutonHautDon(racine, villagePilote(villages)),
+    pied: `
+    <div><strong class="clair">${PROGRAMME.nom}</strong> · ${t(PROGRAMME.accroche)}</div>
+    <div><a href="${lien(racine)}archives/">Archives</a> · <a href="${lien(racine)}">${PROGRAMME.nom}</a></div>`,
+  };
+}
+
+export function pageListeArchives(registres, villages, o, dateMaj) {
+  const { t, bloc, page, racineDe } = o;
+  const racine = racineDe(1);
+  const titre = { fr: 'Les archives déjà lues', en: 'Records already read' };
+  const contenu = `
+    <div class="etroit">
+      <span class="surtitre">Archives</span>
+      ${bloc('h1', titre)}
+      ${bloc('p', {
+        fr: 'Des registres lus en entier, avec les images et la source exacte, offerts à tous ceux qui cherchent. Ils peuvent concerner n’importe quelle commune, au-delà des villages du programme.',
+        en: 'Registers read from cover to cover, with images and exact source, free for every researcher. They may come from any village, beyond those that have joined the programme.',
+      }, 'intro')}
+      <ul>
+        ${registres.map((r) => `<li><a href="${r.slug}/"><strong>${t(r.titre)}</strong></a> · ${r.actes.length} ${t({ fr: 'actes', en: 'records' })}</li>`).join('\n        ')}
+      </ul>
+    </div>`;
+  return page({
+    titre: t({ fr: 'Archives lues : registres et actes en libre accès | Nomina Memoria', en: 'Records already read: free registers | Nomina Memoria' }),
+    description: t({ fr: 'Registres anciens lus en entier, avec images et source, pour les généalogistes et les chercheurs.', en: 'Old French registers read in full, with images and sources, for genealogists and researchers.' }),
+    chemin: 'archives/',
+    racine,
+    dateMaj,
+    nomFil: 'Archives',
+    contenu: cadre(villages, o, racine, contenu),
+    ...commun(villages, o, racine),
+  });
+}
+
+export function pageRegistre(r, villages, o, dateMaj) {
+  const { lang, t, bloc, page, racineDe } = o;
+  const racine = racineDe(2);
+  const dossier = `${racine}images/${r.slug}/`;
+  const noms = [...new Set(r.actes.flatMap((a) => [patronyme(a.epoux), patronyme(a.epouse)]))].sort((a, b) => a.localeCompare(b, 'fr'));
+  const date = (iso) => `${iso.slice(8)}/${iso.slice(5, 7)}`;
+
+  // Une personne d'un acte. Le contenu reste en francais, comme dans le registre.
+  const personne = (nom, metier, naissance, parents, libNe, libParents) => `
+          <p class="personne"><strong>${echappe(nom)}</strong><br><span lang="fr">${echappe(metier)}</span></p>
+          <p>${libNe} <span lang="fr">${echappe(naissance)}</span><br>${libParents} <span lang="fr">${echappe(parents)}</span></p>`;
+
+  const fiche = (a) => `
+      <article class="acte" id="acte-${a.n}" data-fiche="${attr(sansAccent(Object.values(a).join(' ')))}">
+        <h3>${t({ fr: 'Acte', en: 'Record' })} ${a.n} · ${date(a.date)}/${r.annee}</h3>
+        <div class="epoux">
+          <div>${personne(a.epoux, a.epoux_age_metier, a.epoux_naissance, a.epoux_parents, t({ fr: 'Né :', en: 'Born:' }), t({ fr: 'Parents :', en: 'Parents:' }))}</div>
+          <div>${personne(a.epouse, a.epouse_age_metier, a.epouse_naissance, a.epouse_parents, t({ fr: 'Née :', en: 'Born:' }), t({ fr: 'Parents :', en: 'Parents:' }))}</div>
+        </div>
+        <p>${t({ fr: 'Témoins :', en: 'Witnesses:' })} <span lang="fr">${echappe(a.temoins)}</span></p>
+        ${a.notes ? `<p><em lang="fr">${echappe(a.notes)}</em></p>` : ''}
+        <p class="voir">${t({ fr: 'Voir sur le registre :', en: 'See the original:' })} ${imagesActe(a).map((n) => `<a href="${dossier}${numeroImage(n)}" target="_blank" rel="noopener">image ${n}</a>`).join(' · ')}</p>
+      </article>`;
+
+  const contenu = `
+    <div class="etroit">
+      <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
+      ${bloc('h1', r.titre)}
+      ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'état civil de', en: 'civil registration of' })} ${r.commune}, ${t({ fr: 'mariages', en: 'marriages' })} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      ${bloc('p', {
+        fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms et les lieux peuvent être faux : vérifiez toujours sur l’image. Un point d’interrogation entre crochets signale un doute.',
+        en: 'This reading was made with the help of artificial intelligence and has <strong>not been proofread yet</strong>. Names and places may be wrong: always check the image. A question mark in square brackets flags a doubt. Records are given in French, as written.',
+      })}
+      <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, un lieu, un métier', en: 'Search a name, a place, a trade' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
+    </div>
+    <div class="etroit analyse">
+      <h2 class="titre-familles">${t({ fr: 'Analyse du registre', en: 'What the register tells us' })}</h2>
+      ${r.analyse.map((s) => `${bloc('h3', s.titre)}
+      <ul>${s.points.map((p) => bloc('li', p)).join('')}</ul>`).join('\n      ')}
+    </div>
+    <h2 class="titre-familles">${t({ fr: `Les ${noms.length} noms des époux`, en: `The ${noms.length} surnames of brides and grooms` })}</h2>
+    <p class="noms-registre">${noms.map((n) => {
+      const a = r.actes.find((x) => patronyme(x.epoux) === n || patronyme(x.epouse) === n);
+      return `<a href="#acte-${a.n}">${echappe(n)}</a>`;
+    }).join(' · ')}</p>
+    <h2 class="titre-familles">${t({ fr: `Les ${r.actes.length} actes`, en: `The ${r.actes.length} records` })}</h2>
+    <div class="liste-actes">${r.actes.map(fiche).join('')}
+    </div>
+    <h2 class="titre-familles">${t({ fr: `Le registre complet, ${r.nbImages} images`, en: `The whole register, ${r.nbImages} images` })}</h2>
+    <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => `<a href="${dossier}${numeroImage(i + 1)}" target="_blank" rel="noopener">${i + 1}</a>`).join(' · ')}</p>`;
+
+  return page({
+    titre: t(r.seo.titre),
+    description: t(r.seo.description),
+    chemin: `archives/${r.slug}/`,
+    racine,
+    dateMaj,
+    nomFil: t(r.titre),
+    aPropos: { '@type': 'Place', name: r.commune },
+    imagePartage: `images/${r.slug}/partage.jpg`,
+    imageAlt: t({ fr: `Table alphabétique du registre des mariages de ${r.commune}, ${r.annee}`, en: `Index page of the ${r.commune} marriage register, ${r.annee}` }),
+    donnees: [{ '@type': 'ArchiveComponent', name: t(r.titre), inLanguage: lang, temporalCoverage: `${r.annee}`, spatialCoverage: r.commune, isBasedOn: r.lien }],
+    contenu: cadre(villages, o, racine, contenu),
+    ...commun(villages, o, racine),
+  });
+}

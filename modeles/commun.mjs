@@ -228,6 +228,7 @@ ${contenu}
     ${pied}
   </div>
   <div class="conteneur pied-legal">
+    <a href="${lien(racine)}archives/">Archives</a> ·
     <a href="${lien(racine)}guide/">${t({ fr: 'Lire les registres anciens', en: 'How to read old registers' })}</a> ·
     <a href="${lien(racine)}a-propos/">${t({ fr: 'Qui sommes-nous ?', en: 'About us' })}</a> ·
     <a href="${lien(racine)}mentions-legales/">${t({ fr: 'Mentions légales et données personnelles', en: 'Legal notice and privacy' })}</a> ·

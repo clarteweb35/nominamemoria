@@ -302,3 +302,13 @@ figcaption a { color: var(--bleu); font-weight: 600; }
 .sommaire { background: #fff; border: 1px solid var(--bord); border-radius: 16px; padding: 18px 28px; margin-top: 22px; }
 .sommaire ol { margin: 0; padding-left: 1.2em; line-height: 1.9; }
 .guide .rubrique em { font-style: italic; }
+
+/* Rubrique Archives : une fiche par acte */
+.liste-actes { display: grid; gap: 18px; margin-bottom: 40px; }
+.acte { background: #fff; border: 1px solid var(--bord); border-radius: 14px; padding: 20px 22px; scroll-margin-top: 90px; font-size: .93rem; overflow-wrap: anywhere; }
+.acte h3 { margin-top: 0; color: var(--bleu); }
+.acte .epoux { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 28px; }
+.acte .voir { margin-bottom: 0; font-weight: 600; }
+.noms-registre { line-height: 2; margin-bottom: 40px; }
+.champ-recherche input { width: 100%; max-width: 420px; padding: 10px 14px; border: 1px solid var(--bord); border-radius: 10px; font: inherit; }
+.acte[hidden] { display: none; }

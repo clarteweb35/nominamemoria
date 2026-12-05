@@ -15,6 +15,7 @@ import { pageAPropos } from './modeles/apropos.mjs';
 import { pageIntrouvable } from './modeles/introuvable.mjs';
 import { pageGuide } from './modeles/guide.mjs';
 import { pageFamilles } from './modeles/familles.mjs';
+import { pageListeArchives, pageRegistre, imagesActe } from './modeles/archives.mjs';
 import { GUIDE } from './guide.mjs';
 import { ecrireReferencement } from './referencement.mjs';
 
@@ -52,7 +53,7 @@ for (const s of new Set(slugs)) if (slugs.indexOf(s) !== slugs.lastIndexOf(s)) e
 const RESERVES = [
   ...PAGES_PROGRAMME.map((p) => p.chemin.replace(/\/$/, '')).filter(Boolean),
   ...CODES_LANGUES.map((l) => LANGUES[l].prefixe.replace(/\/$/, '')).filter(Boolean),
-  'images', 'icones', 'polices',
+  'images', 'icones', 'polices', 'archives',
 ];
 for (const s of slugs) if (RESERVES.includes(s)) erreurs.push(`Le slug « ${s} » est réservé (dossier ou page du site).`);
 
@@ -174,6 +175,32 @@ for (const fichier of [p.logo, 'public/icones/icone-32.png', 'public/icones/icon
 if (!/^https:\/\/.+\/$/.test(PROGRAMME.adresse)) erreurs.push('programme.mjs : « adresse » doit être une adresse https:// terminée par « / ».');
 arreterSiErreurs('Le site n’a PAS été construit :');
 
+// 2 bis. Registres publies (rubrique Archives) : registres/<slug>.mjs et ses actes dans registres/<slug>.tsv
+const COLONNES = ['n', 'date', 'image', 'epoux', 'epoux_age_metier', 'epoux_naissance', 'epoux_parents', 'epouse', 'epouse_age_metier', 'epouse_naissance', 'epouse_parents', 'temoins', 'confiance', 'notes'];
+const registres = [];
+for (const fichier of (await readdir('registres')).filter((f) => f.endsWith('.mjs'))) {
+  const r = (await import(pathToFileURL(`registres/${fichier}`).href)).default;
+  for (const champ of ['slug', 'commune', 'annee', 'nbImages', 'cote', 'archives', 'lien', 'titre', 'seo.titre', 'seo.description', 'intro', 'analyse']) {
+    if (valeurA(r, champ) === undefined) erreurs.push(`${fichier} : le champ « ${champ} » manque.`);
+  }
+  arreterSiErreurs('Le site n’a PAS été construit :');
+  const [entete, ...lignes] = (await readFile(`registres/${r.slug}.tsv`, 'utf8')).trim().split(/\r?\n/).map((l) => l.split('\t'));
+  if (entete.join() !== COLONNES.join()) erreurs.push(`registres/${r.slug}.tsv : les colonnes attendues sont ${COLONNES.join(', ')}.`);
+  const actes = lignes.map((l) => Object.fromEntries(entete.map((c, i) => [c, l[i] ?? ''])));
+  for (const a of actes) {
+    for (const c of COLONNES.filter((x) => x !== 'notes')) if (!a[c]) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, « ${c} » est vide.`);
+    if (a.image && imagesActe(a).some((n) => !(n >= 1 && n <= r.nbImages))) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, image « ${a.image} » hors du registre.`);
+  }
+  for (const f of ['partage.jpg', ...Array.from({ length: r.nbImages }, (_, i) => `image-${String(i + 1).padStart(2, '0')}.webp`)]) {
+    if (!(await existe(`images/${r.slug}/${f}`))) erreurs.push(`${r.slug} : l'image images/${r.slug}/${f} est introuvable.`);
+  }
+  verifierLangues(r, 'registre', r.slug);
+  for (const lang of CODES_LANGUES) if (r.seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${r.slug} : la description (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
+  registres.push({ ...r, actes, fichier: `registres/${fichier}` });
+}
+registres.sort((a, b) => (a.ordre ?? 99) - (b.ordre ?? 99));
+arreterSiErreurs('Le site n’a PAS été construit :');
+
 // 3. Date de mise a jour de chaque page : dernier commit qui a touche ses fichiers sources,
 // ou aujourd'hui s'ils ont des modifications pas encore commitees (ou si Git est absent).
 const AUJOURDHUI = new Date().toISOString().slice(0, 10);
@@ -194,6 +221,8 @@ const PAGES = [
   ...PAGES_PROGRAMME.map((pg) => ({ ...pg, rendu: (o, d) => pg.rendu(villages, o, d), sources: [...SOURCES_COMMUNES, `modeles/${pg.modele}.mjs`, ...(pg.donnees ?? []), ...fichiersVillages], images: pg.chemin ? [] : [`images/${pilote.slug}/${pilote.recit.figure.src}`] })),
   ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
   ...villages.filter((v) => v.familles).map((v) => ({ chemin: `${v.slug}/familles/`, rendu: (o, d) => pageFamilles(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/familles.mjs', v.fichier], images: [] })),
+  { chemin: 'archives/', rendu: (o, d) => pageListeArchives(registres, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'registres'], images: [] },
+  ...registres.map((r) => ({ chemin: `archives/${r.slug}/`, rendu: (o, d) => pageRegistre(r, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', r.fichier, `registres/${r.slug}.tsv`, `images/${r.slug}`], images: [`images/${r.slug}/partage.jpg`] })),
 ];
 for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
 const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
@@ -232,7 +261,7 @@ ${entrees.join('\n')}
 `;
 await writeFile(`${SORTIE}/sitemap.xml`, sitemap);
 const dateSite = PAGES.map((pg) => pg.dateMaj).sort().at(-1);
-await ecrireReferencement({ sortie: SORTIE, villages, urlDe, dateMaj: dateSite });
+await ecrireReferencement({ sortie: SORTIE, villages, registres, urlDe, dateMaj: dateSite });
 
 // 6. Controler le HTML produit : chaque lien interne, chaque ressource et chaque ancre doivent exister,
 // et aucun texte manquant (« undefined ») ne doit apparaitre.

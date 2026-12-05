@@ -9,7 +9,7 @@ import { CODES_LANGUES, LANGUE_DEFAUT, texteBrut, villagePilote } from './modele
 const ROBOTS_IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'DeepSeekBot', 'MistralAI-User', 'Meta-ExternalAgent', 'Amazonbot', 'CCBot'];
 
 // dateMaj : date de la page la plus recemment modifiee.
-export async function ecrireReferencement({ sortie, villages, urlDe, dateMaj }) {
+export async function ecrireReferencement({ sortie, villages, registres, urlDe, dateMaj }) {
   // robots.txt
   await writeFile(`${sortie}/robots.txt`, [
     'User-agent: *', 'Allow: /', '',
@@ -32,6 +32,7 @@ export async function ecrireReferencement({ sortie, villages, urlDe, dateMaj }) 
     ligne('Home', '', 'what the programme is, the method, the villages, how to start your village'),
     ...villages.map((v) => ligne(v.nom, `${v.slug}/`, `${texteBrut(v.resume.en)} ${v.periode}.`)),
     ...villages.filter((v) => v.familles).map((v) => ligne(`${v.nom}: family names`, `${v.slug}/familles/`, texteBrut(v.familles.seo.description.en))),
+    ...registres.map((r) => ligne(r.titre.en, `archives/${r.slug}/`, texteBrut(r.seo.description.en))),
     ligne('Guide', 'guide/', texteBrut(GUIDE.seo.description.en)),
     ligne('About us', 'a-propos/', 'who runs the programme and where a gift goes'),
     ligne('Legal notice', 'mentions-legales/', 'publisher, hosting, personal data and cookies'),

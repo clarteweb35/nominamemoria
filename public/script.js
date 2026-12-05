@@ -28,6 +28,16 @@
     lien.href = 'mailto:' + adresse + '?subject=' + encodeURIComponent(lien.dataset.sujet);
   });
 
+  // Recherche dans les actes d'un registre (sans script, le champ reste cache et tout est affiche).
+  var champ = document.querySelector('[data-filtre]');
+  if (champ) {
+    champ.closest('.champ-recherche').hidden = false;
+    champ.addEventListener('input', function () {
+      var q = champ.value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+      document.querySelectorAll('[data-fiche]').forEach(function (f) { f.hidden = f.dataset.fiche.indexOf(q) === -1; });
+    });
+  }
+
   // Barre du haut opaque des que l'on fait defiler la page.
   var barre = document.getElementById('barre');
   // Sur une page sans grande photo d'en-tete (mentions legales), la barre est toujours opaque.

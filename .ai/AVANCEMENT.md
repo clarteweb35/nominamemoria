@@ -33,6 +33,11 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Guide « Lire les registres paroissiaux anciens » (`guide.mjs`, `/guide/`), lié depuis le pied de toutes les pages.
 - `KIT_LIENS.md` : cibles et messages pour obtenir des liens entrants.
 
+## Fait et en ligne (05/12/2026) — rubrique Archives
+
+- `/archives/` et `/archives/grand-fougeray/` (FR/EN) : 41 mariages de 1868, 30 images, recherche ; modèle `modeles/archives.mjs`, données `registres/`. Lien « Archives » dans le pied de page.
+- Avec une analyse du registre (champ `analyse`). Mise en ligne validée par Julien : dons à l’A3PC, mention « pas encore relue », pas de lien depuis l’accueil. Reste : relecture des noms et des lieux sur les images ; table des naissances 10 NUM 35124/657 à lire.
+
 ## En cours
 
 - Rien.
