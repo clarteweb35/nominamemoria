@@ -88,7 +88,7 @@ export function pageListeArchives(registres, villages, o, dateMaj) {
 
 export function pageRegistre(r, villages, o, dateMaj) {
   if (r.type === 'soldats') return pageSoldats(r, villages, o, dateMaj);
-  if (r.type === 'naissances') return pageNaissances(r, villages, o, dateMaj);
+  if (r.type === 'naissances' || r.type === 'couples') return pageTable(r, villages, o, dateMaj);
   const { lang, t, bloc, page, racineDe } = o;
   const racine = racineDe(2);
   const dossier = `${racine}images/${r.slug}/`;
@@ -186,34 +186,55 @@ ${blocAnalyse(r, o)}
   return pageDocument(r, villages, o, dateMaj, racine, contenu);
 }
 
-// Table decennale des naissances : une ligne par enfant, par ordre alphabetique, avec la vue du registre.
-function pageNaissances(r, villages, o, dateMaj) {
+// Table decennale (naissances ou mariages) : une ligne par enfant ou par couple, avec la vue du registre.
+const TABLES = {
+  naissances: {
+    objet: { fr: 'naissances', en: 'births' },
+    qui: (a) => `<strong>${echappe(a.nom)}</strong> ${echappe(a.prenoms)}`,
+    cherche: (a) => `${a.nom} ${a.prenoms}`,
+    champ: { fr: 'Chercher un nom, un prénom, une année', en: 'Search a surname, a first name, a year' },
+    liste: { fr: 'Les naissances, par nom de famille', en: 'Births by surname' },
+    images: (n) => ({ fr: `Les ${n} images de la table des naissances`, en: `The ${n} images of the birth index` }),
+  },
+  couples: {
+    objet: { fr: 'mariages', en: 'marriages' },
+    qui: (a) => `<strong>${echappe(a.epoux)}</strong> ${echappe(a.prenoms_epoux)} &amp; <strong>${echappe(a.epouse)}</strong> ${echappe(a.prenoms_epouse)}`,
+    cherche: (a) => `${a.epoux} ${a.prenoms_epoux} ${a.epouse} ${a.prenoms_epouse}`,
+    champ: { fr: 'Chercher un nom (mari ou épouse), un prénom, une année', en: 'Search a surname (husband or wife), a first name, a year' },
+    liste: { fr: 'Les couples, par nom du mari', en: 'Couples by husband’s surname' },
+    images: (n) => ({ fr: `Les ${n} images de la table des mariages`, en: `The ${n} images of the marriage index` }),
+  },
+};
+function pageTable(r, villages, o, dateMaj) {
   const { t, bloc, racineDe } = o;
   const racine = racineDe(2);
   const dossier = `${racine}images/${r.slug}/`;
   const date = (iso) => iso.split('-').reverse().join('/');
-  const lienVue = (n, texte) => `<a href="${dossier}${numeroImage(Number(n))}" target="_blank" rel="noopener">${texte}</a>`;
+  const type = TABLES[r.type];
+  // `vue` = numero de la page aux Archives ; l'image 1 du dossier est la vue `premiereVue`.
+  const premiere = r.premiereVue ?? 1;
+  const lienVue = (n, texte) => `<a href="${dossier}${numeroImage(Number(n) - premiere + 1)}" target="_blank" rel="noopener">${texte}</a>`;
   const ligne = (a) => `
-      <li data-fiche="${attr(sansAccent(`${a.nom} ${a.prenoms} ${date(a.date)}`))}"><strong>${echappe(a.nom)}</strong> ${echappe(a.prenoms)} · ${date(a.date)} · ${lienVue(a.vue, `image ${a.vue}`)}${a.note ? ` <em lang="fr">(${echappe(a.note)})</em>` : ''}</li>`;
+      <li data-fiche="${attr(sansAccent(`${type.cherche(a)} ${date(a.date)}`))}">${type.qui(a)} · ${date(a.date)} · ${lienVue(a.vue, `image ${a.vue}`)}${a.note ? ` <em lang="fr">(${echappe(a.note)})</em>` : ''}</li>`;
   const contenu = `
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
-      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t({ fr: 'naissances', en: 'births' })} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t(type.objet)} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       ${liensCommune(r, o)}
       ${bloc('p', {
         fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms peuvent être faux : vérifiez toujours sur l’image.',
         en: 'This reading was made with the help of artificial intelligence and has <strong>not been proofread yet</strong>. Names may be wrong: always check the image.',
       })}
-      <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, un prénom, une année', en: 'Search a surname, a first name, a year' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
+      <p class="champ-recherche" hidden><label>${t(type.champ)}<br><input type="search" data-filtre autocomplete="off"></label></p>
     </div>
 ${blocAnalyse(r, o)}
-    <h2 class="titre-familles">${t({ fr: 'Les naissances, par nom de famille', en: 'Births by surname' })}</h2>
+    <h2 class="titre-familles">${t(type.liste)}</h2>
     <ul class="liste-naissances">${r.actes.map(ligne).join('')}
     </ul>
-    <h2 class="titre-familles">${t({ fr: `Les ${r.nbImages} images de la table des naissances`, en: `The ${r.nbImages} images of the birth index` })}</h2>
-    <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => lienVue(i + 1, i + 1)).join(' · ')}</p>`;
+    <h2 class="titre-familles">${t(type.images(r.nbImages))}</h2>
+    <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => lienVue(i + premiere, i + premiere)).join(' · ')}</p>`;
   return pageDocument(r, villages, o, dateMaj, racine, contenu);
 }
 

@@ -181,6 +181,7 @@ const COLONNES = ['n', 'date', 'image', 'epoux', 'epoux_age_metier', 'epoux_nais
 const TYPES = {
   mariages: { colonnes: COLONNES, vides: ['notes'] },
   naissances: { colonnes: ['n', 'nom', 'prenoms', 'date', 'vue', 'note'], vides: ['note'] },
+  couples: { colonnes: ['n', 'epoux', 'prenoms_epoux', 'epouse', 'prenoms_epouse', 'date', 'vue', 'note'], vides: ['note'], champs: ['premiereVue'] },
   soldats: { colonnes: ['matricule', 'vue', 'nom', 'prenoms', 'naissance', 'commune_naissance', 'commune_residence', 'profession', 'deces'], vides: ['matricule', 'prenoms', 'deces'], champs: ['fiches'] },
 };
 const registres = [];
