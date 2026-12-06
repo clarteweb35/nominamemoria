@@ -1,0 +1,396 @@
+n	epoux	prenoms_epoux	epouse	prenoms_epouse	date	vue	note
+1	Aubry	Pierre	Guerrier	Anne	1853-06-24	35	
+2	Amossé	Jacques	Robert	Perrine	1855-09-18	35	
+3	Aubry	Charles	Guyot	Adélaïde	1856-10-07	35	
+4	Allain	Julien	Letournel	Mathurine	1857-04-18	35	
+5	Allain	Pierre	Lefeuvre	Anne	1857-06-25	35	
+6	Amossé	Jacques	Grandhomme	Rose	1857-10-03	36	
+7	Aubry	Michel	Gauvin	Anne	1860-08-31	36	
+8	André	Michel	Lefeuvre	Hortense Adélaïde Marie	1862-01-25	36	
+9	Aubry	Charles Marie	Poisson	Françoise	1862-06-14	36	
+10	Beloeil	Yves	Roul	Julienne	1853-11-18	36	
+11	Berger	Claude	Simon	Jacquette	1853-09-10	36	
+12	Bizeul	Pierre	Houssin	Jeanne	1853-07-09	36	
+13	Blouin	Pierre	Bourgeon	Julie	1853-01-25	36	
+14	Blouin	Pierre	Delaunay	Marie	1853-04-02	36	
+15	Bourgeon	Jacques	Bossard	Jeanne	1853-01-07	36	
+16	Bouhours	Pierre	Coupel	Jeanne	1853-11-21	36	
+17	Billard	Julien	Ruan	Anne	1854-07-14	36	
+18	Bigot	Jacques	Gahier	Marie	1854-04-11	36	
+19	Bourgeois	Louis	Claret	Renée	1854-02-22	36	
+20	Bourgeon	Jean	Bizeul	Jeanne	1854-09-07	36	
+21	Bernard	Pierre	Blouin	Marie	1855-10-27	36	
+22	Blanchet	Guillaume	Harel	Renée	1855-09-20	36	
+23	Briand	Jean	Jan	Perrine	1855-07-14	36	
+24	Begouin	François	Richomme	Marie	1856-06-28	36	
+25	Bouju	François	Guiheux	Anne	1856-04-12	36	
+26	Bouju	Jacques	Leclerc	Louise	1856-11-20	36	
+27	Bouton	Charles	Dominel	Jeanne	1856-06-30	36	
+28	Briand	Pierre	Leclair	Jeanne	1856-01-06	36	
+29	Bouvier	Jacques	Jan	Victoire	1857-12-26	36	
+30	Blais	Joseph	Siloret	Françoise	1857-04-24	37	
+31	Billard	Julien	Bigot	Françoise	1857-06-12	37	
+32	Bouchard	René	Gervais	Anne	1857-07-04	37	
+33	Berthiaud	Jean	Lefrèche	Jeanne	1857-10-03	37	
+34	Bouhours	Augustin	Amossé	Marie	1858-04-16	37	
+35	Brard	Pierre	Tessier	Anne	1858-05-20	37	
+36	Bellais	Jean	Michel	Louise	1858-05-29	37	
+37	Briand	Julien	Rimbault	Julienne	1858-06-19	37	
+38	Breger	François	Breger	Anne	1858-07-27	37	
+39	Begouin	Julien	Javel	Jeanne	1859-05-14	37	
+40	Breger	Pierre	Glédel	Julienne	1859-06-03	37	
+41	Breger	Pierre	Harel	Perrine	1859-06-20	37	
+42	Bourdaud	François	Lemoine	Perrine	1859-06-25	37	
+43	Bergé	Pierre	Cheval	Perrine	1859-07-23	37	
+44	Bouhours	Augustin	Amossé	Marie	1860-04-16	37	ligne possiblement répétée dans la table ; même couple qu'en 1858 (doublon ou erreur d'année ?)
+45	Bourdaud	Julien	Gauvin	Anne	1860-04-14	37	
+46	Berthiaud	Pierre	Hoguet	Jacquette	1860-05-30	37	
+47	Breger	Joseph	Paitel	Louise	1860-06-01	37	
+48	Bizeul	Jean	Boutin	Jeanne	1860-06-22	37	
+49	Bonnier	Pierre	Labbé	Louise	1860-06-30	37	
+50	Bily	Pierre	Tessier	Marie	1860-07-07	37	
+51	Bellouard	Victor	Bodin	Perrine	1860-11-12	37	
+52	Boutin	Jean	Gicquel	Marie	1861-06-07	37	
+53	Bizeul	Jean Marie	Tual	Marie	1861-08-24	37	
+54	Bourdin	René	Leclerc	Angélique	1861-09-17	38	
+55	Bossard	Jean	Gaudin	Anne	1862-06-20	38	
+56	Bouchard	René	Ladouve	Marie	1862-11-06	38	
+57	Chauvin	René	Gervais	Marguerite	1853-11-19	38	
+58	Chopin	Pierre	Goinard	Marie	1854-04-22	38	
+59	Cheminel	René	Simon	Julienne	1854-06-03	38	
+60	Cornu	Jean	Gervais	Louise	1854-06-26	38	
+61	Cir	Joseph	Hoguet	Marie	1854-07-17	38	
+62	Chalmel	Julien	Marchand	Julienne	1855-06-22	38	
+63	Courgeon	François	Morel	Perrine	1855-01-20	38	
+64	Chevalier	François	Gandebœuf	Jeanne	1856-06-07	38	
+65	Couriole	Jacques	Herrouin	Gillette	1857-06-13	38	
+66	Clavet	Jean	Daniel	Perrine	1858-01-11	38	
+67	Courcoul	François	Amossé	Françoise	1858-02-02	38	
+68	Cornu	Jean	Lefeuvre	Julienne	1858-04-19	38	
+69	Chevalier	Pierre	Ricoul	Anne	1858-06-19	38	
+70	Coupel	François	Sire	Anne	1858-09-28	38	
+71	Chaplais	René	Leclerc	Marie	1859-02-01	38	
+72	Chambily	Louis	Guerrier	Perrine	1859-02-14	38	
+73	Chataignier	Mathurin	Halet	Jeanne	1859-02-19	38	
+74	Cornu	Jean	Couriole	Perrine	1859-05-27	38	
+75	Cornu	Louis	Ferré	Julienne	1859-06-04	38	
+76	Couriole	Julien	Daniel	Julienne	1859-06-24	38	
+77	Courcoul	Julien	Amiée	Jeanne	1859-09-13	38	
+78	Cahelo	Hyacinthe	Dereme	Perrine	1860-04-28	39	
+79	Chinault	René	Pouly	Françoise	1860-08-04	39	
+80	Charot	Jean	Cornu	Jeanne	1860-09-14	39	
+81	Cornu	Jean Baptiste	Piel	Désirée	1861-04-27	39	
+82	Chevé	François	Davy	Renée	1861-10-18	39	
+83	Coupel	François [lu Françoise]	Riochet	Renée	1861-11-19	39	
+84	Cornu	Julien	Juleaud	Renée	1862-02-14	39	
+85	Cotterel	Jean Abraham	Legaud	Michelle	1862-06-20	39	
+86	Chahello	Jean Marie Mathurin	Guillon	Eugénie Rosalie	1862-07-07	39	
+87	Catreux	Julien	Foucault	Perrine	1862-07-11	39	
+88	Dehoux	Julien	Poligné	Perrine	1853-09-30	39	
+89	Denis	Louis	Rhetière	Rose	1853-11-05	39	
+90	Dominel	Henri	Poirier	Françoise	1853-01-15	39	
+91	Dubourg	Louis	Ledevin	Mathurine	1854-07-10	39	
+92	Dupas	Michel	Gérard	Anne	1854-10-03	39	
+93	Debray	Jean	Herrouin	Louise	1855-07-07	39	
+94	Duperrin	René	Paichoux	Julienne	1855-07-31	39	
+95	Daniel	Pierre	Roux	Julienne	1856-06-28	39	
+96	Doucet	René	Poitral	Jeanne	1857-02-16	39	
+97	Dupont	Jean	Roul	Françoise	1857-06-06	39	
+98	Davy	Joseph	Catreux	Marie	1857-06-25	39	
+99	David	Pierre	Riaud	Marie	1858-02-06	39	
+100	Daniel	Louis	Harel	Louise	1858-06-26	39	
+101	Daniel	Pierre	Clermont	Perrine	1858-07-10	39	
+102	Deroche	René	Lefeuvre	Marie	1858-10-23	40	
+103	Daniel	François	Moinaud	Jeanne	1860-11-17	40	
+104	Dutemple	François	Rouleau	Philomène	1861-04-27	40	
+105	Deremmes	Jean Marie	Provost	Françoise	1861-10-12	40	
+106	Devilaine	François	Huet	Anne Marie	1862-04-27	40	
+107	Daniel	Jean	Roussel	Daniel Françoise	1862-06-20	40	
+108	Davy	Louis	Garnier	Marie Louise Françoise	1862-07-15	40	
+109	Deniel	René François	Marchand	Jeanne	1862-10-25	40	
+110	Durand	Pierre	Bily	Anne Marie Joséphine	1862-10-27	40	
+111	Divet	Pierre	Guérin	Marie	1862-11-22	40	
+112	Ferré	Julien	Simon	Françoise	1853-01-07	40	
+113	Ferré	Julien	Gandebœuf	Marguerite	1853-01-14	40	
+114	Fouquet	Jean	Massicot	Marie	1853-07-02	40	
+115	Fraud	Guillaume	Garçon	Louise	1853-02-02	40	
+116	Filouse	Pierre	Claret	Marie	1854-01-13	40	
+117	Ferré	Julien	Letournel	Julienne	1855-06-27	40	
+118	Fertillet	Jean	Roussais	Perrine	1856-10-17	40	
+119	Fratel	Jean	Hervouin	Anne	1857-09-28	40	
+120	Fremin	Jean Baptiste	Gauvin	Jeanne	1857-11-14	40	
+121	Frangeul	François	Amoreaux	Françoise	1858-04-28	40	
+122	Fossé	Jean	Martin	Marie	1860-04-14	40	
+123	Fossé	René	Divet	Julienne	1861-11-22	40	
+124	Gaudin	Pierre	Jouadé	Jeanne	1853-01-21	40	
+125	Gervais	Jacques	Chrétien	Anne	1853-07-29	40	
+126	Gilais	Pierre	Saudrais	Victoire	1853-01-08	41	
+127	Gilais	Louis	Gauduchon	Françoise	1853-09-09	41	
+128	Guérin	Joseph	Simon	René	1853-11-07	41	
+129	Guiheux	Louis	Guihéneuc	Perrine	1853-06-17	41	
+130	Guihaire	Pierre	Cherhal	Anne	1853-11-18	41	
+131	Gandebœuf	René	Février	Jeanne	1854-02-20	41	
+132	Garnier	Pierre	Siloret	Françoise	1854-10-06	41	
+133	Gauvin	Louis	Leray	Anne	1854-07-15	41	
+134	Gefflot	François	Damebé	Perrine	1854-06-02	41	
+135	Gicou	Guy	Beniate	Perrine	1854-11-13	41	
+136	Guerrier	René	Marchand	Jeanne	1854-07-07	41	
+137	Guerrier	Jean	Jouadé	Joséphine	1854-07-01	41	jour illisible : placé au 1er juillet
+138	Garçon	Pierre	Leroux	Françoise	1855-06-18	41	
+139	Gicquel	Jean	Gahier	Anne	1855-04-18	41	
+140	Guibert	Julien	Lavollée	Perrine	1855-06-25	41	
+141	Greffier	Mathurin	Evrard	Michelle	1855-09-15	41	
+142	Guiheux	François	Droudun	Jeanne	1856-04-12	41	
+143	Gaigeot	Joseph	Bizeul	Marie	1856-11-22	41	
+144	Gicoul	Louis	Leblay	Anne Jeanne	1857-10-26	41	
+145	Gauvin	Alexis	Pierre	Marie	1858-06-19	41	
+146	Guichard	Gabriel	Richard	Marie	1858-06-29	41	
+147	Geloux	Jean	Bellamy	Anne	1858-10-06	41	
+148	Gandebœuf	Louis	Gauvin	Marguerite	1858-11-20	41	
+149	Gaigeot	Pierre	Guibert	Jeanne	1858-11-23	41	
+150	Guérin	Julien	Martin	Jeanne	1859-01-08	42	
+151	Gicquel	Joseph	Roul	Louise	1859-06-04	42	
+152	Gahier	Pierre	Hoguet	Marie	1859-06-18	42	
+153	Guérin	François	Regnier	Françoise	1859-07-16	42	
+154	Guihéneuc	René	Segaud	Jeanne	1859-09-09	42	
+155	Guibert	Michel	Rouinsard	Marguerite	1859-10-01	42	
+156	Gaudin	Jean	Gandebœuf	Marguerite	1859-10-21	42	
+157	Gérard	Julien	Jamet	Marie	1859-10-24	42	
+158	Glemot	Antoine	Harel	Julienne	1859-11-12	42	
+159	Grenard	Julien	Hamon	Jeanne	1860-01-07	42	
+160	Guichaud	Ernest	Menard	Marie	1860-01-09	42	
+161	Guérin	Julien	Cherhal	Michelle	1860-01-10	42	
+162	Gasnier	Louis	Grandhomme	Jeanne	1860-06-02	42	
+163	Glédel	Étienne	Janot	Anne	1860-09-14	42	
+164	Gaudin	Pierre	Guérin	Marie	1860-09-28	42	
+165	Gaudichon	Pierre	Hervé	Françoise	1860-11-19	42	
+166	Gilbert	François	Bossu	Julienne	1861-01-07	42	
+167	Guerrier	René	Heurtel	Anne	1861-01-26	42	
+168	Guerrier	Pierre	Perrigot	Marguerite	1861-04-05	42	
+169	Guihenneuc	Étienne	Amisse	Marie	1861-06-24	42	
+170	Glédel	Antoine	Moinaud	Louise	1861-07-06	42	
+171	Geffray	Louis	Ferré	Perrine	1861-07-06	42	
+172	Gacouin	François	Daniel	Perrine	1861-11-16	42	
+173	Gicquel	Joseph	Thomas	Anne	1862-02-14	42	
+174	Gousset	Joseph Marie	Bossard	Perrine	1862-02-27	43	
+175	Gauvin	Mathurin	Blais	Jeanne Perrine	1862-04-26	43	
+176	Gandebœuf	René	Sir	Marie Jeanne Julienne	1862-05-30	43	
+177	Gouyon de Coipel	Raymond Jacques M[arie] de la Fruglaye	Adélaïde	L[ouise] M[arie] [nom de l'épouse mal lu]	1862-06-16	43	
+178	Glemeau	Joseph	Blais	Françoise	1862-06-28	43	
+179	Gicquel	François	Monnier	Marie Thérèse	1862-09-26	43	
+180	Gauvin	Pierre François	Marchand	Marie	1862-10-20	43	
+181	Heuzé	Jean	Desbois	Élise	1853-07-11	43	
+182	Hamon	René	Provost	Marie	1854-07-07	43	
+183	Hervé	Louis	Debray	Anne	1854-05-25	43	
+184	Hervé	Michel	Bily	Perrine	1854-06-09	43	
+185	Hervé	Julien	Glémaud	Marie	1854-09-16	43	
+186	Heurtin	Émile	Orain	Augustine	1854-02-21	43	
+187	Houizot	Jacques	Blandel	Julie	1854-05-08	43	
+188	Huet	Jean	Guiheux	Anne	1854-02-18	43	
+189	Harel	Pierre	Gandebœuf	Gabrielle	1855-09-08	43	
+190	Héligon	Jean	Duval	Jeanne	1855-02-12	43	
+191	Hessan	François	Roul	Perrine	1855-12-22	43	
+192	Houis	Jean	Gicquel	Julienne	1855-10-22	43	
+193	Houizot	Michel	Glemeaux	Perrine	1855-11-09	43	
+194	Halet	Julien	Lepeintre	Jeanne	1856-07-19	43	
+195	Hoguet	Jean	Gandebœuf	Renée	1856-04-19	43	
+196	Hervé	François	Voland	Françoise	1857-08-21	43	
+197	Harel	Julien	Rommier	Jeanne	1857-09-29	43	
+198	Houlier	Félix	Simon	Anne	1858-01-22	44	
+199	Hamon	François	Chailleux	Jeanne	1859-02-05	44	
+200	Hoguet	François	Caba	Perrine	1860-02-13	44	
+201	Hamon	François	Blouin	Perrine	1860-06-02	44	
+202	Hamon	Julien	Poirier	Marie	1860-07-28	44	
+203	Hamon	Gabriel	Moinaud	Françoise	1860-08-27	44	
+204	Houssais	Julien	Saudrais	Rose	1860-10-20	44	
+205	Houizot	Jacques	Hoguet	Jeanne	1860-11-17	44	
+206	Houizot	François	Brard	Marie	1860-06-29	44	
+207	Huet	Jean Marie	Thomas	Marguerite	1860-10-26	44	
+208	Houizot	François	Fouquet	Jeanne	1861-01-26	44	
+209	Hupel	François	Brard	Marie	1861-06-29	44	ligne possiblement répétée dans la table ; même date et même épouse que Houizot François (ligne 9) : doublon ?
+210	Huet	Julien	Gandebœuf	Julienne	1861-10-28	44	
+211	Herraud	Jean	Euard	Désirée	1862-02-01	44	
+212	Houizot	Guillaume	Richomme	Marie Jeanne	1862-04-25	44	
+213	Hoguet	François	Saulnier	Jeanne Marie	1862-06-25	44	
+214	Hamon	François	Debray	Rosalie	1862-08-09	44	
+215	Houssin	Julien	Gauvin	Françoise	1862-10-11	44	
+216	Hamon	Louis	Letort	Perrine	1862-10-18	44	
+217	Jaminais	François	Harel	Magdeleine	1853-02-01	44	
+218	Jaminais	François	Moinard	Anne	1856-10-06	44	
+219	Janier	Julien	Boutin	Anne	1856-06-14	44	
+220	Jousse	François	Leblay	Perrine	1859-09-24	44	
+221	Jardin	René	Clavier	Julienne	1859-10-07	44	
+222	Jolivet	Pierre	Poitral	Françoise	1860-02-18	45	
+223	Judais	René	Guibert	Jeanne	1861-02-02	45	
+224	Javel	Julien	Aubry	Michelle	1861-07-20	45	
+225	Jolivet	Pierre	Hamon	Anne	1861-09-13	45	
+226	Jamet	Adolphe	Pouëssel	Perrine Aimée	1862-07-07	45	
+227	Jouniau	François	Richard	Marie	1862-10-06	45	
+228	Latouche	Julien	Judais	Anne	1853-10-21	45	
+229	Leblais	François	Seulet	François[e]	1853-01-28	45	
+230	Lefeuvre	Julien	Latouche	[prénom de l'épouse absent]	1853-09-24	45	
+231	Leblais	Jean	Lefeuvre	Julienne	1854-02-10	45	
+232	Lebatard	René	Jagenet	Jeanne	1854-11-25	45	
+233	Lefeuvre	Julien	Guerrier	Marguerite	1854-06-26	45	
+234	Lefranc	René	Gripay	Renée	1854-11-17	45	
+235	Leroux	Jean	Jousse	Angélique	1854-02-17	45	
+236	Letort	Pierre	Ollivaud	Anne	1854-09-26	45	
+237	Letournel	Julien	Bossard	Marie	1854-10-23	45	
+238	Lorent	René	Guineheux	Jeanne	1854-10-20	45	
+239	Lefeuvre	Pierre	Rommier	Renée	1855-07-07	45	
+240	Lelièvre	François	Partenay	Anne	1855-04-28	45	
+241	Leray	François	Letournel	Anne	1855-06-22	45	
+242	Lorand	René	Daniel	Perrine	1855-10-06	45	
+243	Lehaye	Joseph	Bily	Marie	1856-06-16	45	
+244	Langlais	Julien	Courcoul	Marie	1856-07-19	45	
+245	Lesage	Charles	Morel	Françoise	1856-10-21	45	
+246	Lezot	Julien	Juleau	Julienne	1856-09-06	46	
+247	Letort	Louis	Menager	Anne	1857-09-12	46	
+248	Landais	Julien	Guibert	Jeanne	1858-01-12	46	
+249	Letendre	Julien	Roche	Jeanne	1858-01-25	46	
+250	Ladouve	Louis	Bossu	Anne	1858-10-09	46	
+251	Lebreton	François	Fossé	Anne	1858-10-22	46	
+252	Letort	Jean	Menager	Jeanne	1859-01-31	46	
+253	Landel	Denis	Amossé	Anne	1859-06-11	46	
+254	Letort	Jean	Feuvry	Renée	1859-11-19	46	
+255	Leborgne de la Tour	Armand	De la Fruglaye	Marie	1859-12-19	46	
+256	Lecire	François	Voland	Anne	1860-06-26	46	
+257	Laurent	François	Cornu	Anne	1860-08-31	46	
+258	Letort	Jean Marie	Errard	Françoise	1861-06-21	46	
+259	Letort	Louis	Gislais	Marie	1861-09-21	46	
+260	Ledevain	Jean Marie	Cottais	Anne	1861-09-23	46	
+261	Lefeuvre	Pierre	Roussais	Louise	1861-10-05	46	
+262	Lefeuvre	Louis	Tessier	Anne	1861-11-23	46	
+263	Lefeuvre	René	Ferré	Marie	1862-03-30	46	
+264	Lejard	François	Rialland	Anne	1862-08-23	46	
+265	Laurent	Émile Vincent	Texier	Marie Joseph Clotilde	1862-09-14	46	
+266	Massicot	René	Chailleux	Françoise	1853-11-11	46	
+267	Ménager	Charles	Gaudin	Françoise	1853-10-29	46	
+268	Marchand	Pierre	Jouniaux	Anne	1855-07-31	46	
+269	Melois	François	Lelièvre	Perrine	1855-11-19	46	
+270	Moinaud	Julien	Bruneau	Françoise	1855-09-01	47	
+271	Marchand	François	Amossé	Julienne	1856-11-21	47	
+272	Marchand	Michel	Hervé	Marie	1856-11-26	47	
+273	Mercier	Jean	Gautron	Perrine	1856-01-25	47	
+274	Michel	Pierre	Migot	Victoire	1856-10-24	47	
+275	Martin	Pierre	Huet	Anne	1857-04-25	47	
+276	Michel	Julien	Herfroy	Joséphine	1858-01-22	47	
+277	Marchand	Julien	Blanchard	Louise	1858-06-22	47	
+278	Menager	René	Vaugeois	Françoise	1858-07-05	47	
+279	Morice	Simon	Tessier	Perrine	1858-09-15	47	
+280	Massicot	Jacques	Gobin	Julienne	1859-02-10	47	
+281	Marchand	Jacques Jean	Noury	Jeanne	1859-02-12	47	
+282	Maisonneuve	André	Boudet	Marie	1859-06-18	47	
+283	Moussaux	François	Gauvin	Marguerite	1859-09-03	47	
+284	Menager	Julien	Ferré	Marie	1859-09-05	47	
+285	Morel	Julien	Pentecôte	Jeanne	1859-10-15	47	
+286	Michel	Jean Baptiste	Severain	Anne	1859-10-20	47	
+287	Marchand	Jean	Légaré	Perrine	1860-01-14	47	
+288	Maurice	François	Divet	Françoise	1860-02-03	47	
+289	Monnier	Julien	Rabu	Louise	1860-07-28	47	
+290	Menager	Guillaume	Richomme	Perrine	1860-08-31	47	
+291	Moinaud	Pierre	Leclerc	Jeanne	1861-09-18	47	
+292	Mathelier	François	Jannot	Rose	1861-10-18	47	
+293	Marchand	Denis	Coupel	Anne	1861-11-23	47	
+294	Molaine	Victor Mathurin	Levêque	Jeanne Marie	1862-06-09	48	
+295	Marchand	Louis	Garçon	Perrine	1862-06-21	48	
+296	Martin	Guillaume	Chevé	Julienne Anne	1862-06-28	48	
+297	Moinaud	Louis	Rommier	Jeanne Marie	1862-09-05	48	
+298	Manceau	Julien René	Menager	Françoise	1862-09-26	48	
+299	Moinard	Julien Jean Baptiste	Ricoul	Sainte Séraphine	1862-11-05	48	
+300	Videlet	Pierre	Moinaud	Marie [rangé avec les M	1859-07-09	48	1859 ?]
+301	Neveu-Bernard	Bernard	Leclerc	Françoise	1857-02-13	48	
+302	Orain	François	Guiheux	Anne	1855-01-19	48	
+303	Orieux	Pierre	Lemer	Anne	1856-11-24	48	
+304	Ollivaud	Michel	Eruan	Anne	1859-09-15	48	
+305	Ollivaud	Jean	Delalande	Hortense	1861-01-21	48	
+306	Ollivaud	René	Olivier	René [sic]	1853-07-05	48	
+307	Ollivaud	François	Malo	Jeanne	1853-11-19	48	
+308	Pichard	Jean	Buin	Renée	1853-04-02	48	
+309	Poulain	Mathurin	Besnard	Marie	1853-09-12	48	
+310	Plassais	René	Fratel	Jeanne	1855-11-17	48	
+311	Pressard	Jean	Rialland	Anne	1855-10-03	48	
+312	Poligné	Pierre	Glédel	Jeanne	1856-04-19	48	
+313	Provost	Julien	Marchand	Françoise	1856-09-13	48	
+314	Provost	Pierre	Dutemple	Michelle	1857-10-04	48	
+315	Poisson	Michel	Roul	Marie	1858-07-26	48	
+316	Poirier	François	Gripay	Julienne	1858-10-23	48	
+317	Peniguel	Maurice	Severain	Julienne	1859-02-18	48	
+318	Provost	Julien	Gandebœuf	Louise	1859-02-18	49	
+319	Provost	Julien	Debray	Rosalie	1859-04-30	49	
+320	Plumelet	Jean	Hoguet	Julienne	1859-07-03	49	
+321	Paitel	François	Cabas	Anne	1861-02-02	49	
+322	Partenay	Julien	Jousse	Françoise	1861-10-17	49	
+323	Prioux	André	Levêque	Anne Marie	1862-02-01	49	
+324	Poirier	Jacques	Breger	Françoise	1862-03-30	49	
+325	Peniguel	Pierre	Rabu	Jeanne	1862-06-20	49	
+326	Peniguel	Joseph	Pentecôte	Marie	1862-10-17	49	
+327	Quérard	Pierre	Légaré	Anne	1857-10-20	49	
+328	Quérard	Pierre	Renault	Marie	1857-02-13	49	
+329	Quérard	Pierre	Guérin	Anne	1861-06-21	49	
+330	Rabu	René	Hamon	Jacquette	1853-10-18	49	
+331	Renaud	Thomas	Janvresse	Françoise	1853-07-08	49	
+332	Richomme	René	Dutemple	Françoise	1853-11-07	49	
+333	Rouaud	Pierre	Ollivaud	Anne	1853-07-09	49	
+334	Roussel	Mathurin	Haultbois	Anne	1853-08-16	49	
+335	Richomme	Jean	Piriot	Marie	1854-06-18	49	
+336	Roger	Jean	Poitral	Jeanne	1855-02-13	49	
+337	Roussel	Jean	Guyhot	Françoise	1855-06-02	49	
+338	Renaud	Pierre	Moinaud	Perrine	1856-01-27	49	
+339	Rouxel	Thomas	Glémot	Victoire	1857-06-20	49	
+340	Richomme	Julien	Lemaire	Jacquette	1857-06-28	49	
+341	Roger	Joseph	Poitral	Anne	1858-02-09	49	
+342	Regnier	Jacques	Gervais	Anne	1858-07-24	50	
+343	Radin	Julien	Lefeuvre	Julienne	1858-09-17	50	
+344	Regnier	Guy	Gauvin	Marie	1858-11-06	50	
+345	Richomme	Jacques	Latouche	Perrine	1859-02-01	50	
+346	Richomme	Jean	Cornu	Louise	1859-06-10	50	
+347	Regnier	Pierre	Courcoul	Marie	1859-07-16	50	
+348	Ricoul	Jean	Soufleux	Anne	1859-07-30	50	
+349	Rabime	Pierre	Roux	Jeanne	1859-09-09	50	
+350	Roul	François	Renaud	Jeanne Perrine	1860-06-23	50	« Leblay » écrit en marge devant le nom de l'épouse
+351	Rochery	François	Renaud	Jeanne	1860-06-29	50	
+352	Robert	Pierre	Hamon	Anne	1860-10-20	50	
+353	Radin	René	Guérin	Marie	1862-02-14	50	
+354	Robert	Pierre	Judais	Joséphine	1862-06-28	50	
+355	Robert	Jean Marie	Gaudin	Perrine	1862-06-28	50	
+356	Siloret	Jean	Rocherie	Renée	1853-09-05	50	
+357	Siloret	Julien	Houizot	Jeanne	1853-10-24	50	
+358	Saulnier	François	Coupel	Renée	1854-04-19	50	
+359	Simon	Pierre	Jahen	Marie	1854-02-13	50	
+360	Salmon	Charles	Gandebœuf	Julienne	1855-10-20	50	
+361	Segaud	Louis	Laurent	Perrine	1856-11-15	50	
+362	Seulet	Pierre	Jollivet	Perrine	1857-06-20	50	
+363	Serpault	Jean	Rouessard	Anne	1859-06-24	50	
+364	Simon	Jacques	Lebreton	Anne	1859-10-20	50	
+365	Segaud	Pierre	Chailleux	Marie	1859-10-21	50	
+366	Seiller	Pierre	Yvon	Mathurine	1859-11-05	51	
+367	Segaud	Louis	Laurent	Anne	1860-07-07	51	
+368	Sassier	Pierre	Lefeuvre	Marguerite	1860-11-24	51	
+369	Severain	Étienne	Ferré	Jeanne	1861-02-02	51	
+370	Saudrais	François	Coupel	Renée	1861-11-09	51	
+371	Tessier	Julien	Rocherie	Mathurine	1853-06-21	51	
+372	Trihan	Pierre	Poirier	Renée	1854-11-21	51	
+373	Tual	Michel	Rabu	Marie	1854-09-22	51	
+374	Tuard	Pierre	Roul	Anne	1856-06-28	51	
+375	Tual	Michel	Marchand	Julienne	1857-02-21	51	
+376	Thomas	Michel	Siloret	Anne	1858-10-22	51	
+377	Thomas	Julien	Guibert	Perrine	1859-07-02	51	
+378	Thomas	Jean	Vicet	Gabrielle	1860-02-04	51	
+379	Thomas	Jean	Lelièvre	Marie	1860-06-28	51	
+380	Thorin	Augustin	Archambaud	Camille	1860-07-16	51	
+381	Tual	Julien	Rabu	Françoise	1861-04-27	51	
+382	Thomas	Pierre	Bourgeon	Julienne	1861-10-05	51	
+383	Thomas	Jean	Godet	Julienne	1861-06-22	51	
+384	Thomas	Jacques	Voland	Julie	1861-10-26	51	
+385	Tual	Michel	Giffard	Michelle	1862-02-15	51	
+386	Voland	Pierre	Saudrais	Michelle	1854-06-10	51	
+387	Voland	François	Moinaud	Perrine	1856-07-28	51	
+388	Vaidy	Joseph	Lemasson	Émilie	1857-02-18	51	
+389	Vanneuville	Jean	Menuet	Julienne	1857-08-25	51	
+390	Voland	François	Rouxel	Louise	1858-10-23	52	
+391	Voland	Joseph	Saudrais	Julienne	1859-11-12	52	
+392	Voland	Jean	Godet	Julienne	1861-06-22	52	
+393	Voland	Julien	Jollivet	Julienne Marie	1862-10-18	52	
+394	Yvon	René	Bourdin	Marguerite	1853-06-05	52	
+395	Yvon	Julien	Bruneau	Anne	1859-06-01	52	

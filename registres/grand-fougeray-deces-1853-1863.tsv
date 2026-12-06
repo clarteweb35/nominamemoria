@@ -1,0 +1,1288 @@
+n	nom	prenoms	date	vue	note
+1	Allain	Michelle	1853-12-30	52	
+2	Amossé	Charlotte	1853-11-19	52	
+3	Amossé	Jean	1853-01-14	52	
+4	Aubry	Victoire	1853-03-09	52	
+5	Ablin	Gabrielle	1854-02-22	52	
+6	Amossé	Jean	1854-03-09	52	
+7	Aubry	Jacques	1854-08-25	52	
+8	Amossé	Perrine	1855-02-05	52	
+9	Amossé	Jacques	1855-04-08	52	
+10	Amossé	Julien	1855-11-29	52	
+11	Aubry	Julienne	1855-08-22	52	
+12	Aubry	Anonyme	1855-12-23	52	
+13	Alouete	Marie	1856-10-11	52	date douteuse
+14	Amisse	Louis	1856-11-22	52	
+15	Anouillé	Sainte	1856-01-31	52	
+16	Arondel	Pierre	1856-05-06	52	
+17	Allain	Françoise	1857-02-11	52	
+18	Amisse	François	1857-03-22	52	
+19	Aubry	François	1857-03-24	52	
+20	Aubry	Michel	1857-04-10	52	
+21	Aubry	Julienne	1857-04-27	52	
+22	Aubry	Marguerite	1858-03-08	52	
+23	Allaire	Julienne	1859-02-16	52	
+24	Aubry	François	1859-05-26	52	
+25	Archambaud	Charles	1859-11-06	52	
+26	Aubin	François	1859-11-16	52	
+27	Aubry	Perrine	1859-11-23	52	
+28	Aubry	Pierre	1860-01-18	52	
+29	Aubry	Perrine	1860-04-02	52	
+30	Aubry	Jean	1860-04-26	52	
+31	Amisse	Marie	1860-05-03	52	
+32	Arondel	François	1861-01-20	52	
+33	Amossé	Jean	1861-01-27	52	
+34	Allain	Jacques	1861-04-03	52	
+35	Allaire	Avis	1861-04-16	52	
+36	Aubry	François	1861-10-14	53	
+37	Aubin	Louis	1862-01-17	53	
+38	Aubernon	Flavie	1862-03-22	53	
+39	Allaire	Anne	1862-04-04	53	
+40	Amossé	Jacques	1862-05-02	53	
+41	Amisse	Marie	1862-05-19	53	
+42	Aubry	François Marie	1862-11-18	53	
+43	Badier	Eulalie	1853-04-07	53	
+44	Badier	Anne	1853-04-12	53	
+45	Benard	Julienne	1853-06-20	53	
+46	Billard	Jean	1853-02-25	53	
+47	Blais	Marie	1853-04-14	53	
+48	Bossu	Anne	1853-01-21	53	
+49	Bossard	Julienne	1853-11-30	53	
+50	Bourgeon	Anonyme	1853-01-28	53	
+51	Bouvier	Marie	1853-12-05	53	
+52	Bouhours	Jacquette	1853-02-25	53	
+53	Briand	Anonyme	1853-02-02	53	
+54	Briand	Jacquette	1853-10-07	53	
+55	Brochard	Françoise	1853-03-02	53	
+56	Buin	Marie	1853-02-14	53	
+57	Bizeul	Julienne	1854-03-30	53	
+58	Blouin	Marie	1854-01-14	53	
+59	Blouin	Pierre	1854-05-03	53	
+60	Bossard	Henri	1854-02-28	53	
+61	Bossard	François	1854-04-14	53	
+62	Bossard	Louise	1854-10-26	53	
+63	Bossard	Jean	1854-10-27	53	date douteuse
+64	Boutin	Jean	1854-01-20	53	
+65	Bouju	François	1854-11-18	53	
+66	Brée	Michel	1854-03-16	53	
+67	Breger	Marie	1854-09-10	53	
+68	Brochard	Jean	1854-02-16	53	
+69	Bruneau	Marguerite	1854-04-14	53	
+70	Badiet	François	1855-05-24	53	
+71	Badiet	Louis	1855-07-10	53	
+72	Bizeul	Anne	1855-06-22	53	
+73	Blouin	François	1855-12-16	53	
+74	Bossard	Pierre	1855-02-02	53	
+75	Bossard	Julienne	1855-02-26	53	
+76	Blais	François	1855-09-25	53	
+77	Bossard	Anonyme	1855-12-22	53	
+78	Bouhours	Louise	1855-02-13	53	
+79	Bouhours	Pierre	1855-03-08	53	
+80	Boutin	François	1855-05-28	53	
+81	Boutin	François	1855-12-27	53	
+82	Briand	François	1855-12-31	53	
+83	Begouin	Renée	1856-11-02	53	
+84	Bily	René	1856-10-10	54	
+85	Bizeul	Jeanne	1856-04-16	54	
+86	Blouin	Colette	1856-01-16	54	
+87	Bouchard	Charlotte	1856-11-02	54	
+88	Bouhours	Jean	1856-11-04	54	
+89	Bourgeon	Anne	1856-02-02	54	
+90	Bourgeon	Anonyme	1856-02-06	54	
+91	Bourgeon	Jeanne	1856-02-18	54	
+92	Bouton	Perrine	1856-10-23	54	
+93	Blouin	Anne	1857-02-11	54	
+94	Boutin	François	1857-02-17	54	
+95	Blouin	Perrine	1857-03-29	54	
+96	Baudu	Jean	1857-04-18	54	
+97	Brisard	Jeanne	1857-04-03	54	
+98	Bourgeon	Joséphine	1857-09-11	54	
+99	Boutin	Marie	1857-09-17	54	
+100	Badiet	Pierre	1857-09-24	54	
+101	Brisard	Marie	1857-09-25	54	
+102	Breger	Julienne	1857-09-25	54	
+103	Bourgeon	Anne	1857-11-05	54	
+104	Bossu	Marie	1857-11-25	54	
+105	Bruneau	Marguerite	1857-11-12	54	
+106	Buin	Renée	1857-11-13	54	
+107	Blouin	Joseph	1857-11-28	54	
+108	Briand	Marie	1858-01-12	54	
+109	Bouhours	Perrine	1858-02-03	54	
+110	Bienvenu	Joseph	1858-02-12	54	
+111	Brisard	Françoise	1858-03-24	54	
+112	Bourgeon	Jeanne	1858-05-22	54	
+113	Blon	Louise	1858-11-07	54	
+114	Bourgeon	Jean	1858-11-18	54	
+115	Bouvier	Marie	1859-01-06	54	
+116	Beniate	Julien	1859-01-19	54	
+117	Briand	Julien	1859-02-24	54	
+118	Blouin	Pierre	1859-03-06	54	
+119	Bouton	Jacques	1859-03-10	54	
+120	Bouhours	Julien	1859-04-18	54	
+121	Bricaud	Philomène	1859-04-26	54	
+122	Blain	Marie	1859-05-27	54	
+123	Briand	Rose	1859-07-13	54	
+124	Bouvier	Françoise	1859-08-10	54	
+125	Bricaud	Madeleine	1859-08-12	54	
+126	Bouhours	Pierre	1859-11-20	54	
+127	Bouhours	Pierre	1859-12-30	54	
+128	Beniatre	Rosalie	1860-04-22	54	
+129	Baillet	Julienne	1860-08-02	54	
+130	Briand	Julien	1860-09-11	54	
+131	Bizeul	Marie	1860-11-25	54	
+132	Bourgeon	Julien	1860-11-30	55	
+133	Breger	Jean	1860-12-16	55	
+134	Bossu	Pierre	1860-11-18	55	« sic » dans la table
+135	Brisson	Marie	1860-12-28	55	
+136	Begouin	Louise	1861-01-09	55	
+137	Bourdeau	Louise	1861-01-11	55	
+138	Bossard	Jeanne	1861-01-11	55	
+139	Breger	Perrine	1861-02-24	55	
+140	Blandel	Guillaume	1861-02-25	55	
+141	Beniatre	Jeanne	1861-04-14	55	
+142	Breger	Joseph	1861-04-16	55	
+143	Bizeul	Anne	1861-05-04	55	
+144	Brochard	Jacques	1861-05-24	55	
+145	Blanchet	Jeanne	1862-02-09	55	
+146	Briand	Jean Baptiste	1862-02-07	55	
+147	Briand	Pierre Marie	1862-03-17	55	
+148	Boutin	François	1862-07-14	55	
+149	Brogeon	Marie	1862-08-04	55	
+150	Besnard	Nanine Eugénie	1862-08-10	55	
+151	Bouvier	François	1862-08-31	55	
+152	Bily	Julienne	1862-11-25	55	
+153	Bouton	François	1862-11-03	55	
+154	Cheminel	Pierre	1853-06-04	55	
+155	Cheval	Jeanne	1853-03-08	55	
+156	Chevé	Julien	1853-03-10	55	
+157	Coupel	Jean	1853-11-06	55	
+158	Courcoul	Julien	1853-08-11	55	
+159	Courcoul	François	1853-12-12	55	
+160	Cabas	Julien	1853-07-10	55	
+161	Charot	Marie	1853-03-26	55	
+162	Chopin	Jeanne	1853-12-07	55	
+163	Cotais	Anne	1853-12-08	55	
+164	Catreux	François	1855-12-24	55	
+165	Chauvin	Pierre	1855-01-31	55	
+166	Cheminel	Anonyme	1855-08-30	55	
+167	Chevalier	Julien	1855-12-31	55	
+168	Chrestien	Rosalie	1855-09-06	55	
+169	Clermont	Julien	1855-01-13	55	
+170	Cornu	Pierre	1855-01-27	55	
+171	Cornu	François	1855-12-13	55	
+172	Coupel	Michelle	1855-11-15	55	
+173	Courcoul	Françoise	1855-12-08	55	
+174	Chataignier	Anne	1856-04-09	55	
+175	Chatelain	Jeanne	1856-11-04	55	
+176	Chardron	Jean	1856-06-30	55	
+177	Chéguillaume	Auguste	1856-02-06	55	
+178	Chrestien	Jean	1856-06-07	55	
+179	Claret	Michel	1856-08-02	55	
+180	Clavet	Louise	1856-09-20	56	
+181	Clermont	Julien	1856-08-25	56	
+182	Coupel	François	1856-05-21	56	
+183	Courtel	Jean Baptiste	1856-05-13	56	
+184	Cornu	Julienne	1856-10-04	56	
+185	Cornu	Pierre	1856-12-27	56	
+186	Cuvier	Françoise	1856-10-20	56	
+187	Cornu	Louis	1857-01-12	56	
+188	Catreux	Charles	1857-02-16	56	
+189	Chauvin	Pierre	1857-03-02	56	
+190	Cornu	Pierre	1857-03-20	56	
+191	Courcoul	Marie	1857-05-27	56	
+192	Cornu	Marie	1857-05-27	56	
+193	Coupel	François	1857-09-20	56	
+194	Courcoul	Julienne	1857-12-26	56	
+195	Courcoul	Antoine	1858-01-05	56	
+196	Courcoul	Julienne	1858-02-24	56	
+197	Chatelain	Julienne	1858-03-16	56	
+198	Cornu	Jeanne	1858-04-10	56	
+199	Coué	Françoise	1858-06-20	56	
+200	Chataigner	Jacquette	1858-08-23	56	
+201	Chatilleux	Jacques	1859-02-08	56	
+202	Cacouin	Julienne	1859-01-10	56	
+203	Cornu	Yvonne	1859-01-21	56	
+204	Chailleux	Jacques	1859-02-08	56	ligne possiblement répétée dans la table
+205	Caliot	Julienne	1859-02-08	56	
+206	Cheval	Pierre	1859-02-27	56	
+207	Coupel	Julien	1859-03-02	56	
+208	Chevalier	Françoise	1859-04-27	56	
+209	Cornu	Jean	1859-09-09	56	
+210	Chauvin	Jeanne	1859-12-01	56	
+211	Coupel	Anonyme	1860-01-29	56	
+212	Chérel	Anne	1860-02-15	56	
+213	Chevalier	Françoise	1860-02-21	56	
+214	Couriole	Julien	1860-03-25	56	
+215	Coupel	Michel	1860-09-08	56	
+216	Cornu	Anne	1860-11-27	56	
+217	Chailleux	Marie	1860-12-02	56	
+218	Cascouin	Catherine	1861-01-16	56	
+219	Catreux	Pierre	1861-02-08	56	
+220	Courtois	Félicité	1861-04-09	56	
+221	Cherhal	Julienne	1861-05-27	56	
+222	Courcoul	Françoise	1861-07-22	56	
+223	Cornu	Guillaume	1861-08-31	56	
+224	Courcoul	Françoise	1861-10-07	56	
+225	Cornu	Perrine	1861-12-30	56	
+226	Chambily	René	1862-01-11	56	
+227	Cornu	Joseph	1862-02-17	56	
+228	Cornu	Marie	1862-03-03	57	
+229	Chotard	Marie	1862-03-07	57	
+230	Courcoul	Angélique	1862-03-14	57	
+231	Courcoul	Angélique	1862-03-14	57	
+232	Coupel	Charlotte	1862-04-13	57	
+233	Chevé	Louis Marie	1862-05-17	57	
+234	Colin	Anne	1862-05-21	57	
+235	Coupel	Renée	1862-07-06	57	
+236	Cottais	Étienne Marie Joseph	1862-08-15	57	
+237	Carron	Emmanuel	1862-09-28	57	
+238	Clavier	Jeanne Marie	1862-11-25	57	
+239	Catreux	Julien	1862-12-05	57	
+240	Cornu	François	1862-12-06	57	
+241	Cornu	Julien	1862-12-20	57	
+242	Daniel	Julienne	1853-11-04	57	
+243	Daniel	Perrine	1853-12-24	57	
+244	Daudin	Marie	1853-03-20	57	
+245	Delaisné	Louis	1853-03-13	57	
+246	Deremmes	Mathurine	1853-05-08	57	
+247	Dernoncourt	Jean	1853-12-28	57	
+248	Dufresne	Pierre	1853-01-04	57	
+249	Duperrin	Marie	1853-06-26	57	
+250	Durand	Julienne	1853-01-09	57	date douteuse
+251	Durand	Anne	1853-11-21	57	
+252	Debray	Jean	1854-05-07	57	
+253	Debray	Jean	1854-09-19	57	
+254	Deniel	Anne	1854-06-19	57	
+255	Desmazures	Victor	1854-01-19	57	
+256	Desmazures	Valentine	1854-03-30	57	
+257	Droudun	François	1854-04-13	57	
+258	Durand	Jean	1854-01-11	57	
+259	Daniel	Gille	1855-11-20	57	
+260	David	Jacques	1855-10-02	57	
+261	Dubois	François	1855-11-17	57	
+262	Duval	Anne	1855-11-30	57	
+263	Daniel	Gilles	1856-06-30	57	
+264	Daniel	François	1856-10-15	57	
+265	Daniel	Jeanne	1856-12-30	57	
+266	David	Jean	1856-09-16	57	
+267	David	Anne	1856-12-20	57	
+268	Debray	Jeanne	1856-11-20	57	
+269	Dehys	Julien	1856-03-06	57	
+270	Divet	François	1856-05-05	57	
+271	Dolo	Mathurine	1857-01-02	57	
+272	Daniel	Éléonore	1857-03-25	57	
+273	Dugué	Alfred	1857-04-24	57	
+274	Deleume	Anne	1857-07-31	57	
+275	Deniel	Jean	1857-09-06	57	
+276	Deniel	Jean	1857-09-12	58	
+277	Divet	Jean	1857-12-11	58	
+278	Dehoux	Anne	1857-12-21	58	
+279	Dupont	Julienne	1858-02-03	58	
+280	Denis	Perrine	1858-05-04	58	
+281	Daniel	Pierre	1858-06-19	58	
+282	Dehys	Pierre	1858-08-05	58	
+283	de la Fruglaye	Pauline	1858-10-02	58	
+284	Dugué	François	1859-02-03	58	
+285	Durand	Marie	1859-06-17	58	
+286	Daniel	Marie	1859-08-07	58	
+287	Dubois	Victoire	1859-08-23	58	
+288	Daniel	Marie	1859-09-15	58	
+289	Divet	Marguerite	1859-09-02	58	
+290	Daniel	Julien	1859-09-13	58	
+291	Delanoë	Perrine	1859-10-04	58	
+292	de Castellan	Geneviève	1859-11-17	58	
+293	Daniel	Jean	1860-02-11	58	
+294	Dominel	Françoise	1860-05-08	58	
+295	Durand	Jacques	1860-10-21	58	
+296	David	François	1861-02-07	58	
+297	Droudun	Marie	1861-03-24	58	
+298	Danard	Joachim	1861-03-28	58	
+299	David	Marie	1861-06-18	58	
+300	Daniel	Marie	1861-07-06	58	
+301	Deniel	Jean	1861-09-24	58	
+302	Daniel	Anne	1861-10-09	58	
+303	Dupas	Françoise	1861-10-26	58	
+304	Daniel	Pierre	1861-12-14	58	
+305	Dugué	Jean Marie	1862-03-14	58	
+306	Daniel	René	1862-03-22	58	
+307	Durand	Jean Marie	1862-05-29	58	
+308	Deniard	Anne	1862-06-19	58	
+309	Dutemple	Pierre Marie	1862-09-02	58	
+310	Dupas	Jean Marie Baptiste Michel	1862-10-02	58	
+311	Dupont	Pierre Marie	1862-11-22	58	
+312	Demolon	Jean François	1862-11-30	58	
+313	Errien	Louise	1853-11-16	58	
+314	Evain	Jeanne	1853-12-17	58	
+315	Errien	François	1857-01-07	58	
+316	Evalet	François	1857-02-22	58	
+317	Errard	Perrine	1858-10-06	58	
+318	Erard	François	1860-12-09	58	
+319	Enfant sans vie	sans prénom	1862-04-05	58	
+320	Enfant sans vie	sans prénom	1862-08-29	58	
+321	Enfant sans vie	sans prénom	1862-10-29	58	
+322	Enfant sans vie	sans prénom	1862-11-09	58	
+323	Ferré	Anne	1853-02-22	58	
+324	Feuvry	Julien	1853-01-23	59	
+325	Fossé	Françoise	1853-12-10	59	
+326	Fossé	Mathurine	1853-12-12	59	
+327	Fraboul	Marie	1853-03-29	59	
+328	Fricaud	Julienne	1853-10-13	59	
+329	Fricaud	Jeanne	1853-10-27	59	date douteuse
+330	Fricaud	Pierre	1853-11-27	59	
+331	Fricaud	Anne	1853-12-04	59	
+332	Ferré	Anonyme	1854-01-09	59	
+333	Ferré	Louise	1854-02-17	59	
+334	Ferré	Louis	1855-11-17	59	
+335	Ferré	Françoise	1855-12-20	59	
+336	Feuvry	Julienne	1855-09-18	59	
+337	Filouse	Jean	1855-05-29	59	
+338	Filouse	Jean	1855-08-07	59	
+339	Fossé	Pierre	1855-01-11	59	
+340	Fossé	Julien	1855-10-02	59	
+341	Fouquet	Anonyme	1855-02-03	59	
+342	Fouquet	Rose	1855-11-08	59	
+343	Fremin	Jean Baptiste	1855-07-09	59	
+344	Fortin	Anne	1856-05-09	59	
+345	Fossé	Pierre	1856-10-12	59	
+346	Ferré	Anne	1857-01-06	59	
+347	Ferré	Renée	1857-04-06	59	
+348	Filouse	Marie	1857-04-16	59	
+349	Frangeul	Françoise	1857-07-02	59	
+350	Ferré	Anne	1857-09-02	59	
+351	Ferré	Françoise	1857-11-27	59	
+352	Ferré	Perrine	1857-11-27	59	
+353	Filouse	Julienne	1857-12-10	59	
+354	Fortier	Marie	1858-02-20	59	
+355	Frangeul	Rose	1858-02-24	59	
+356	Ferré	René	1858-04-06	59	
+357	Ferré	Louis	1858-05-19	59	
+358	Fossé	Julienne	1858-10-09	59	
+359	Fertillet	Jean	1858-12-08	59	
+360	Fertillet	Anne	1859-03-07	59	
+361	Fromont	Jean	1859-07-28	59	
+362	Filouse	Marguerite	1859-08-12	59	
+363	Fossé	Jean	1860-01-14	59	
+364	Fratel	Jean	1860-03-24	59	
+365	Ferré	Julien	1861-05-05	59	
+366	Fratel	Julien	1861-09-12	59	
+367	Filouse	Anne	1862-01-08	59	
+368	Futelais	Marguerite	1862-03-02	59	
+369	Fossé	Julienne	1862-04-27	59	
+370	Ferré	Jean	1862-05-11	59	
+371	Fouquet	Louis	1862-07-03	59	
+372	Fertillet	Julien	1862-10-26	60	
+373	Fricaud	René	1862-11-09	60	
+374	Ferré	Louis	1862-12-30	60	
+375	Gahier	Jacques	1853-07-29	60	
+376	Gandebœuf	Louis	1853-01-19	60	
+377	Gareau	Perrine	1853-04-22	60	
+378	Garel	Marie	1853-09-29	60	
+379	Garçon	Anonyme	1853-04-22	60	
+380	Gautier	Françoise	1853-11-28	60	
+381	Giffard	Louise	1853-10-11	60	
+382	Giffard	Perrine	1853-10-27	60	
+383	Gilbert	Perrine	1853-07-22	60	
+384	Godet	Pierre	1853-09-27	60	
+385	Guérin	Pierre	1853-06-29	60	
+386	Guérin	Marie	1853-07-11	60	
+387	Guérin	Louis	1853-12-08	60	
+388	Guillemo	Joseph	1853-10-01	60	
+389	Grandhomme	Joseph	1853-02-27	60	
+390	Gahier	Perrine	1854-02-16	60	
+391	Gaigeot	Anonyme	1854-07-09	60	
+392	Gautier	Jean	1854-01-31	60	
+393	Gauduchon	Perrine	1854-02-13	60	
+394	Gandebœuf	Anne	1854-03-31	60	
+395	Gauvin	Jean	1854-05-30	60	
+396	Gaudin	Françoise	1854-07-10	60	
+397	Gandebœuf	Julienne	1854-09-17	60	
+398	Gandebœuf	Marguerite	1854-11-22	60	
+399	Garçon	Jacques	1854-01-03	60	
+400	Geffriaux	François	1854-02-07	60	
+401	Gefflot	Jean	1854-03-07	60	
+402	Gérard	Louis	1854-03-17	60	
+403	Gernigon	Guillaume	1854-04-26	60	
+404	Gislais	Louis	1854-09-14	60	
+405	Gervais	Jean	1854-09-30	60	
+406	Glédel	Michel	1854-12-29	60	
+407	Grégoire	Julien	1854-05-20	60	
+408	Guibert	Joséphine	1854-03-26	60	
+409	Guiheux	Julienne	1854-05-17	60	
+410	Guerrier	Julien	1854-06-01	60	
+411	Guibert	Jeanne	1854-06-30	60	
+412	Guillet	Marie	1854-10-21	60	
+413	Guichaud	François	1854-11-19	60	
+414	Guibert	Michel	1854-11-30	60	
+415	Gandebœuf	Julien	1855-05-18	60	
+416	Garnier	Pierre	1855-01-20	60	
+417	Garçon	Jean	1855-09-22	60	
+418	Gauvin	François	1855-12-21	60	
+419	Gaudin	Jean	1855-01-24	60	
+420	Gauduchon	Guillaume	1855-12-27	61	date douteuse
+421	Geffray	Anne	1855-03-01	61	
+422	Gefflot	Jean	1855-07-19	61	
+423	Geffray	François	1855-12-31	61	
+424	Genoche	Jean	1855-06-07	61	date douteuse
+425	Glé	Louise	1855-01-26	61	
+426	Godard	Jean	1855-01-12	61	
+427	Guerrier	Perrine	1855-01-27	61	
+428	Guérin	Léontine	1855-02-22	61	
+429	Guérin	Jeanne	1855-03-26	61	
+430	Guiheux	Marie	1855-01-29	61	
+431	Guichaud	Marie	1855-11-29	61	
+432	Guibert	Marie	1855-03-29	61	
+433	Grandhomme	Marie	1855-01-20	61	
+434	Greslier	Jeanne	1855-03-22	61	
+435	Gahier	Julienne	1856-09-08	61	
+436	Gandebœuf	Françoise	1856-02-24	61	
+437	Gandebœuf	Françoise	1856-09-29	61	
+438	Garçon	Louis	1856-11-10	61	
+439	Gauvin	Jeanne	1856-04-30	61	
+440	Gauvin	Louis	1856-05-01	61	
+441	Gaudin	Pierre	1856-11-12	61	
+442	Gervais	Joseph	1856-09-11	61	
+443	Gicquel	Julien	1856-02-27	61	
+444	Gicquel	Perrine	1856-04-28	61	
+445	Gicquel	Pierre	1856-10-01	61	date douteuse
+446	Gicoul	Anne	1856-07-06	61	
+447	Guérin	Julien	1856-06-19	61	
+448	Guibert	Julienne	1856-08-14	61	
+449	Guibert	Perrine	1856-09-11	61	
+450	Guichaud	Marie	1856-10-17	61	
+451	Guiheux	Anonyme	1856-01-23	61	
+452	Guiheux	Pierre	1856-08-28	61	
+453	Guérin	Joseph	1857-01-02	61	
+454	Guerrier	René	1857-01-07	61	
+455	Gicou	Guy	1857-01-07	61	date douteuse
+456	Gatinol	Léon	1857-02-01	61	date douteuse
+457	Godet	Noël	1857-02-22	61	
+458	Guichard	Jeanne	1857-03-01	61	
+459	Guyonnet	Jacques	1857-03-01	61	
+460	Guérin	René	1857-03-17	61	
+461	Guiheux	Anne	1857-04-10	61	
+462	Gendrot	René	1857-04-16	61	
+463	Guérin	Marie	1857-04-21	61	
+464	Guérin	François	1857-04-24	61	
+465	Geffriaud	Pierre	1857-05-06	61	
+466	Gaigeot	Marie	1857-05-14	61	
+467	Gaudin	Pierre	1857-05-02	61	date douteuse
+468	Gaudin	Jean	1857-06-26	62	
+469	Gauvin	Michelle	1857-07-28	62	
+470	Gaigeot	François	1857-04-04	62	
+471	Guiheux	Gabrielle	1857-04-19	62	
+472	Greuget	Anne	1857-04-21	62	
+473	Gaudin	Pierre	1857-04-27	62	
+474	Gislais	Jean	1857-09-30	62	
+475	Gervais	Julienne	1857-10-11	62	
+476	Guinéheux	René	1857-11-01	62	
+477	Gasnier	Louis	1857-12-02	62	
+478	Guibert	Julien	1858-01-01	62	
+479	Guinéheu	René	1858-01-11	62	
+480	Geffray	Pierre	1858-04-26	62	
+481	Guérin	Joseph	1858-05-31	62	
+482	Guérin	Toussaint	1858-06-17	62	
+483	Garçon	Jeanne	1858-06-22	62	
+484	Gauvin	Jean	1858-07-07	62	
+485	Guichaud	Françoise	1858-10-19	62	
+486	Guillois	Louis	1858-10-19	62	
+487	Guillois	Julien	1858-10-23	62	
+488	Guibert	Marie	1858-11-03	62	
+489	Gaudin	Marc	1858-11-20	62	
+490	Guyot	Adélaïde	1858-12-10	62	
+491	Guillois	Françoise	1858-12-18	62	
+492	Gauvin	Jean	1858-05-31	62	date douteuse ; hors de l’ordre de la table
+493	Guerrier	Marie	1859-02-19	62	
+494	Gauvin	Joseph	1859-02-21	62	
+495	Guiheux	Anne	1859-02-28	62	
+496	Geffriaud	Jean	1859-03-21	62	
+497	Guéné	Jean	1859-03-26	62	
+498	Gauvin	Jeanne	1859-04-27	62	date douteuse
+499	Gislais	Pierre	1859-05-20	62	
+500	Guibert	Françoise	1859-05-28	62	
+501	Gauvin	Pierre	1859-06-14	62	
+502	Gicquel	Julien	1859-07-03	62	
+503	Gauvin	Julien	1859-07-13	62	
+504	Guibert	Jeanne	1859-07-17	62	
+505	Gicoul	François	1859-07-28	62	
+506	Gandebœuf	Louis	1859-07-31	62	
+507	Guibert	Julien	1859-08-01	62	
+508	Grégoire	Françoise	1859-08-10	62	
+509	Guerrier	Claude	1859-08-16	62	
+510	Gauvin	Philomène	1859-09-06	62	
+511	Gauvin	Julien	1859-09-19	62	
+512	Gauvin	Julienne	1859-09-29	62	
+513	Guibert	Perrine	1859-11-11	62	
+514	Gauvin	Jeanne	1859-11-22	62	
+515	Gaudin	Julienne	1859-12-22	62	
+516	Glédeau	François	1859-12-30	63	
+517	Goude	Matthurin	1860-01-07	63	
+518	Garçon	Pierre	1860-03-18	63	
+519	Gaudin	Jean	1860-04-17	63	
+520	Glémeaux	René	1860-04-19	63	
+521	Gicoul	Anne	1860-05-08	63	
+522	Garel	Jean	1860-06-13	63	
+523	Gicquel	Françoise	1860-09-27	63	
+524	Gilbert	Jeanne	1860-09-28	63	
+525	Gareau	Marie	1860-12-18	63	
+526	Glémot	Pierre	1860-12-29	63	
+527	Guibert	Jean	1861-01-09	63	
+528	Gicquel	Étienne	1861-01-11	63	
+529	Guérin	Jean Baptiste	1861-01-19	63	
+530	Gautier	René	1861-01-24	63	
+531	Glédel	Étienne	1861-03-12	63	
+532	Geffray	Jeanne	1861-03-18	63	
+533	Gicquel	Louise	1861-03-21	63	
+534	Guibert	François	1861-03-26	63	
+535	Gicquel	Anne	1861-05-12	63	
+536	Guerrier	Jean	1861-05-20	63	
+537	Guibert	Anne	1861-05-27	63	
+538	Guérin	Jean	1861-07-08	63	
+539	Glémeau	Julien	1861-07-18	63	
+540	Gesnis	Jean	1861-07-28	63	
+541	Gautier	Perrine	1861-08-14	63	
+542	Gandebœuf	Jacques	1861-09-18	63	
+543	Guibert	André	1861-09-04	63	
+544	Gautier	Alexis	1861-09-27	63	
+545	Guérin	Louis	1861-09-28	63	
+546	Gaudin	Pierre	1861-11-10	63	
+547	Guérin	Anne	1861-12-26	63	
+548	Gandebœuf	Julien	1861-12-30	63	
+549	Guiheneux	Pierre	1862-01-02	63	
+550	Glémaux	Marguerite	1862-04-02	63	
+551	Guérin	Théodore Marie Maurice	1862-05-06	63	
+552	Gaudin	Jean Marie	1862-06-22	63	
+553	Gaultier de Bauvallon	Amélie Geneviève Anne M[?]	1862-06-24	63	
+554	Gandebœuf	Françoise	1862-07-07	63	
+555	Glédel	Marie Rose	1862-07-20	63	
+556	Guibert	Jeanne Marie	1862-09-08	63	
+557	Gauvin	Jeanne Julienne	1862-01-08	63	
+558	Hamon	Louis	1853-02-24	63	année lue 1863 sur l’image, placée en 1853 d’après l’ordre
+559	Hamon	Jeanne	1853-03-20	63	
+560	Hamon	Françoise	1853-08-23	63	
+561	Hamon	Jeanne	1853-11-29	63	
+562	Harel	François	1853-11-30	63	
+563	Hérault	Marguerite	1853-03-05	63	date douteuse
+564	Herfroy	Jean	1853-03-11	64	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+565	Herrouin	Anne	1853-10-04	64	
+566	Herrouet	François	1853-11-22	64	
+567	Hervaud	Michelle	1853-06-13	64	
+568	Hervaud	Julien	1853-09-21	64	
+569	Hervé	Georges	1853-02-21	64	
+570	Hoquet	Françoise	1853-03-07	64	
+571	Hoquet	Perrine	1853-10-19	64	
+572	Horel	Michelle	1853-02-21	64	
+573	Houizot	Jeanne	1853-03-23	64	
+574	Houizot	Jean	1853-04-22	64	
+575	Houizot	Julie	1853-12-21	64	
+576	Houssin	Pierre	1853-02-18	64	
+577	Houssin	Louise	1853-08-18	64	
+578	Hamon	Joséphine	1854-01-03	64	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+579	Hamon	Anonyme	1854-02-12	64	
+580	Haubois	Françoise	1854-08-26	64	
+581	Hervé	Louis	1854-08-02	64	
+582	Heuzé	Émilie	1854-01-07	64	
+583	Hoquet	Pierre	1854-03-01	64	
+584	Houis	Renée	1854-07-11	64	
+585	Heurel	Jean	1854-01-02	64	
+586	Hamon	Françoise	1855-01-28	64	année lue 1875 sur l’image, placée en 1855 d’après l’ordre
+587	Hamon	Anne	1855-11-11	64	
+588	Harel	Mathurin	1855-12-02	64	année lue 1875 sur l’image, placée en 1855 d’après l’ordre
+589	Hoquet	Françoise	1855-11-19	64	
+590	Hoquet	Perrine	1855-11-19	64	
+591	Hoquet	François	1855-12-09	64	
+592	Heussais	Marie	1855-01-27	64	
+593	Houizot	Julien	1855-12-28	64	
+594	Hamon	Louise	1856-02-03	64	
+595	Hamon	Anonyme	1856-02-07	64	
+596	Hamon	Anonyme	1856-02-22	64	
+597	Hamon	Jeanne	1856-05-20	64	
+598	Hamon	Jeanne	1856-06-19	64	
+599	Hamon	Jean	1856-07-16	64	
+600	Hamon	Pierre	1856-08-12	64	
+601	Hamon	René	1856-10-04	64	
+602	Hamon	François	1856-12-10	64	
+603	Hervé	Jacquette	1856-09-08	64	
+604	Hervé	Michelle	1856-12-06	64	
+605	Heuzé	Mélanie	1856-03-19	64	
+606	Herrouin	Jeanne	1856-09-27	64	
+607	Houizot	Pierre	1856-04-20	64	
+608	Houizot	Pierre	1856-06-19	64	
+609	Houizot	Jacques	1856-07-17	64	
+610	Huet	Jean	1856-04-20	64	
+611	Hamon	François	1857-01-08	64	
+612	Herrouin	Julien	1857-01-27	65	
+613	Houizot	Pierre	1857-03-04	65	
+614	Hervé	Jeanne	1857-03-16	65	
+615	Malet	Marie	1857-03-29	65	
+616	Hervé	Marie	1857-04-03	65	
+617	Hamon	Pierre	1857-04-14	65	
+618	Hoquet	Pierre	1857-05-02	65	
+619	Hamon	François	1857-06-07	65	
+620	Hamon	Marie	1857-06-17	65	date douteuse
+621	Hamon	Françoise	1857-08-31	65	
+622	Hurel	Julien	1857-09-12	65	
+623	Horel	Jeanne	1857-09-16	65	
+624	Houssais	Marie	1857-09-19	65	
+625	Horel	Françoise	1857-10-30	65	
+626	Hervé	Jeanne	1857-11-27	65	
+627	Hamon	Julien	1858-01-06	65	
+628	Herrouin	Jeanne	1858-02-10	65	
+629	Houssin	Marie	1858-02-13	65	
+630	Harel	Louis	1858-03-12	65	
+631	Heuzé	Marguerite	1858-03-28	65	
+632	Hoquet	Anne	1858-07-27	65	
+633	Houssin	Julien	1858-08-07	65	
+634	Hamon	Marie	1858-09-07	65	
+635	Hoquet	Marguerite	1858-12-11	65	
+636	Hamon	Julienne	1859-02-16	65	
+637	Hérault	François	1859-02-27	65	
+638	Hoquet	Sévère	1859-03-21	65	
+639	Hervé	Marie	1859-04-21	65	
+640	Hamon	Pierre	1859-04-23	65	
+641	Herrouin	Louise	1859-05-06	65	
+642	Hamon	Jeanne	1859-06-01	65	
+643	Hervé	Mathurin	1859-07-05	65	
+644	Houis	Jean	1859-08-04	65	
+645	Hervé	Julien	1859-08-20	65	
+646	Houguet	Julienne	1859-10-30	65	
+647	Houguet	Julienne	1859-10-30	65	
+648	Hoquet	Maurice	1859-11-07	65	
+649	Houizot	Julien	1859-11-27	65	
+650	Hamon	René	1859-12-05	65	
+651	Houizot	Jacques	1859-12-13	65	
+652	Harel	Anne	1860-01-16	65	
+653	Harel	Jean	1860-02-02	65	
+654	Hervé	Marie	1860-02-20	65	
+655	Hérault	Perrine	1860-04-08	65	
+656	Hervé	Marie	1860-05-26	65	
+657	Hamon	François	1860-08-28	65	
+658	Hamel	Anne	1860-09-07	65	
+659	Harel	Angélique	1861-01-21	65	
+660	Hervé	François	1861-01-30	66	
+661	Harel	Julien	1861-07-14	66	
+662	Hurel	Marie	1861-08-12	66	
+663	Huet	Jean	1861-09-11	66	
+664	Hoquet	Julien	1861-09-12	66	
+665	Haubois	François	1861-10-29	66	
+666	Huet	Jules	1861-11-25	66	
+667	Hervé	François	1862-01-05	66	
+668	Hoquet	Julienne	1862-01-31	66	
+669	Hoquet	Perrine	1862-06-07	66	
+670	Herrouin	Gabriel	1862-07-26	66	
+671	Hervé	Jeanne	1862-09-15	66	
+672	Hoquet	René Marie	1862-08-12	66	
+673	Hoquet	Julien	1862-09-07	66	
+674	Harel	Rose Marie	1862-11-19	66	
+675	Hoquet	Jeanne	1862-12-08	66	
+676	Hamon	Jean Baptiste	1862-12-09	66	
+677	Hoquet	Guillaume	1862-12-11	66	
+678	Jamet	Marie	1853-04-30	66	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+679	Judais	Anne	1853-09-24	66	
+680	Jaminais	Anonyme	1854-01-07	66	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+681	Janot	Marie	1854-04-13	66	
+682	Jouniau	Julien	1854-02-02	66	
+683	Judais	Joseph	1854-07-24	66	
+684	Janot	Françoise	1854-04-23	66	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+685	Jahier	Joséphine	1854-03-10	66	
+686	Jardin	Guillaume	1854-03-26	66	
+687	Javel	Anne	1854-11-17	66	
+688	Janier	Marguerite	1855-01-04	66	date douteuse
+689	Jamet	Joseph	1855-09-18	66	
+690	Janot	Anne	1855-04-22	66	
+691	Janvresse	Jeanne	1855-11-12	66	
+692	Jolivel	Julien	1855-01-11	66	
+693	Jouan	Anonyme	1855-12-18	66	
+694	Jousse	Jeanne	1856-11-12	66	
+695	Judais	Joséphine	1856-11-18	66	
+696	Judais	Perrine	1856-11-13	66	
+697	Jousse	Jeanne	1857-08-23	66	
+698	Jouan	Pierre	1857-12-29	66	
+699	Jolivet	Julien	1858-03-16	66	
+700	Jouan	Perrine	1858-08-13	66	
+701	Jugedé	Perrine	1858-09-27	66	
+702	Judais	Jeanne	1858-11-03	66	
+703	Jousse	Françoise	1859-02-12	66	
+704	Jaumy	Julienne	1859-03-02	66	
+705	Jousse	Louise	1859-08-11	66	
+706	Jaminais	Angélique	1859-08-17	66	
+707	Jamet	Thérèse	1859-10-06	66	
+708	Juleaud	Marie	1860-01-12	67	
+709	Judais	Marie	1860-01-22	67	
+710	Jamet	Julien	1860-01-23	67	
+711	Janvresse	Julien	1860-01-23	67	
+712	Janvresse	Julien	1860-02-28	67	
+713	Judais	Anne	1860-05-29	67	
+714	Janvresse	Jean	1860-11-07	67	
+715	Jousse	Julien	1860-12-22	67	
+716	Javel	Anne	1861-01-06	67	
+717	Jauny	Jacques	1861-04-03	67	
+718	Javel	Jeanne	1861-09-18	67	
+719	Judais	Jeanne	1862-03-11	67	
+720	Jolivet	Perrine	1862-04-13	67	
+721	Judais	Julien	1862-04-23	67	
+722	Jousse	Perrine	1862-08-04	67	
+723	Jouadé	Renée	1862-08-03	67	
+724	Jousse	Marie	1862-08-20	67	
+725	Janot	François Marie	1862-08-21	67	
+726	Laisné	Thomas	1853-03-27	67	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+727	Langlais	Anne	1853-04-22	67	
+728	Lavollée	Claude	1853-10-22	67	
+729	Lavollée	René	1853-12-13	67	
+730	Lebreton	Joseph	1853-10-12	67	
+731	Leblais	Anonyme	1853-01-23	67	
+732	Lefeuvre	Pierre	1853-07-08	67	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+733	Lefeuvre	Louis	1853-11-29	67	
+734	Lefeuvre	Françoise	1853-12-24	67	
+735	Lemprier	Jean	1853-02-17	67	
+736	Letort	Jacques	1853-03-02	67	
+737	Marchand	Julien	1853-02-20	67	
+738	Marchand	Jeanne	1853-10-11	67	
+739	Marchand	Madeleine	1853-11-02	67	
+740	Marchand	Alexis	1853-12-28	67	
+741	Lasne	Jean	1854-07-19	67	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+742	Latouche	Anne	1854-07-03	67	
+743	Lavollée	René	1854-08-25	67	
+744	Lebatard	Yves	1854-12-07	67	
+745	Legault	Louis	1854-12-06	67	
+746	Lefeuvre	Julienne	1854-01-24	67	
+747	Lefeuvre	Renée	1854-03-09	67	
+748	Lefresche	René	1854-05-15	67	
+749	Lefeuvre	François	1854-07-12	67	
+750	Lemer	Anonyme	1854-08-09	67	
+751	Lemaux	Félix	1854-10-24	67	
+752	Létournel	Jacques	1854-06-11	67	
+753	Lorant	Julienne	1854-03-30	67	
+754	Logué	Madeleine	1854-12-15	67	
+755	Lasnier	Élie	1855-02-06	67	année lue 1875 sur l’image, placée en 1855 d’après l’ordre
+756	Lasne	Jean	1855-12-04	68	année lue 1875 sur l’image, placée en 1855 d’après l’ordre ; hors de l’ordre de la table
+757	Laurent	Marie	1855-05-23	68	
+758	Leblay	Joseph	1855-07-13	68	
+759	Lefeuvre	Jean	1855-02-03	68	
+760	Lefeuvre	Louise	1855-03-25	68	
+761	Lemarié	Joséphine	1855-10-29	68	
+762	Leroux	Jean	1855-11-06	68	
+763	Leroux	Marie	1855-11-19	68	
+764	Lorent	Marie	1855-11-30	68	
+765	Letort	Jean	1855-11-11	68	
+766	Lavigne	René	1856-11-14	68	
+767	Leblay	Pauline	1856-01-25	68	
+768	Leblay	Julien	1856-03-14	68	
+769	Leclerc	Pierre	1856-02-19	68	
+770	Lejeard	Joseph	1856-04-06	68	
+771	Lefeuvre	Anonyme	1856-02-25	68	
+772	Lefeuvre	Françoise	1856-07-31	68	
+773	Letort	Jacques	1856-04-28	68	
+774	Lucas	René	1856-11-01	68	
+775	Lemer	Jacques	1857-01-22	68	
+776	Lefeuvre	François	1857-01-30	68	
+777	Lemaux	Félix	1857-02-03	68	
+778	Ledevin	Léonide	1857-02-26	68	
+779	Langouet	Jeanne	1857-03-18	68	
+780	Légouerme	Jeanne	1857-03-25	68	
+781	Leclerc	Julième	1857-03-26	68	
+782	Lefeuvre	Anne	1857-04-17	68	
+783	Lebigot	Isidore	1857-04-27	68	
+784	Lubert	Marie	1857-05-11	68	
+785	Lubert	Claire	1857-05-24	68	
+786	Lefeuvre	Jacques	1857-05-26	68	
+787	Laurent	Isidore	1857-08-03	68	
+788	Latouche	Anne	1857-08-17	68	
+789	Lejeard	Auguste	1857-09-10	68	
+790	Leclerc	Françoise	1857-09-16	68	
+791	Leclerc	Julien	1857-09-30	68	
+792	Leblay	Pierre	1857-10-26	68	
+793	Letort	Marie	1857-11-18	68	
+794	Leclerc	Louis	1857-12-22	68	
+795	Letort	Guillaume	1857-12-14	68	
+796	Lavollée	Renée	1858-02-25	68	
+797	Lemarié	Pierre	1858-03-02	68	
+798	Laurent	Perrine	1858-03-07	68	
+799	Latouche	Julien	1858-05-07	68	
+800	Laurent	Michel	1858-06-16	68	
+801	Lavollée	Jacques	1858-06-22	68	
+802	Lemaux	Anne	1858-07-23	68	
+803	Leroux	Françoise	1858-07-30	68	
+804	Lemaitre	Aimé	1858-08-09	69	
+805	Langouet	Gabrielle	1858-10-05	69	
+806	Levesque	Jacquette	1858-10-28	69	
+807	Leblay	René	1858-11-02	69	
+808	Lebreton	Jeanne	1858-11-10	69	
+809	Leclerc	Michelle	1858-12-30	69	
+810	Lefeuvre	Marie	1859-02-24	69	
+811	Lorent	Perrine	1859-04-22	69	
+812	Legaré	Renée	1859-05-23	69	
+813	Legrand	Geneviève	1859-07-16	69	
+814	Lemaux	Louis	1859-07-20	69	
+815	Lemaux	François	1859-09-22	69	
+816	Lacoutière	Louis	1859-10-24	69	
+817	Lebreton	Jean	1859-10-28	69	
+818	Lefeuvre	Julienne	1859-10-31	69	
+819	Lorent	Françoise	1859-11-18	69	
+820	Létendre	Marie	1859-11-05	69	
+821	Létendre	Jeanne	1859-11-10	69	
+822	Lejeard	Marguerite	1859-12-11	69	
+823	Legouin	Michel	1859-12-21	69	
+824	Lefeuvre	René	1859-12-30	69	
+825	Latouche	Jean	1860-02-16	69	
+826	Lefeuvre	Auguste	1860-03-01	69	
+827	Letort	Victoire	1860-03-16	69	
+828	Letort	Pierre	1860-04-30	69	
+829	Letort	François	1860-09-20	69	
+830	Langlais	Louis	1860-10-18	69	
+831	Leblay	Julien	1860-12-16	69	
+832	Laurent	Julien	1860-12-26	69	
+833	Lemaitre	Julien	1861-01-11	69	
+834	Leblay	Claire	1861-01-13	69	
+835	Lamprier	Pierre	1861-02-07	69	
+836	Ladouve	Perrine	1861-04-16	69	
+837	Letort	Jean	1861-04-23	69	
+838	Lejeard	Jean	1861-05-07	69	
+839	Lavigne	Perrine	1861-06-19	69	
+840	Letort	Jeanne	1861-07-07	69	
+841	Legaud	Jeanne	1861-09-14	69	
+842	Levesque	Jean	1861-10-25	69	
+843	Lefeuvre	René	1861-12-08	69	
+844	Lebreton	Louise	1861-12-21	69	
+845	Leblay	Julien	1862-02-25	69	
+846	Laurent	Julienne	1862-02-24	69	
+847	Laisner	Jeanne	1862-03-22	69	
+848	Laurent	Pierre Marie	1862-05-14	69	
+849	Lefeuvre	Julienne	1862-05-16	69	
+850	Létournel	Anne Marie	1862-06-08	69	
+851	Leroux	Marie	1862-07-08	69	
+852	Letort	Jean Marie	1862-07-14	70	
+853	Létournel	Julienne Marie	1862-07-28	70	
+854	Leblet	Jean Marie	1862-12-19	70	
+855	Letort	Louis	1862-12-23	70	
+856	Marchand	Julien	1853-02-23	70	année lue 1873 sur l’image, placée en 1853 d’après l’ordre ; ligne possiblement répétée dans la table
+857	Marchand	Jeanne	1853-10-11	70	ligne possiblement répétée dans la table
+858	Marchand	Madeleine	1853-11-02	70	ligne possiblement répétée dans la table
+859	Marchand	Alexis	1853-12-28	70	ligne possiblement répétée dans la table
+860	Marmion	Michel	1853-09-21	70	
+861	Martel	Louis	1853-08-04	70	
+862	Mathelier	Guillaume	1853-08-29	70	
+863	Mencing	Jacques	1853-05-23	70	
+864	Merhan	Françoise	1853-02-17	70	
+865	Migot	Anne	1853-12-26	70	
+866	Moinaud	René	1853-01-21	70	
+867	Moinaud	Maurice	1853-02-24	70	
+868	Morin	Pierre	1853-10-07	70	
+869	Morin	Julienne	1853-10-13	70	
+870	Maisonneuve	Pierre	1854-12-11	70	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+871	Marchand	Joseph	1854-01-12	70	
+872	Marchand	René	1854-01-27	70	
+873	Métayer	Charles	1854-04-02	70	
+874	Marchand	Jean	1854-07-24	70	
+875	Marchand	Catherine	1854-08-28	70	
+876	Mansiot	Pierre	1854-09-05	70	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+877	Métayer	Pierre	1854-09-17	70	
+878	Moisdon	Pierre	1854-11-06	70	
+879	Moinaud	Jean	1854-10-17	70	
+880	Moinaud	François	1854-10-25	70	
+881	Moinaud	René	1854-11-09	70	
+882	Morel	Louise	1854-05-05	70	
+883	Morel	Félicité	1854-12-24	70	
+884	Mainguet	Anne	1855-01-02	70	année lue 1875 sur l’image, placée en 1855 d’après l’ordre
+885	Marchand	Perrine	1855-01-24	70	
+886	Melot	Pierre	1855-03-09	70	
+887	Menuet	Françoise	1855-02-11	70	
+888	Migot	Gilette	1855-12-31	70	
+889	Moinaud	Perrine	1855-02-23	70	
+890	Monnier	Charles	1855-03-29	70	
+891	Moquet	Françoise	1855-12-18	70	
+892	Morel	Michel	1855-02-06	70	
+893	Morel	Françoise	1855-02-17	70	
+894	Morel	Anne	1855-12-28	70	
+895	Malo	Julien	1856-12-12	70	
+896	Marchand	Pierre	1856-07-16	70	
+897	Marmion	Jean	1856-03-23	70	
+898	Martin	Pierre	1856-12-06	70	
+899	Menager	Jean	1856-08-31	70	
+900	Morel	Jean	1856-01-18	71	
+901	Morel	François	1856-06-19	71	
+902	Morin	Julien	1856-08-20	71	
+903	Moqué	Jean	1857-01-10	71	
+904	Mancing	Marie	1857-03-17	71	
+905	Macé	Joseph	1857-03-17	71	
+906	Merhan	Marie	1857-04-09	71	date douteuse
+907	Marmion	Anne	1857-04-09	71	date douteuse
+908	Moisdon	Angélique	1857-04-20	71	
+909	Métayer	François	1857-05-20	71	
+910	Malo	François	1857-10-30	71	
+911	Migot	Perrine	1857-11-01	71	
+912	Morel	René	1857-11-25	71	
+913	Manceau	Julien	1858-01-03	71	
+914	Moquet	Françoise	1858-03-09	71	
+915	Moineau	Julienne	1858-03-24	71	
+916	Malo	Françoise	1858-04-01	71	
+917	Moineaud	Pierre	1858-04-03	71	
+918	Moineaud	Joséphine	1858-04-27	71	
+919	Mallier	Marguerite	1858-08-12	71	
+920	Métayer	Jean	1858-09-15	71	
+921	Mancing	Pélagie	1859-01-05	71	
+922	Moisdon	Julie	1859-01-31	71	
+923	Mathelier	Thérèse	1859-02-12	71	
+924	Mathelier	Émilie	1859-02-17	71	
+925	Manceau	Anne	1859-03-12	71	
+926	Morel	Jean	1859-10-02	71	
+927	Moqué	Louis	1859-12-12	71	
+928	Masson	Marie	1860-02-08	71	
+929	Monvoisin	Laurent	1860-07-20	71	
+930	Monnier	Perrine	1860-10-03	71	
+931	Migot	Julien	1860-11-07	71	
+932	Maurice	Jeanne	1861-01-01	71	
+933	Mathelier	Marie	1861-01-16	71	
+934	Moinaud	Marie	1861-01-17	71	
+935	Massiot	Anne	1861-04-09	71	
+936	Mesnard	Eugénie	1861-06-22	71	
+937	Mahé	Jean	1861-11-17	71	
+938	Morel	Jean	1861-11-27	71	
+939	Marchand	Françoise	1861-11-28	71	
+940	Menuet	Julienne	1862-01-04	71	
+941	Merhan	Jean	1862-01-30	71	
+942	Moinaud	Eulalie Marie	1862-05-18	71	
+943	Melaine	Victorine Marie	1862-07-27	71	
+944	Moinaud	Marie Aline	1862-08-22	71	
+945	Monnier	Mathurin	1862-08-25	71	
+946	Nicolas	René	1853-01-04	71	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+947	Noury	Perrine	1853-01-01	71	
+948	Noury	René	1854-05-27	72	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+949	Nugues	Pierre	1860-06-26	72	hors de l’ordre de la table ; ajout hors de l’ordre de la table
+950	Ollivaud	Julienne	1853-01-09	72	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+951	Ollivaud	Pierre	1853-02-23	72	
+952	Ollivaud	François	1853-04-22	72	
+953	Ollivaud	Pierre	1853-12-12	72	
+954	Orion	Marie	1853-12-28	72	
+955	Orain	Jeanne	1854-11-07	72	date douteuse
+956	Oustin	Julien	1854-04-13	72	
+957	Ollivaud	Anne	1855-06-01	72	date douteuse
+958	Orain	Anonyme	1855-12-22	72	
+959	Ollivaud	François	1855-04-20	72	
+960	Ollivaut	René	1855-12-08	72	
+961	Olivaud	Anne	1857-01-31	72	
+962	Ollivaud	Julien	1857-02-23	72	
+963	Orain	Jacquette	1858-02-01	72	
+964	Orain	Eulalie Marie	1862-04-19	72	hors de l’ordre de la table ; ajout hors de l’ordre de la table
+965	Paisnel	François	1853-10-30	72	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+966	Paistel	François	1853-03-29	72	
+967	Paistel	Anne	1853-05-11	72	
+968	Paistel	Renée	1853-10-15	72	
+969	Partenay	Françoise	1853-11-06	72	
+970	Peniquel	François	1853-04-04	72	
+971	Peniquel	François	1853-04-10	72	
+972	Orain	René	1858-10-06	72	date douteuse
+973	Orain	Jacquette	1858-11-04	72	
+974	Perrigaud	Catherine	1858-03-21	72	
+975	Phélippaux	Angélique	1858-12-28	72	
+976	Piriot	Jean	1858-04-30	72	
+977	Piriot	Jean	1858-08-05	72	
+978	Plassais	Jacques	1858-02-16	72	
+979	Porcher	Jeanne	1858-11-21	72	
+980	Planchais	Renée	1854-01-15	72	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+981	Poirier	Jacques	1854-10-19	72	
+982	Poussin	René	1854-08-25	72	
+983	Paistel	René	1855-01-26	72	date douteuse
+984	Paisnel	Marguerite	1855-09-08	72	
+985	Peniquel	Perrine	1855-03-14	72	
+986	Piquet	Marguerite	1855-12-21	72	
+987	Poitral	François	1855-02-21	72	
+988	Pressard	Honoré	1855-12-21	72	
+989	Primaud	Perrine	1855-02-15	72	
+990	Provost	Gilles	1855-01-06	72	
+991	Partenay	Françoise	1856-01-14	72	
+992	Peniquel	Jeanne	1856-01-15	72	
+993	Planchais	Pierre	1856-03-27	72	
+994	Partenay	Pierre	1857-01-10	72	
+995	Phélippeaux	Jeanne	1857-01-25	72	
+996	Pressard	Pierre	1857-02-18	73	
+997	Pessel	Perrine	1857-06-12	73	
+998	Provost	Julien	1857-09-05	73	
+999	Peuzet	Jeanne	1857-09-25	73	
+1000	Partenay	Maurice	1857-11-30	73	
+1001	Poirier	Jacques	1857-12-23	73	
+1002	Partenay	Françoise	1858-01-16	73	
+1003	Peniquel	Pierre	1858-02-17	73	
+1004	Provost	Guillaume	1858-03-16	73	
+1005	Poligné	François	1858-03-21	73	
+1006	Provost	Françoise	1858-06-08	73	
+1007	Piriou	Marie	1858-10-26	73	
+1008	Pressard	Perrine	1858-12-09	73	
+1009	Plassais	Marie	1859-02-22	73	
+1010	Perrigaud	François	1859-04-23	73	
+1011	Pressard	Christophe	1859-06-14	73	
+1012	Perraud	François	1859-07-17	73	
+1013	Perrinet	Eugène	1859-07-20	73	
+1014	Partenay	Louis	1859-10-01	73	
+1015	Partenay	François	1860-01-23	73	
+1016	Pinou	Louise	1860-02-17	73	
+1017	Poligné	Françoise	1860-05-18	73	
+1018	Partenay	Julien	1860-11-29	73	
+1019	Partenay	Françoise	1861-02-11	73	
+1020	Poligné	Pierre	1861-03-04	73	
+1021	Poisson	François	1861-03-24	73	
+1022	Partenay	Pierre	1861-03-30	73	
+1023	Paroux	Perrine	1861-05-01	73	
+1024	Poirier	Pierre	1861-05-23	73	
+1025	Paisnel	Renée	1861-06-15	73	
+1026	Poitral	Rose	1861-06-16	73	
+1027	Piel	Anne	1861-08-01	73	
+1028	Pressard	Pierre	1861-10-26	73	
+1029	Peniquel du Bouexic	Marie Joseph Lul[?]	1862-01-27	73	
+1030	Provost	Anne Marie	1862-04-18	73	
+1031	Poitral	Anne Marie	1862-05-02	73	
+1032	Paly	Jean	1862-06-25	73	
+1033	Prossouard	François	1862-10-18	73	
+1034	Quimbert	Pierre	1854-08-25	73	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1035	Quérard	Anne Marie	1862-07-26	73	
+1036	Rabu	François	1853-02-28	73	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1037	Racapé	Pierre	1853-04-14	73	
+1038	Regnier	François	1853-10-25	73	
+1039	Renaud	Anonyme	1853-07-24	73	
+1040	Renier	Jeanne	1853-09-29	73	
+1041	Ribot	Pierre	1853-04-18	73	
+1042	Ribot	Anonyme	1853-10-24	73	
+1043	Riochet	Julien	1853-04-01	73	
+1044	Robert	Françoise	1853-12-02	74	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1045	Robert	Marie	1853-12-16	74	
+1046	Ribot	Anne	1853-12-20	74	
+1047	Rochery	Jean	1853-02-11	74	
+1048	Rondouin	Jeanne	1853-08-30	74	
+1049	Rouaud	Jean	1853-11-21	74	
+1050	Rouaud	Michel	1853-12-19	74	
+1051	Rouillé	Jeanne	1853-12-04	74	
+1052	Roul	Jeanne	1853-01-19	74	
+1053	Rouleau	Anonyme	1853-01-22	74	
+1054	Roux	Gilles	1853-02-21	74	
+1055	Rabu	Pierre	1854-04-13	74	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1056	Renaud	Anonyme	1854-04-11	74	
+1057	Rialland	François	1854-12-15	74	
+1058	Richomme	Marie	1854-11-21	74	
+1059	Rouaud	Marie	1854-04-09	74	
+1060	Rouxel	Thomas	1854-04-10	74	
+1061	Roul	Julien	1854-05-01	74	
+1062	Robert	Marie	1854-08-08	74	
+1063	Rouinsard	Pierre	1854-09-17	74	
+1064	Rodier	Françoise	1854-09-19	74	
+1065	Rouaud	Denis	1854-11-13	74	
+1066	Rouillé	Pierre	1854-12-04	74	
+1067	Rouxel	Pierre	1854-12-27	74	
+1068	Rabime	Alexandrine	1855-02-21	74	date douteuse
+1069	Rabu	Marie	1855-09-11	74	
+1070	Rabu	Françoise	1855-12-29	74	
+1071	Renier	Jeanne	1855-01-26	74	
+1072	Richomme	Pierre	1855-02-15	74	
+1073	Ribot	Jeanne	1855-06-29	74	
+1074	Robert	Françoise	1855-05-19	74	
+1075	Robert	Julien	1855-09-28	74	
+1076	Rondeau	Marie	1855-11-07	74	
+1077	Rommier	Anonyme	1855-09-13	74	
+1078	Rouxel	René	1855-03-12	74	
+1079	Rouaud	Anonyme	1856-01-01	74	année lue 1855 sur l’image, placée en 1856 d’après l’ordre
+1080	Rouan	Anne	1856-12-20	74	
+1081	Rabime	Auguste	1856-08-15	74	
+1082	Rabu	Pierre	1856-06-30	74	
+1083	Renier	Marie	1856-11-08	74	
+1084	Renier	Guy	1856-11-09	74	
+1085	Renier	Renée	1856-11-17	74	
+1086	Ribot	Françoise	1856-01-26	74	
+1087	Ribot	Perrine	1856-07-10	74	
+1088	Ribot	Louise	1856-09-29	74	
+1089	Richomme	Jean	1856-05-22	74	
+1090	Ricoul	Julienne	1856-09-28	74	
+1091	Robin	Victor	1856-11-04	74	
+1092	Rondouin	Marguerite	1856-08-22	75	
+1093	Rougé	Jean	1856-10-06	75	
+1094	Roul	Jean	1856-06-08	75	
+1095	Roux	Julien	1856-05-21	75	
+1096	Roux	Jean	1856-06-23	75	
+1097	Rialland	François	1857-02-27	75	
+1098	Ribot	Marguerite	1857-03-08	75	
+1099	Rabu	Marie	1857-03-25	75	
+1100	Roul	Jean	1857-04-09	75	
+1101	Rouinsard	Jean	1857-05-09	75	
+1102	Rouinsard	Jacques	1857-06-12	75	
+1103	Roux	Françoise	1857-06-21	75	
+1104	Richomme	Anne	1857-07-22	75	
+1105	Roul	Louise	1857-08-05	75	
+1106	Richomme	Jacques	1857-08-29	75	
+1107	Richomme	Pierre	1857-09-02	75	
+1108	Ruan	Michel	1857-09-13	75	
+1109	Richomme	Renée	1857-09-27	75	
+1110	Rouxel	Marie	1857-11-12	75	
+1111	Ribot	Marie	1857-11-24	75	
+1112	Ribot	Marie	1857-12-02	75	
+1113	Richomme	Julienne	1857-12-26	75	
+1114	Roche	Jacques	1858-02-06	75	
+1115	Rialland	Augustin	1858-02-03	75	
+1116	Riaud	Jean	1858-04-07	75	
+1117	Robert	Jean	1858-04-10	75	
+1118	Ribot	Julienne	1858-04-21	75	
+1119	Roussel	Jeanne	1858-07-20	75	
+1120	Rabu	Julien	1858-07-28	75	
+1121	Rouleau	Jean	1858-08-03	75	
+1122	Richomme	Jean	1858-09-21	75	
+1123	Roul	Louise	1858-12-20	75	
+1124	Ribot	Anne	1859-01-09	75	
+1125	Ruan	René	1859-04-26	75	
+1126	Rialland	Marc	1859-05-23	75	
+1127	Rouxel	Édouard	1859-05-24	75	
+1128	Rouaud	Pierre	1859-07-01	75	
+1129	Rabu	Louise	1859-08-14	75	
+1130	Raimbault	Louise	1859-09-11	75	
+1131	Roul	Julien	1859-09-30	75	
+1132	Richomme	Marie	1859-10-21	75	
+1133	Renier	Renée	1859-11-05	75	
+1134	Renaud	François	1859-11-13	75	
+1135	Rabu	Claude	1859-12-18	75	
+1136	Rouaud	Jean	1859-12-19	75	
+1137	Ribot	Marie	1860-01-25	75	
+1138	Rouxel	Jean	1860-02-02	75	
+1139	Robert	Jean	1860-03-05	75	
+1140	Rougé	François	1860-05-20	76	
+1141	Rommier	Anne	1860-05-21	76	
+1142	Rigaud	Françoise	1860-09-26	76	
+1143	Radin	Pierre	1860-11-30	76	
+1144	Ribot	Marie	1860-01-21	76	ligne répétée dans la table
+1145	Rouxel	Jean	1860-02-02	76	ligne répétée dans la table
+1146	Rommier	Anne	1860-05-21	76	ligne répétée dans la table
+1147	Rigaud	Françoise	1860-09-26	76	ligne répétée dans la table
+1148	Radin	Pierre	1860-11-30	76	ligne répétée dans la table
+1149	Richomme	Marie	1861-01-21	76	
+1150	Ribot	Marie Pierre	1861-01-29	76	
+1151	Richomme	Louise	1861-03-01	76	
+1152	Roul	Philomène	1861-05-17	76	
+1153	Roul	François	1861-05-25	76	
+1154	Roul	Julien	1861-05-29	76	
+1155	Radin	Jean	1861-06-10	76	
+1156	Ribault	Perrine	1861-07-18	76	
+1157	Rouaud	Jacques	1861-07-30	76	
+1158	Remaux	François	1861-08-12	76	
+1159	Rougé	Louise	1861-08-20	76	
+1160	Roul	Jean	1861-09-09	76	
+1161	Rougé	Marguerite	1861-11-12	76	
+1162	Rouinsard	Julien	1861-11-02	76	
+1163	Rabime	Pierre	1861-11-28	76	
+1164	Roué	Aimée	1861-12-01	76	
+1165	Riaud	Jeanne	1861-12-31	76	
+1166	Roussel	Yves Marie	1862-02-14	76	
+1167	Ribot	Julienne Marie	1862-08-14	76	
+1168	Roussel	Anne Marie	1862-11-10	76	
+1169	Ribot	Joséphine	1862-11-11	76	
+1170	Ribot	René	1862-11-28	76	
+1171	Rabu	François	1862-12-13	76	
+1172	Saudrais	Julienne	1853-07-08	76	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1173	Sinay	Julienne	1853-02-12	76	année lue 1873 sur l’image, placée en 1853 d’après l’ordre ; hors de l’ordre de la table
+1174	Simon	Maurice	1853-07-01	76	
+1175	Simon	Renée	1853-11-25	76	
+1176	Salmon	Charles	1854-03-23	76	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1177	Saudrais	René	1854-02-01	76	
+1178	Saudrais	François	1854-05-02	76	
+1179	Segaud	Jean	1854-12-01	76	
+1180	Salmon	Julien	1855-12-21	76	date douteuse
+1181	Saudrais	Anne	1855-02-18	76	
+1182	Saulnier	Marie	1855-02-04	76	
+1183	Siloret	Michelle	1855-06-25	76	date douteuse
+1184	Saudrais	François	1856-01-22	76	
+1185	Saulnier	Julienne	1856-11-27	76	
+1186	Segaud	Perrine	1856-01-18	76	
+1187	Simon	Pierre	1856-11-09	76	
+1188	Salmon	François	1857-01-17	77	
+1189	Siloret	Louis	1857-03-08	77	
+1190	Siloret	Françoise	1857-09-19	77	
+1191	Saudrais	Perrine	1857-11-10	77	
+1192	Saudray	Henry	1857-11-26	77	
+1193	Saudrais	Pierre	1857-11-27	77	
+1194	Simon	Perrine	1857-12-29	77	
+1195	Simon	Gabrielle	1858-04-16	77	
+1196	Segaud	Jeanne	1859-01-14	77	
+1197	Simon	Marguerite	1859-02-07	77	
+1198	Saulnier	Julienne	1859-10-28	77	
+1199	Sire	Anne	1860-01-29	77	
+1200	Segaud	Marie	1861-02-16	77	
+1201	Sir	Julien	1861-06-21	77	
+1202	Seiller	Pierre	1862-05-20	77	
+1203	Saudrais	Perrine	1862-06-12	77	
+1204	Severin	Anne Marie Françoise	1862-12-16	77	
+1205	Taillandier	Julienne	1853-08-03	77	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1206	Tardivel	Pierre	1853-01-11	77	
+1207	Terrien	Jean	1853-12-19	77	
+1208	Tessier	Marie	1853-01-26	77	
+1209	Tessier	Jacques	1853-04-22	77	
+1210	Thebaud	Casimir	1853-07-10	77	
+1211	Thomas	Louis	1853-09-03	77	
+1212	Thomas	Jean	1853-12-14	77	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1213	Touja	Pierre	1853-01-17	77	
+1214	Tuard	Jeanne	1853-08-11	77	
+1215	Tessier	Jean	1854-04-13	77	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1216	Tessier	Noël	1854-09-07	77	
+1217	Thomas	Auguste	1854-07-27	77	
+1218	Tulot	Pierre	1854-06-13	77	
+1219	Tessier	Perrine	1855-03-31	77	date douteuse
+1220	Tessier	Marie	1855-05-07	77	
+1221	Tessier	Michel	1855-05-24	77	
+1222	Thomas	Louis	1855-10-15	77	
+1223	Thomas	Louis	1855-10-27	77	
+1224	Tuel	Anonyme	1855-09-11	77	
+1225	Tourillon	Jean	1855-09-09	77	
+1226	Terrien	Jacques	1856-09-22	77	
+1227	Tessier	Anne	1856-02-20	77	
+1228	Tessier	Jean	1856-06-30	77	
+1229	Tessier	François	1856-11-02	77	
+1230	Thébaud	Rose	1856-06-30	77	
+1231	Thomas	Jean	1856-10-28	77	date douteuse
+1232	Thomas	Gilles	1856-07-14	77	
+1233	Thomas	François	1856-09-14	77	
+1234	Tourillon	Julienne	1856-01-19	77	
+1235	Tessier	Anne	1857-01-29	77	
+1236	Tessier	Julienne	1857-01-30	78	
+1237	Terrien	François	1857-04-22	78	
+1238	Tessier	Pierre	1857-09-12	78	
+1239	Taillandier	Jacques	1858-01-28	78	
+1240	Tourillon	René	1858-04-21	78	
+1241	Tourillon	Louise	1858-06-11	78	
+1242	Terrien	Reine	1859-01-28	78	
+1243	Tessier	Michel	1859-07-20	78	
+1244	Taillé	Pierre	1859-08-13	78	
+1245	Tessier	Perrine	1859-09-19	78	
+1246	Terrien	Marie	1859-12-14	78	
+1247	Trémoureux	Auguste	1860-04-20	78	
+1248	Thomas	Jeanne	1860-07-08	78	
+1249	Truhan	Anne	1860-08-02	78	
+1250	Tessier	Julienne	1860-09-09	78	
+1251	Tual	Anne	1861-01-18	78	
+1252	Thébault	Marie	1861-02-13	78	
+1253	Terrien	Julien	1861-05-23	78	
+1254	Texier	Simon	1861-10-17	78	
+1255	Terrier	François Marie	1862-02-07	78	
+1256	Tual	Marguerite	1862-03-20	78	
+1257	Tual	François	1862-04-21	78	
+1258	Taupin	Jean Baptiste	1862-05-08	78	
+1259	Texier	Perrine	1862-09-19	78	
+1260	Thomas	Julienne	1862-07-16	78	
+1261	Thébault	Malo Olivier	1862-12-03	78	
+1262	Urvoy	François	1862-12-13	78	
+1263	Voland	Jean	1853-05-26	78	année lue 1873 sur l’image, placée en 1853 d’après l’ordre
+1264	Valentin	Marie	1854-01-27	78	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1265	Valentin	Anne	1854-01-28	78	
+1266	Ventroux	Jeanne	1854-03-11	78	
+1267	Voland	Julien	1854-09-07	78	
+1268	Vivien	René	1855-08-27	78	date douteuse
+1269	Voland	Marie	1855-09-28	78	
+1270	Verron	Françoise	1857-11-11	78	date douteuse
+1271	Vincent	Jeanne	1857-11-18	78	
+1272	Voland	Julien	1858-02-10	78	
+1273	Voland	Pierre	1858-04-24	78	
+1274	Voland	Jean	1859-04-04	78	
+1275	Voland	Catherine	1859-09-16	78	
+1276	Vanneuville	Joseph	1860-02-15	78	
+1277	Vincent	Françoise	1860-11-07	78	
+1278	Voland	Perrine	1861-12-18	78	
+1279	Voland	François	1862-02-19	78	
+1280	Voland	Julienne	1862-09-15	78	
+1281	Yvon	Jacquette	1854-12-05	78	année lue 1874 sur l’image, placée en 1854 d’après l’ordre
+1282	Yvon	René	1858-07-09	78	
+1283	Yvon	Louise	1859-03-10	78	
+1284	Yvon	Jeanne	1861-01-24	79	
+1285	Yvon	Florentine	1861-01-24	79	
+1286	Yvon	Françoise	1861-02-05	79	date douteuse
+1287	Yvon	Julien	1861-05-26	79	
