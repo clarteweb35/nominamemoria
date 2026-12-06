@@ -58,9 +58,9 @@ export default {
       ],
     },
     {
-      titre: { fr: 'Le début des décès', en: 'The first deaths' },
+      titre: { fr: 'Et les décès', en: 'And the deaths' },
       points: [
-        { fr: 'La dernière image porte aussi la première page des décès, lettre A : Aubry Pierre (10 août 1864), Allaire Jeanne (5 février 1865), Allaire Renée (20 février 1865), Allain Julienne (5 novembre 1865), Amossé Anne Marie (8 septembre 1865), Aulnette, enfant sans prénom (15 décembre 1865), Albin Angélique (30 mai 1866), Aubin Renée (15 février 1866), Aubry Françoise (28 novembre 1866), Amisse Jean (19 décembre 1867), Amossé Julienne (31 mai 1867), Aubois Charles (16 juin 1867), Allaire Jean (16 août 1868), Amelin Jeanne Marie (30 juin 1868), Amossé Joseph (29 mai 1868), Amossé Marie (23 octobre 1868), Arondel Julienne (11 juin 1868). Les mois écrits « d° » sont repris de la ligne précédente.', en: 'The last image also holds the first page of deaths, letter A: Aubry Pierre (10 August 1864), Allaire Jeanne (5 February 1865), Allaire Renée (20 February 1865), Allain Julienne (5 November 1865), Amossé Anne Marie (8 September 1865), Aulnette, an unnamed child (15 December 1865), Albin Angélique (30 May 1866), Aubin Renée (15 February 1866), Aubry Françoise (28 November 1866), Amisse Jean (19 December 1867), Amossé Julienne (31 May 1867), Aubois Charles (16 June 1867), Allaire Jean (16 August 1868), Amelin Jeanne Marie (30 June 1868), Amossé Joseph (29 May 1868), Amossé Marie (23 October 1868), Arondel Julienne (11 June 1868). Months written “ditto” are taken from the line above.' },
+        { fr: 'La table se poursuit avec les <a href="../grand-fougeray-deces/">décès de 1863-1872</a> (1 607 relevés). La première page, lettre A, est sur la dernière image de cette liste.', en: 'The index goes on with the <a href="../grand-fougeray-deces/">deaths of 1863-1872</a> (1,607 listed). The first page, letter A, is on the last image of this list.' },
       ],
     },
     {

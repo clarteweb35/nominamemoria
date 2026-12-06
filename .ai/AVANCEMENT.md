@@ -47,9 +47,13 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 
 - `/archives/grand-fougeray-naissances/` (FR/EN) : table décennale 1863-1872, 10 NUM 35124/657, 1 766 naissances (vues 1 à 36), 36 images, analyse. Mois « 7bre » / « 9bre » contrôlés une seconde fois ; noms non relus. Restent à lire : mariages (à partir de la vue 37) et décès (vue 54, téléchargement incomplet).
 
-## Fait, pas encore en ligne (05/12/2026) — table des mariages de Grand-Fougeray
+## Fait et en ligne (06/12/2026) — table des mariages de Grand-Fougeray
 
 - `/archives/grand-fougeray-mariages-table/` : 431 couples 1863-1872 (vues 37 à 54), 18 images, analyse, 17 premiers décès cités. Contrôle : les 41 actes de 1868 y figurent. Noms lus autrement dans les actes de 1868 (à vérifier sur image) : Landron/Laudron, Harel/Hurel, Rongé/Rougé, Guérard/Quérard, Ruand/Ruaud.
+
+## Fait, pas encore en ligne (06/12/2026) — décès de Grand-Fougeray
+
+- `/archives/grand-fougeray-deces/` : table des décès 1863-1872 (10 NUM 35124/657, vues 54 à 86), 1 607 lignes, 33 images, analyse. Mois « 7bre/8bre/9bre/Xbre » non recontrôlés une seconde fois (contrairement aux naissances). La table 657 est ainsi lue en entier.
 
 ## En cours
 

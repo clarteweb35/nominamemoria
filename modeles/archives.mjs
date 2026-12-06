@@ -88,7 +88,7 @@ export function pageListeArchives(registres, villages, o, dateMaj) {
 
 export function pageRegistre(r, villages, o, dateMaj) {
   if (r.type === 'soldats') return pageSoldats(r, villages, o, dateMaj);
-  if (r.type === 'naissances' || r.type === 'couples') return pageTable(r, villages, o, dateMaj);
+  if (['naissances', 'couples', 'deces'].includes(r.type)) return pageTable(r, villages, o, dateMaj);
   const { lang, t, bloc, page, racineDe } = o;
   const racine = racineDe(2);
   const dossier = `${racine}images/${r.slug}/`;
@@ -195,6 +195,14 @@ const TABLES = {
     champ: { fr: 'Chercher un nom, un prénom, une année', en: 'Search a surname, a first name, a year' },
     liste: { fr: 'Les naissances, par nom de famille', en: 'Births by surname' },
     images: (n) => ({ fr: `Les ${n} images de la table des naissances`, en: `The ${n} images of the birth index` }),
+  },
+  deces: {
+    objet: { fr: 'décès', en: 'deaths' },
+    qui: (a) => `<strong>${echappe(a.nom)}</strong> ${echappe(a.prenoms)}`,
+    cherche: (a) => `${a.nom} ${a.prenoms}`,
+    champ: { fr: 'Chercher un nom, un prénom, une année', en: 'Search a surname, a first name, a year' },
+    liste: { fr: 'Les décès, par nom de famille', en: 'Deaths by surname' },
+    images: (n) => ({ fr: `Les ${n} images de la table des décès`, en: `The ${n} images of the death index` }),
   },
   couples: {
     objet: { fr: 'mariages', en: 'marriages' },

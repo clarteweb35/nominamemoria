@@ -70,7 +70,7 @@ export default {
     {
       titre: { fr: 'Pistes et précautions', en: 'Next steps and caution' },
       points: [
-        { fr: 'La même table contient ensuite les <a href="../grand-fougeray-mariages-table/">mariages de 1863-1872</a>, relevés eux aussi, puis les décès, qui restent à relever.', en: 'The same volume goes on to index the <a href="../grand-fougeray-mariages-table/">marriages of 1863-1872</a>, also listed, then the deaths, which remain to be read.' },
+        { fr: 'La même table contient ensuite les <a href="../grand-fougeray-mariages-table/">mariages de 1863-1872</a>, relevés eux aussi, puis les <a href="../grand-fougeray-deces/">décès</a>, relevés aussi.', en: 'The same volume goes on to index the <a href="../grand-fougeray-mariages-table/">marriages of 1863-1872</a>, also listed, then the <a href="../grand-fougeray-deces/">deaths</a>, also listed.' },
         { fr: 'Pour chaque enfant, la date permet de retrouver l’acte de naissance, avec les parents, leur âge, leur métier et le village.', en: 'For each child, the date leads to the birth record, which names the parents, their ages, trades and hamlet.' },
       ],
     },
