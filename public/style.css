@@ -321,3 +321,15 @@ figcaption a { color: var(--bleu); font-weight: 600; }
 .autre-recherche p { margin-bottom: 0; }
 .registre figure { margin: 24px 0; }
 .registre figure img { width: 100%; height: auto; border-radius: 12px; cursor: zoom-in; }
+
+/* Encart « Adherer » de l'accueil et guirlande de Noel (modeles/guirlande.mjs) */
+.adherer { position: relative; background: #fff; border-bottom: 1px solid var(--bord); }
+.adherer-noel { padding-top: 120px; }
+.guirlande { position: absolute; top: 0; left: 0; width: 100%; display: flex; justify-content: center; overflow: hidden; pointer-events: none; }
+.guirlande > svg { flex-shrink: 0; overflow: visible; }
+.guirlande > svg:first-child { position: absolute; }
+.lueur { opacity: .3; animation: scintille 2.4s ease-in-out infinite; }
+g:nth-of-type(2) > .lueur { animation-delay: .8s; }
+g:nth-of-type(3) > .lueur { animation-delay: 1.6s; }
+@keyframes scintille { 0%, 100% { opacity: .1; } 50% { opacity: .75; } }
+@media (prefers-reduced-motion: reduce) { .lueur { animation: none; } }

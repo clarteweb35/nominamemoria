@@ -1,7 +1,8 @@
 // Page d'accueil. But n°1 : financer l'association du village pilote (l'A3PC) ; chaque section mene au don ou au contact.
 // La duplication a d'autres villages n'est qu'un argument secondaire, en bas de page.
-import { PROGRAMME, SEO, FAQ, REPERES } from '../programme.mjs';
+import { PROGRAMME, SEO, FAQ, REPERES, LANGUES_ENCART_ADHESION } from '../programme.mjs';
 import { attr, MONOGRAMME, nomOrne, villagePilote } from './commun.mjs';
+import { guirlande, NOEL } from './guirlande.mjs';
 
 // « Le plus ancien registre de X date de 1602 : avant Jamestown (1607), le Mayflower (1620) et Harvard (1636). »
 // Seuls les reperes posterieurs au premier registre sont cites ; rien si le village n'en a aucun.
@@ -20,7 +21,7 @@ function phraseAnciennete(v) {
 
 // o : outils de la langue de la page (voir outils() dans commun.mjs) ; dateMaj : calculee par construire.mjs.
 export function pageAccueil(villages, o, dateMaj, registres) {
-  const { t, bloc, page, sectionFaq, donneesFaq, sectionMethode, racineDe, lien, lienDon, boutonHautDon, actionDon } = o;
+  const { lang, t, bloc, page, sectionFaq, donneesFaq, sectionMethode, racineDe, lien, lienDon, boutonHautDon, actionDon } = o;
   const racine = racineDe(0);
   const p = PROGRAMME.porteur;
   const pilote = villagePilote(villages);
@@ -30,6 +31,8 @@ export function pageAccueil(villages, o, dateMaj, registres) {
   const L = lien(racine);
   const don = lienDon(racine, pilote);
   const anciennete = phraseAnciennete(pilote);
+  const adhesion = pilote.dons.cartes.find((c) => c.adhesion && c.lien);
+  if (!adhesion) throw new Error(`villages/${pilote.slug}.mjs : il manque une carte de don « adhesion: true » avec un lien.`);
   const boutonDonner = (classe = 'bouton-or') => `<a href="${don}" class="bouton ${classe}">${t({ fr: `Donner à l’${a.sigle}`, en: `Donate to ${a.sigle}` })} →</a>`;
   const boutonPartenariat = (classe) => `<a class="bouton ${classe} courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : partenariat / partnership">${t({ fr: 'Proposer un partenariat', en: 'Discuss a partnership or a grant' })}</a>`;
 
@@ -62,6 +65,33 @@ export function pageAccueil(villages, o, dateMaj, registres) {
     </aside>
   </div>
 </section>
+
+<!-- ============ ADHERER ET CHERCHER SES ANCETRES ============ -->
+${!LANGUES_ENCART_ADHESION.includes(lang) ? '' : `<section class="adherer${NOEL ? ' adherer-noel' : ''}" id="adherer">
+  ${NOEL ? guirlande() : ''}
+  <div class="conteneur etroit">
+    <span class="surtitre">${t({ fr: `Adhérer à l’${a.sigle}`, en: `Join ${a.sigle}` })}</span>
+    ${bloc('h2', NOEL
+      ? { fr: 'Trouvez vos ancêtres pour Noël et impressionnez vos proches en mangeant de la bûche', en: 'Find your ancestors for Christmas and impress your family over the yule log' }
+      : { fr: 'Adhérez et cherchez vos ancêtres', en: 'Join us and search for your ancestors' })}
+    ${bloc('p', {
+      fr: `Vos proches viennent de ${pilote.nom} ou d’ailleurs ? Rejoignez l’${a.sigle}, l’association de bénévoles qui porte Nomina Memoria, et partez à leur recherche.`,
+      en: `Did your family come from ${pilote.nom}, or from somewhere else? Join ${a.sigle}, the volunteer association behind Nomina Memoria, and go looking for them.`,
+    })}
+    ${bloc('p', {
+      fr: 'La méthode tient en quatre gestes : partir de ce que l’on sait (noms, dates, villages), trouver le registre aux Archives, faire lire la vieille écriture par l’intelligence artificielle, puis vérifier soi-même sur l’image. L’IA se trompe, surtout sur les noms : rien n’est sûr sans l’acte.',
+      en: 'The method takes four steps: start from what you know (names, dates, villages), find the register in the archives, let artificial intelligence read the old handwriting, then check it yourself against the image. AI makes mistakes, especially with names: nothing is certain without the record.',
+    })}
+    ${bloc('p', {
+      fr: `Les adhérents, où qu’ils vivent, utilisent gratuitement ThotSync, notre outil qui télécharge les archives en ligne d’Ille-et-Vilaine. Et les registres que nous téléchargeons et lisons sont partagés ici : ils peuvent servir à d’autres familles. <a href="${L}archives/">Voir les archives déjà lues</a>.`,
+      en: `Members, wherever they live, can use ThotSync for free, our tool that downloads the online archives of Ille-et-Vilaine. And the registers we download and read are shared here, so that other families can use them. <a href="${L}archives/">See the records already read</a>.`,
+    })}
+    <div class="actions">
+      <a class="bouton bouton-or" href="${adhesion.lien}" target="_blank" rel="noopener">${t(adhesion.bouton)} · ${t(adhesion.montant)} →</a>
+      <a class="bouton bouton-contour courriel" href="#" data-courriel="${p.courrielInverse}" data-sujet="Nomina Memoria : chercher mes ancêtres / find my ancestors">${t({ fr: 'Nous écrire', en: 'Write to us' })}</a>
+    </div>
+  </div>
+</section>`}
 
 <!-- ============ LE CONSTAT ============ -->
 <section class="recit">

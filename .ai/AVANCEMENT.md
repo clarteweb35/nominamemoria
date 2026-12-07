@@ -75,3 +75,9 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - 23/11/2026 : anglais par défaut ; une URL par langue plutôt qu'un masquage CSS (meilleur référencement, page deux fois moins lourde).
 - Node pur sans dépendance : rien à mettre à jour, aucune faille de bibliothèque.
 - 07/12/2026 : FAIT (build OK) — table décennale 1853-1863 de Grand-Fougeray (10 NUM 35124/656, 79 vues) en trois pages : `/archives/grand-fougeray-naissances-1853-1863/` (1 636 naissances, vues 1 à 35, 35 images), `/archives/grand-fougeray-mariages-table-1853-1863/` (395 couples, vues 35 à 52, 18 images), `/archives/grand-fougeray-deces-1853-1863/` (1 287 décès, vues 52 à 79, 28 images). Source : transcription page par page (`ressources/archives-liste/transcriptions/10-NUM-35124-656_…`), TSV générés par script. L'année n'est écrite dans la table que lorsqu'elle change : elle est reportée sur les lignes suivantes (années lues « 1873 » = 1853, notées). Lignes écartées : 2 en vue 2 (naissances). Non relu par une seconde personne ; mois 7bre/8bre/9bre/Xbre non recontrôlés.
+
+## Fait et en ligne (07/12/2026) — encart « Adhérer et chercher ses ancêtres »
+
+- Accueil français seulement (`LANGUES_ENCART_ADHESION`), sous l’en-tête : encart d’adhésion (méthode, ThotSync, partage des registres), bouton HelloAsso (carte de don `adhesion: true`) et « Nous écrire ».
+- Guirlande de Noël (`modeles/guirlande.mjs`), du 15/11 au 06/01 d’après la date de construction : republier après le 6 janvier pour la retirer.
+- `node construire.mjs` réussi ; publié avec l’accord de Julien.

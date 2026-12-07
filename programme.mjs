@@ -46,6 +46,10 @@ export const PROGRAMME = {
   },
 };
 
+// Langues dont l'accueil affiche l'encart « Adherer et chercher ses ancetres » (decision de Julien, 07/12/2026 :
+// francais seulement ; la version anglaise reste centree sur les universites et les mecenes).
+export const LANGUES_ENCART_ADHESION = ['fr'];
+
 // Reperes de l'histoire americaine, pour situer l'anciennete des registres (public anglophone, surtout americain).
 // Dates historiques etablies. L'accueil affiche ceux qui sont posterieurs au premier registre du village pilote.
 export const REPERES = [
