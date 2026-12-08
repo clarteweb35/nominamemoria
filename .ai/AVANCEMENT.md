@@ -81,3 +81,5 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Accueil français seulement (`LANGUES_ENCART_ADHESION`), sous l’en-tête : encart d’adhésion (méthode, ThotSync, partage des registres), bouton HelloAsso (carte de don `adhesion: true`) et « Nous écrire ».
 - Guirlande de Noël (`modeles/guirlande.mjs`), du 15/11 au 06/01 d’après la date de construction : republier après le 6 janvier pour la retirer.
 - `node construire.mjs` réussi ; publié avec l’accord de Julien.
+
+- 08/12/2026 : FAIT (build OK) — recensement 1891 de La Dominelais (11 NUM 35098/12) : `/archives/la-dominelais-recensement-1891/`, 1 590 habitants par hameau et foyer, 58 images ; nouveau type de document `recensement` (construire.mjs, modeles/archives.mjs). Comptes identiques à la récapitulation ; orthographe non relue.

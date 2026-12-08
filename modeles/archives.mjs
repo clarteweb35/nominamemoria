@@ -88,6 +88,7 @@ export function pageListeArchives(registres, villages, o, dateMaj) {
 
 export function pageRegistre(r, villages, o, dateMaj) {
   if (r.type === 'soldats') return pageSoldats(r, villages, o, dateMaj);
+  if (r.type === 'recensement') return pageRecensement(r, villages, o, dateMaj);
   if (['naissances', 'couples', 'deces'].includes(r.type)) return pageTable(r, villages, o, dateMaj);
   const { lang, t, bloc, page, racineDe } = o;
   const racine = racineDe(2);
@@ -183,6 +184,47 @@ ${blocAnalyse(r, o)}
         <ul>${r.actes.filter((h) => premiere(h) === c).map(homme).join('')}</ul>
       </article>`).join('')}
     </div>`;
+  return pageDocument(r, villages, o, dateMaj, racine, contenu);
+}
+
+// Recensement : les habitants ranges par hameau puis par foyer, pour qu'une recherche montre toute la maisonnee.
+function pageRecensement(r, villages, o, dateMaj) {
+  const { t, bloc, racineDe } = o;
+  const racine = racineDe(2);
+  const dossier = `${racine}images/${r.slug}/`;
+  const lienVue = (n, texte) => `<a href="${dossier}${numeroImage(Number(n))}" target="_blank" rel="noopener">${texte}</a>`;
+  const grouper = (liste, cle) => [...liste.reduce((m, x) => m.set(cle(x), [...(m.get(cle(x)) ?? []), x]), new Map()).values()];
+  const age = (a) => (!a ? '' : /^\d+$/.test(a) ? `${a} ${t({ fr: 'ans', en: 'years' })}` : a);
+  // Le texte des personnes reste en francais, comme dans le registre.
+  const personne = (p) => `<strong>${echappe(p.nom)}</strong> ${echappe(p.prenoms)}<span lang="fr">${[age(p.age), p.profession, p.situation].filter(Boolean).map((x) => `, ${echappe(x)}`).join('')}</span>`;
+  const cherche = (personnes) => sansAccent(personnes.map((p) => `${p.nom} ${p.prenoms} ${p.nom} ${p.profession} ${p.hameau}`).join(' | '));
+  const foyer = (f) => `
+          <li data-fiche="${attr(cherche(f))}"><small>${t({ fr: 'Maison', en: 'House' })} ${f[0].maison}, ${t({ fr: 'ménage', en: 'household' })} ${f[0].menage} · ${lienVue(f[0].vue, `image ${f[0].vue}`)}</small><br>${f.map(personne).join('<br>')}</li>`;
+  const hameaux = grouper(r.actes, (p) => `${p.quartier}|${p.hameau}`);
+  const contenu = `
+    <div class="etroit">
+      <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
+      ${bloc('h1', r.titre)}
+      ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'liste nominative du recensement de', en: 'census list of' })} ${r.commune}, ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      ${liensCommune(r, o)}
+      ${bloc('p', {
+        fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms et les lieux peuvent être faux : vérifiez toujours sur l’image.',
+        en: 'This reading was made with the help of artificial intelligence and has <strong>not been proofread yet</strong>. Names and places may be wrong: always check the image. Entries are given in French, as written.',
+      })}
+      <p class="champ-recherche" hidden><label>${t({ fr: 'Chercher un nom, un hameau, un métier', en: 'Search a surname, a hamlet, a trade' })}<br><input type="search" data-filtre autocomplete="off"></label></p>
+    </div>
+${blocAnalyse(r, o)}
+    <h2 class="titre-familles">${t({ fr: `Les ${r.actes.length} habitants, par hameau et par foyer`, en: `The ${r.actes.length} inhabitants, by hamlet and household` })}</h2>
+    <div class="liste-actes">${hameaux.map((h) => `
+      <article class="acte" data-fiche="${attr(cherche(h))}">
+        <h3>${echappe(h[0].hameau)} <small>· ${t({ fr: 'quartier', en: 'district' })} ${echappe(h[0].quartier)} · ${h.length} ${t({ fr: 'habitants', en: 'inhabitants' })}</small></h3>
+        <ul class="liste-naissances">${grouper(h, (p) => p.menage).map(foyer).join('')}
+        </ul>
+      </article>`).join('')}
+    </div>
+    <h2 class="titre-familles">${t({ fr: `Le registre complet, ${r.nbImages} images`, en: `The whole register, ${r.nbImages} images` })}</h2>
+    <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => lienVue(i + 1, i + 1)).join(' · ')}</p>`;
   return pageDocument(r, villages, o, dateMaj, racine, contenu);
 }
 

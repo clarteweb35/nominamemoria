@@ -183,6 +183,7 @@ const TYPES = {
   naissances: { colonnes: ['n', 'nom', 'prenoms', 'date', 'vue', 'note'], vides: ['note'] },
   deces: { colonnes: ['n', 'nom', 'prenoms', 'date', 'vue', 'note'], vides: ['note'], champs: ['premiereVue'] },
   couples: { colonnes: ['n', 'epoux', 'prenoms_epoux', 'epouse', 'prenoms_epouse', 'date', 'vue', 'note'], vides: ['note'], champs: ['premiereVue'] },
+  recensement: { colonnes: ['n', 'quartier', 'hameau', 'maison', 'menage', 'nom', 'prenoms', 'age', 'profession', 'situation', 'vue'], vides: ['prenoms', 'age', 'profession'] },
   soldats: { colonnes: ['matricule', 'vue', 'nom', 'prenoms', 'naissance', 'commune_naissance', 'commune_residence', 'profession', 'deces'], vides: ['matricule', 'prenoms', 'deces'], champs: ['fiches'] },
 };
 const registres = [];

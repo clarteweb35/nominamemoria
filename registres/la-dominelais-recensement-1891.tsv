@@ -1,0 +1,1591 @@
+n	quartier	hameau	maison	menage	nom	prenoms	age	profession	situation	vue
+1	du Bourg	Le Bourg	1	1	Lefeuvre	Pierre-Marie	37	instituteur	chef de maison	2
+2	du Bourg	Le Bourg	1	1	Roussin	Françoise	31	institutrice	femme	2
+3	du Bourg	Le Bourg	1	1	Lefeuvre	Hélène	6		enfant	2
+4	du Bourg	Le Bourg	2	2	Orion	Jean	50	cordonnier	chef de maison	2
+5	du Bourg	Le Bourg	2	2	Jambu	Marie	60	cultivatrice	femme	2
+6	du Bourg	Le Bourg	2	2	Phelippot	Jean-Marie	25	cordonnier	gendre	2
+7	du Bourg	Le Bourg	2	2	Orion	Marie	18	cultivatrice	femme	2
+8	du Bourg	Le Bourg	2	2	Phelippot	Marie	20 mois		enfant	2
+9	du Bourg	Le Bourg	3	3	Courcoul	François	59	maréchal	chef de maison	2
+10	du Bourg	Le Bourg	3	3	Amossé	Françoise	68	cultivatrice	femme	2
+11	du Bourg	Le Bourg	3	3	Grasland	Julien	33	cultivateur	gendre	2
+12	du Bourg	Le Bourg	3	3	Courcoul	Françoise	32		femme	2
+13	du Bourg	Le Bourg	3	3	Grasland	Anne-Marie	7		enfant	2
+14	du Bourg	Le Bourg	3	3	Grasland	Julienne	5		enfant	2
+15	du Bourg	Le Bourg	3	3	Grasland	Émile	4		enfant	2
+16	du Bourg	Le Bourg	4	4	Courcoul	François	31	maréchal	chef de maison	2
+17	du Bourg	Le Bourg	4	4	Landel	Anne-Marie	28	maréchal	femme	2
+18	du Bourg	Le Bourg	4	4	Courcoul	Anne-Marie	13 mois		enfant	2
+19	du Bourg	Le Bourg	4	4	Guihaire	Joseph	24		ouvrier	2
+20	du Bourg	Le Bourg	4	4	Cotterel	Anne-Marie	9		cousine	2
+21	du Bourg	Le Bourg	5	5	Prévert	Joseph	36	charron	chef de maison	2
+22	du Bourg	Le Bourg	5	5	Roul	Anne-Marie	35	aubergiste	femme	2
+23	du Bourg	Le Bourg	5	5	Prévert	Eugénie	10		enfant	2
+24	du Bourg	Le Bourg	5	5	Prévert	Marie	9		enfant	2
+25	du Bourg	Le Bourg	5	5	Prévert	Anne-Marie	7		enfant	2
+26	du Bourg	Le Bourg	5	5	Prévert	Joseph	6		enfant	2
+27	du Bourg	Le Bourg	5	5	Prévert	Jules	4		enfant	2
+28	du Bourg	Le Bourg	5	5	Prévert	Jean	22 mois		enfant	2
+29	du Bourg	Le Bourg	5	5	Prévert	Angèle	8 mois		enfant	2
+30	du Bourg	Le Bourg	5	5	Guérillon	Célestin	25	charron	ouvrier	2
+31	du Bourg	Le Bourg	6	6	Leblais	Jean	74	sacristain	chef de maison	3
+32	du Bourg	Le Bourg	7	7	Aubry	Julienne	63	aubergiste	chef de maison	3
+33	du Bourg	Le Bourg	8	8	Guibert	Pierre	32	aubergiste	chef de maison	3
+34	du Bourg	Le Bourg	8	8	Bourdin	Angèle	23	aubergiste	femme	3
+35	du Bourg	Le Bourg	8	8	Guibert	Angèle	2		enfant	3
+36	du Bourg	Le Bourg	9	9	Frangeul	Pierre	37	cantonnier	chef de maison	3
+37	du Bourg	Le Bourg	9	9	Roul	Anne-Marie	40	commerçante	femme	3
+38	du Bourg	Le Bourg	9	9	Frangeul	Alphonse	5		enfant	3
+39	du Bourg	Le Bourg	9	9	Frangeul	Émile	3		enfant	3
+40	du Bourg	Le Bourg	9	9	Frangeul	Pierre-Marie	22 mois		enfant	3
+41	du Bourg	Le Bourg	9	9	Cyr	Jeanne-Marie	20		domestique	3
+42	du Bourg	Le Bourg	10	10	Gratsac	Françoise	62	rentière	chef de maison	3
+43	du Bourg	Le Bourg	11	11	Phelippeaux	Françoise	64	cuisinière	chef de maison	3
+44	du Bourg	Le Bourg	12	12	Bourgeois	Louis	61	aubergiste	chef de maison	3
+45	du Bourg	Le Bourg	12	12	Claret	Renée	69	aubergiste	femme	3
+46	du Bourg	Le Bourg	12	12	Bourgeois	Anne-Marie	32	aubergiste	enfant	3
+47	du Bourg	Le Bourg	13	13	Rivière	Anne-Marie	40	institutrice	chef de maison	3
+48	du Bourg	Le Bourg	13	13	Mariau	Marie	40	institutrice	adjointe	3
+49	du Bourg	Le Bourg	13	13	Tropé	Marie	26	cuisinière	cuisinière	3
+50	du Bourg	Le Bourg	14	14	Boudou	Jean-Marie Ollivier	45	recteur	chef de maison	3
+51	du Bourg	Le Bourg	14	14	Lemée	François	30	vicaire	pensionnaire	3
+52	du Bourg	Le Bourg	14	14	Lefeuvre	Marie	55	cuisinière	domestique	3
+53	du Bourg	Le Bourg	14	14	Orain	Pierre	23	jardinier	domestique	3
+54	du Bourg	Le Bourg	15	15	Aubry	Pierre	44	receveur buraliste	chef de maison	3
+55	du Bourg	Le Bourg	15	15	Lefeuvre	Marie-Rose	45	aubergiste	femme	3
+56	du Bourg	Le Bourg	15	15	Aubry	Jean-Marie	11		enfant	3
+57	du Bourg	Le Bourg	15	15	Aubry	Pierre-Marie	9		enfant	3
+58	du Bourg	Le Bourg	15	15	Aubry	Célestine	8		enfant	3
+59	du Bourg	Le Bourg	15	15	Fouquet	Marguerite	16		domestique	3
+60	du Bourg	Le Bourg	16	16	Péniguel	Jean	39	menuisier	chef de maison	3
+61	du Bourg	Le Bourg	16	16	Debray	Anne-Marie	39	aubergiste	femme	4
+62	du Bourg	Le Bourg	16	16	Péniguel	Jean-Marie	14		enfant	4
+63	du Bourg	Le Bourg	16	16	Péniguel	Marie	12		enfant	4
+64	du Bourg	Le Bourg	16	16	Péniguel	Sylvère	10		enfant	4
+65	du Bourg	Le Bourg	16	16	Péniguel	Jean-Baptiste	7		enfant	4
+66	du Bourg	Le Bourg	16	16	Péniguel	Anne-Marie	5		enfant	4
+67	du Bourg	Le Bourg	16	16	Péniguel	Clémentine	3		enfant	4
+68	du Bourg	Le Bourg	16	16	Péniguel	Eugène	9 mois		enfant	4
+69	du Bourg	Le Bourg	17	17	Jaret	Julien	69	cultivateur	chef de maison	4
+70	du Bourg	Le Bourg	17	17	Hamon	Julienne	64		femme	4
+71	du Bourg	Le Bourg	18	18	Rouaud	Marie	25	commerçante	chef de maison	4
+72	du Bourg	Le Bourg	19	19	Blouin	François	43	cultivateur	chef de maison	4
+73	du Bourg	Le Bourg	19	19	Richomme	Anne-Marie	39		femme	4
+74	du Bourg	Le Bourg	19	19	Blouin	Émile	12		enfant	4
+75	du Bourg	Le Bourg	19	19	Rimbaud	Céline	14		domestique	4
+76	du Bourg	Le Bourg	20	20	Rouaud	Jean-Marie	43	sabotier	chef de maison	4
+77	du Bourg	Le Bourg	20	20	Chauvin	Anne-Marie	36		femme	4
+78	du Bourg	Le Bourg	20	20	Rouaud	Augustine	9		enfant	4
+79	du Bourg	Le Bourg	20	20	Rouaud	Jacques	72		père	4
+80	du Bourg	Le Bourg	21	21	Richomme	Jean-Marie	31	commerçant	chef de maison	4
+81	du Bourg	Le Bourg	21	21	Droudun [?]	Marie-Thérèse	30	aubergiste	femme	4
+82	du Bourg	Le Bourg	21	21	Richomme	Jean-Marie	5		enfant	4
+83	du Bourg	Le Bourg	22	22	Gicquel	François	59	journalier	chef de maison	4
+84	du Bourg	Le Bourg	22	22	Monnier	Thérèse	47		femme	4
+85	du Bourg	Le Bourg	22	22	Gicquel	Anne-Marie	18		enfant	4
+86	du Bourg	Le Bourg	22	22	Gicquel	Prosper	6		enfant	4
+87	du Bourg	Le Bourg	23	23	Gislais	Pierre	32	cultivateur	chef de maison	4
+88	du Bourg	Le Bourg	23	23	Bourdin	Marie	24	aubergiste	femme	4
+89	du Bourg	Le Bourg	23	23	Gislais	Pierre-Marie	4		enfant	4
+90	du Bourg	Le Bourg	23	23	Leclerc	Angélique	46		belle-mère	4
+91	du Bourg	Le Bourg	24	24	Guiheux	Pierre	33	commerçant	chef de maison	5
+92	du Bourg	Le Bourg	24	24	Leblay	Anne-Marie	29		femme	5
+93	du Bourg	Le Bourg	25	25	Joussé	François	62	cultivateur	chef de maison	5
+94	du Bourg	Le Bourg	25	25	Leblais	Perrine	56		femme	5
+95	du Bourg	Le Bourg	25	25	Roul	Pierre	32		gendre	5
+96	du Bourg	Le Bourg	25	25	Joussé	Marie	30	aubergiste	femme	5
+97	du Bourg	Le Bourg	25	25	Roul	Pierre	6		enfant	5
+98	du Bourg	Le Bourg	25	25	Roul	Anna	2		enfant	5
+99	du Bourg	Le Bourg	25	25	Vinouse	Émile	15		domestique	5
+100	du Bourg	Le Bourg	26	26	Frangeul	Julien	66	cultivateur	chef de maison	5
+101	du Bourg	Le Bourg	26	26	Érard	Jeanne	68		femme	5
+102	du Bourg	Le Bourg	26	26	Frangeul	Perrine	35		enfant	5
+103	du Bourg	Le Bourg	26	26	Frangeul	Marie-Joseph	14		enfant	5
+104	du Bourg	Le Bourg	26	26	Frangeul	Julien	9		enfant	5
+105	du Bourg	Le Bourg	27	27	Ménager	Julien	47	cultivateur	chef de maison	5
+106	du Bourg	Le Bourg	27	27	Duperrin	Marie-Rose	33		femme	5
+107	du Bourg	Le Bourg	27	27	Ménager	Marie	11		enfant	5
+108	du Bourg	Le Bourg	27	27	Ménager	Joseph	9		enfant	5
+109	du Bourg	Le Bourg	27	27	Ménager	Henri	3		enfant	5
+110	du Bourg	Le Bourg	28	28	Lefeuvre	Marie	65	journalière	chef de maison	5
+111	du Bourg	Le Bourg	28	28	Deroche	Julien	32	charpentier	enfant	5
+112	du Bourg	Le Bourg	28	28	Deroche	François	24	charpentier	enfant	5
+113	du Bourg	Le Bourg	28	28	Deroche	Jean-Marie	20	charpentier	enfant	5
+114	du Bourg	Le Bourg	29	29	Catreux	Françoise	68	propriétaire	chef de maison	5
+115	du Bourg	Le Bourg	29	29	Roul	Julienne	25	journalière	enfant	5
+116	du Bourg	Le Bourg	29	30	Roul	Françoise	46	journalière	chef de maison	5
+117	du Bourg	Le Bourg	29	30	Pichot	Maurice	24	cordonnier	enfant	5
+118	du Bourg	Le Bourg	30	31	Frangeul	Julien	31	maréchal	chef de maison	5
+119	du Bourg	Le Bourg	30	31	Bossard	Véronique	30	aubergiste	femme	5
+120	du Bourg	Le Bourg	30	31	Frangeul	Clément	5		enfant	5
+121	du Bourg	Le Bourg	30	31	Frangeul	Auguste	3		enfant	6
+122	du Bourg	Le Bourg	30	31	Lefeuvre	François	42	maréchal	ouvrier	6
+123	du Bourg	Le Bourg	30	31	Jan	Maurice	16	maréchal	ouvrier	6
+124	du Bourg	Le Bourg	31	32	Bruno	Anne-Marie	54	propriétaire	chef de maison	6
+125	du Bourg	Le Bourg	31	32	Yvon	Eulalie	22		enfant	6
+126	du Bourg	Le Bourg	31	32	Tessier	Maurice	20		domestique	6
+127	du Bourg	Le Bourg	32	33	Aubry	Charles	62	cultivateur	chef de maison	6
+128	du Bourg	Le Bourg	32	33	Aubry	Louis	27	cultivateur	enfant	6
+129	du Bourg	Le Bourg	32	33	Gislais	Pierre	32	cultivateur	gendre	6
+130	du Bourg	Le Bourg	32	33	Aubry	Marie	25	cultivateur	femme	6
+131	du Bourg	Le Bourg	32	33	Ménager	Pierre	15	cultivateur	domestique	6
+132	du Bourg	Le Bourg	32	33	Gouesnard	Marie-Joseph	12	cultivateur	domestique	6
+133	du Bourg	Le Bourg	33	34	Guibert	Pierre	59	cultivateur	chef de maison	6
+134	du Bourg	Le Bourg	33	34	Droudun	Julienne	39	cultivateur	femme	6
+135	du Bourg	Le Bourg	34	35	Provost	Julien	65	cultivateur	chef de maison	6
+136	du Bourg	Le Bourg	34	35	Marchand	Françoise	57	cultivateur	femme	6
+137	du Bourg	Le Bourg	34	35	Rouessard	François	36	cultivateur	domestique	6
+138	du Bourg	Le Bourg	34	35	Bossard	Élise	15	cultivateur	domestique	6
+139	du Bourg	Le Bourg	35	36	Lebreton	Georges	58	cultivateur	chef de maison	6
+140	du Bourg	Le Bourg	35	36	Rimbaud	Jeanne	55	cultivateur	femme	6
+141	du Bourg	Le Bourg	35	36	Lebreton	Georges	18	cultivateur	enfant	6
+142	du Bourg	Le Bourg	36	37	Gautron	Jean-Baptiste	38	cordonnier	chef de maison	6
+143	du Bourg	Le Bourg	36	37	Rabinne	Marie	35	journalière	femme	6
+144	du Bourg	Le Bourg	36	37	Gautron	Eugénie	10		enfant	6
+145	du Bourg	Le Bourg	36	37	Gautron	Anne-Marie	8		enfant	6
+146	du Bourg	Le Bourg	36	37	Rabinne	Jean-Marie	3		neveu	6
+147	du Bourg	Le Bourg	37	38	Poussin	Jean-Marie	40	cultivateur	chef de maison	6
+148	du Bourg	Le Bourg	37	38	Heuzé	Jeanne-Marie	32	cultivateur	femme	6
+149	du Bourg	Le Bourg	37	38	Poussin	Pierre	11	cultivateur	enfant	6
+150	du Bourg	Le Bourg	37	38	Poussin	Eulalie	7	cultivateur	enfant	6
+151	du Bourg	Le Bourg	37	38	Poussin	Victor	5		enfant	7
+152	du Bourg	Le Bourg	37	38	Poussin	Marie	19 mois		enfant	7
+153	du Bourg	Le Bourg	37	38	Poussin	Pierre	45		domestique	7
+154	du Bourg	Guérinais du Vignal	1	1	Lorant	Julien	35	cultivateur	chef de maison	7
+155	du Bourg	Guérinais du Vignal	1	1	Brard	Anne-Marie	29	cultivateur	femme	7
+156	du Bourg	Guérinais du Vignal	1	1	Lorant	Pierre-Marie	9		enfant	7
+157	du Bourg	Guérinais du Vignal	1	1	Lorant	Adèle	6		enfant	7
+158	du Bourg	Guérinais du Vignal	1	1	Lorant	Marie-Ange	4		enfant	7
+159	du Bourg	Guérinais du Vignal	2	2	Droudun	Anne	47	journalière	chef de maison	7
+160	du Bourg	Guérinais du Vignal	2	2	Simon	Anne-Marie	10		enfant	7
+161	du Bourg	Guérinais du Vignal	3	3	Droudun	Pierre	34	cultivateur	chef de maison	7
+162	du Bourg	Guérinais du Vignal	3	3	Guiheux	Julienne	21		femme	7
+163	du Bourg	Guérinais du Vignal	3	3	Droudun	Anne-Marie	5		enfant	7
+164	du Bourg	Guérinais du Vignal	4	4	Grégoire	Marie	62	journalière	chef de maison	7
+165	du Bourg	Guérinais du Vignal	5	5	Guiheux	Julien	50	cultivateur	chef de maison	7
+166	du Bourg	Guérinais du Vignal	5	5	Simon	Anne-Marie	34		femme	7
+167	du Bourg	Guérinais du Vignal	5	5	Guiheux	Marie	15		enfant	7
+168	du Bourg	Guérinais du Vignal	5	5	Guiheux	Jean-Baptiste	12		enfant	7
+169	du Bourg	Guérinais du Vignal	5	5	Guiheux	Anne-Marie	8		enfant	7
+170	du Bourg	Guérinais du Vignal	5	5	Guiheux	Julien	82		père	7
+171	du Bourg	Guérinais du Vignal	6	6	Guiheux	Pierre	38	cultivateur	chef de maison	7
+172	du Bourg	Guérinais du Vignal	6	6	Gauvin	Jeanne-Marie	42		femme	7
+173	du Bourg	Guérinais du Vignal	6	6	Guiheux	Pierre-Marie	3		enfant	7
+174	du Bourg	Guérinais du Vignal	7	7	Guiheux	René	40	cultivateur	chef de maison	7
+175	du Bourg	Guérinais du Vignal	7	7	Lorant	Françoise	40		femme	7
+176	du Bourg	Guérinais du Vignal	7	7	Guiheux	Marie-Joseph	9		enfant	7
+177	du Bourg	Guérinais du Vignal	7	7	Guiheux	Augustine	7		enfant	7
+178	du Bourg	Guérinais du Vignal	7	7	Guiheux	Joseph	4		enfant	7
+179	du Bourg	Le Vignal	1	1	Gesnys	Joseph	53	cultivateur	chef de maison	7
+180	du Bourg	Le Vignal	1	1	Chauviaud	Julienne	50		femme	7
+181	du Bourg	Le Vignal	1	1	Gesnys	Julienne	20		enfant	8
+182	du Bourg	Le Vignal	1	1	Gesnys	Joseph	16		enfant	8
+183	du Bourg	Le Vignal	1	1	Gesnys	Anne-Marie	13		enfant	8
+184	du Bourg	Le Vignal	1	1	Gesnys	Eugène	10		enfant	8
+185	du Bourg	Le Vignal	2	2	Marmion	Louise	71	journalière	chef de maison	8
+186	du Bourg	Le Vignal	3	3	Tual	Julien	66	cultivateur	chef de maison	8
+187	du Bourg	Le Vignal	3	3	Gesnys	Jeanne	60		femme	8
+188	du Bourg	Le Vignal	3	3	Tual	Michel	36		enfant	8
+189	du Bourg	Le Vignal	3	3	Tual	Pierre	34		enfant	8
+190	du Bourg	Le Vignal	3	3	Tual	Jeanne	30		enfant	8
+191	du Bourg	Le Vignal	4	4	Morice	Jean	68		chef de maison	8
+192	du Bourg	Le Vignal	4	4	Moricaud	Julienne	65		femme	8
+193	du Bourg	Le Vignal	4	4	Morice	Julien	23		enfant	8
+194	du Bourg	Le Vignal	4	4	Hamon	Pierre	19		domestique	8
+195	du Bourg	Le Vignal	5	5	Bretagne	Joseph	33	journalier	chef de maison	8
+196	du Bourg	Le Vignal	5	5	Oliveau	Jeanne-Marie	31		femme	8
+197	du Bourg	Le Vignal	6	6	Beillevert	Isidore	35	cultivateur	chef de maison	8
+198	du Bourg	Le Vignal	6	6	Planchais	Julienne	43		femme	8
+199	du Bourg	Le Vignal	6	6	Beillevert	Marie-Clémentine	5		enfant	8
+200	du Bourg	Le Vignal	7	7	Giffard	Louis	65	cultivateur	chef de maison	8
+201	du Bourg	Le Vignal	7	7	Malo	Jeanne-Marie	32		femme	8
+202	du Bourg	Le Vignal	7	7	Giffard	Marie-Joseph	5		enfant	8
+203	du Bourg	Le Vignal	7	7	Giffard	Anne-Marie	3		enfant	8
+204	du Bourg	Le Vignal	7	7	Giffard	Véronique	2 mois		enfant	8
+205	du Bourg	Le Vignal	7	7	Mercier	Victor	17		domestique	8
+206	du Bourg	Le Vignal	8	8	Aubry	Julien	58	cultivateur	chef de maison	8
+207	du Bourg	Le Vignal	8	8	Poulain	Julienne	50		femme	8
+208	du Bourg	Le Vignal	8	8	Aubry	Anne-Marie	17		enfant	8
+209	du Bourg	Le Vignal	8	8	Aubry	Albert	12		enfant	8
+210	du Bourg	La Primaudais	1	1	Salmon	Julien	34	cultivateur	chef de maison	8
+211	du Bourg	La Primaudais	1	1	Delet	Marie	25		femme	9
+212	du Bourg	La Primaudais	1	1	Salmon	François	5		enfant	9
+213	du Bourg	La Primaudais	1	1	Salmon	Albertine	3		enfant	9
+214	du Bourg	La Primaudais	1	1	Salmon	Émile	7 mois		enfant	9
+215	du Bourg	La Primaudais	2	2	Bréger	François	31	cultivateur	chef de maison	9
+216	du Bourg	La Primaudais	2	2	Amossé	Julienne	32		femme	9
+217	du Bourg	La Primaudais	2	2	Bréger	Marie-Rose	3		enfant	9
+218	du Bourg	La Primaudais	2	2	Bréger	Anne-Marie	1		enfant	9
+219	du Bourg	La Primaudais	2	2	Rimbaud	Marie	18		domestique	9
+220	du Bourg	La Primaudais	3	3	Langlais	Anne-Marie	41	cultivatrice	chef de maison	9
+221	du Bourg	La Primaudais	3	3	Gaudichon	Jean-Marie	15		enfant	9
+222	du Bourg	La Primaudais	3	3	Gaudichon	Anne-Marie	10		enfant	9
+223	du Bourg	La Primaudais	3	3	Frétillet	François	26		domestique	9
+224	du Bourg	La Primaudais	3	3	Labourot	François	22		domestique	9
+225	du Bourg	La Primaudais	4	4	Grasland	Louise	43	cultivatrice	chef de maison	9
+226	du Bourg	La Primaudais	4	4	Rimbaud	Marie	17		enfant	9
+227	du Bourg	La Primaudais	4	4	Rimbaud	Pierre	16		enfant	9
+228	du Bourg	La Primaudais	4	4	Rimbaud	Jean	14		enfant	9
+229	du Bourg	La Primaudais	4	4	Rimbaud	Victor	10		enfant	9
+230	du Bourg	La Primaudais	4	4	Rimbaud	Anne-Marie	8		enfant	9
+231	du Bourg	La Primaudais	4	4	Rimbaud	François	7		enfant	9
+232	du Bourg	La Primaudais	4	4	Rimbaud	Virginie	4		enfant	9
+233	du Bourg	La Primaudais	4	4	Rimbaud	Jean-Marie	2		enfant	9
+234	du Bourg	La Primaudais	5	5	Salmon	Jean	44	cultivateur	chef de maison	9
+235	du Bourg	La Primaudais	5	5	Gauvin	Jeanne-Marie	38		femme	9
+236	du Bourg	La Primaudais	5	5	Salmon	Augustine	15		enfant	9
+237	du Bourg	La Primaudais	5	5	Salmon	Jean	13		enfant	9
+238	du Bourg	La Primaudais	5	5	Salmon	Alexis	8		enfant	9
+239	du Bourg	La Primaudais	6	6	Lélan	Pierre	47	cultivateur	chef de maison	9
+240	du Bourg	La Primaudais	6	6	Fromy	Joséphine	46		femme	9
+241	du Bourg	La Primaudais	6	6	Lélan	Jean-Marie	14		enfant	10
+242	du Bourg	La Primaudais	6	6	Lélan	Marie	8		enfant	10
+243	du Bourg	La Primaudais	6	6	Lélan	Joseph	6		enfant	10
+244	du Bourg	La Primaudais	7	7	Laurent	Anne-Marie	34	journalière	chef de maison	10
+245	du Bourg	La Primaudais	7	7	Laurent	Anne-Marie	6		enfant	10
+246	du Bourg	La Primaudais	7	7	Laurent	Marie-Joseph	13 mois		enfant	10
+247	du Bourg	La Primaudais	8	8	Perrin	Joseph	52	cantonnier	chef de maison	10
+248	du Bourg	La Primaudais	8	8	Deshoux	Marie-Louise	46		femme	10
+249	du Bourg	La Primaudais	8	8	Perrin	Victorine	10		enfant	10
+250	du Bourg	La Primaudais	8	8	Perrin	Marie-Rose	5		enfant	10
+251	du Bourg	La Primaudais	9	9	Frangeul	Françoise	36	journalière	chef de maison	10
+252	du Bourg	La Primaudais	9	9	Frangeul	François	10		enfant	10
+253	du Bourg	La Primaudais	9	9	Frangeul	Julienne	8		enfant	10
+254	du Bourg	La Primaudais	10	10	Rimbaud	Joseph	34	journalier	chef de maison	10
+255	du Bourg	La Primaudais	10	10	Chauvin	Louise	27		femme	10
+256	du Bourg	La Primaudais	10	10	Rimbaud	Pierre-Marie	1		enfant	10
+257	du Bourg	La Primaudais	11	11	Marchand	René	62	cultivateur	chef de maison	10
+258	du Bourg	La Primaudais	11	11	Poulain	Françoise	52		femme	10
+259	du Bourg	La Primaudais	11	11	Marchand	Ambroise	11		enfant	10
+260	du Bourg	La Primaudais	12	12	Renier	Michel	55	cultivateur	chef de maison	10
+261	du Bourg	La Primaudais	12	12	Glédel	Marie	50		femme	10
+262	du Bourg	La Primaudais	12	12	Renier	Anne-Marie	16		enfant	10
+263	du Bourg	La Primaudais	12	12	Renier	Françoise	15		enfant	10
+264	du Bourg	La Primaudais	12	12	Renier	François	13		enfant	10
+265	du Bourg	Désay	1	1	Évalet	François	54	cultivateur	chef de maison	10
+266	du Bourg	Désay	1	1	Évalet	Anne-Marie	22		enfant	10
+267	du Bourg	Désay	1	1	Roué	Philomène	44		belle-sœur	10
+268	du Bourg	La Hérouinais	1	1	Glédel	Julienne	55	cultivatrice	chef de maison	10
+269	du Bourg	La Hérouinais	1	1	Bréger	Joseph	29		enfant	10
+270	du Bourg	La Hérouinais	1	1	Bréger	Jeanne	26		enfant	10
+271	du Bourg	La Hérouinais	1	1	Bréger	Philomène	24		enfant	11
+272	du Bourg	La Hérouinais	1	1	Bréger	Julien	21		enfant	11
+273	du Bourg	La Hérouinais	1	1	Bréger	Pierre	16		enfant	11
+274	du Bourg	La Hérouinais	2	2	Thomas	Jean	41	cultivateur	chef de maison	11
+275	du Bourg	La Hérouinais	2	2	Planchais	Julienne	44		femme	11
+276	du Bourg	La Hérouinais	2	2	Thomas	Marie	12		enfant	11
+277	du Bourg	La Hérouinais	2	2	Thomas	Jean	11		enfant	11
+278	du Bourg	La Hérouinais	2	2	Thomas	Philomène	10		enfant	11
+279	du Bourg	La Hérouinais	2	2	Thomas	Joseph	8		enfant	11
+280	du Bourg	La Hérouinais	3	3	Houssais	Julien	70	cultivateur	chef de maison	11
+281	du Bourg	La Hérouinais	3	3	Houssais	Louise	38		enfant	11
+282	du Bourg	La Hérouinais	3	3	Houssais	Louis	8		enfant	11
+283	du Bourg	La Hérouinais	4	4	Amossé	Jean-Marie	48	cultivateur	chef de maison	11
+284	du Bourg	La Hérouinais	4	4	Amossé	Marie	43		sœur	11
+285	du Bourg	La Hérouinais	4	4	Amossé	Joseph	37		frère	11
+286	du Bourg	La Hérouinais	4	4	Amossé	Louis	29		frère	11
+287	du Bourg	La Hérouinais	4	4	Amossé	René	27		frère	11
+288	du Bourg	La Hérouinais	4	4	Amossé	Jean-Marie	12		enfant	11
+289	du Bourg	La Préprais	1	1	Martel	Jean	30	cultivateur	chef de maison	11
+290	du Bourg	La Préprais	1	1	Martel	Jeanne	34		femme	11
+291	du Bourg	La Préprais	1	1	Martel	Françoise	4		enfant	11
+292	du Bourg	La Préprais	1	1	Martel	François	1		enfant	11
+293	du Bourg	La Préprais	1	1	Martel	Germaine	1		enfant	11
+294	du Bourg	La Préprais	2	2	Janot	Jean	52	cultivateur	chef de maison	11
+295	du Bourg	La Préprais	2	2	Michel	Julienne	39		femme	11
+296	du Bourg	La Préprais	2	2	Janot	Charles	9		enfant	11
+297	du Bourg	La Préprais	2	2	Janot	Alexandre	7		enfant	11
+298	du Bourg	La Préprais	2	2	Janot	François	4		enfant	11
+299	du Bourg	La Préprais	2	2	Janot	Michel	1 mois		enfant	11
+300	du Bourg	La Préprais	3	3	Guibert	François	38	cultivateur	chef de maison	11
+301	du Bourg	La Préprais	3	3	Landais	Jeanne-Marie	32		femme	12
+302	du Bourg	La Préprais	3	3	Guibert	Pierre	6		enfant	12
+303	du Bourg	La Préprais	3	3	Guibert	Anne-Marie	4		enfant	12
+304	du Bourg	La Préprais	3	3	Guibert	François	2		enfant	12
+305	du Bourg	La Préprais	3	3	Guibert	Angèle	1 mois		enfant	12
+306	du Bourg	La Préprais	4	4	Robert	Louis	48	cultivateur	chef de maison	12
+307	du Bourg	La Préprais	4	4	Denis	Louise	48		femme	12
+308	du Bourg	La Grée	1	1	Ségaud	Pierre	66	cultivateur	chef de maison	12
+309	du Bourg	La Grée	1	1	Chailleux	Marie	55		femme	12
+310	du Bourg	La Grée	1	1	Ségaud	Marie	30		enfant	12
+311	du Bourg	La Grée	1	1	Ségaud	Perrine	28		enfant	12
+312	du Bourg	La Grée	1	1	Ségaud	Louis	20		enfant	12
+313	du Bourg	La Grée	1	1	Neveu	Julien	23		enfant	12
+314	du Bourg	La Grée	2	2	Robert	Julien	50	cultivateur	chef de maison	12
+315	du Bourg	La Grée	2	2	Joussé	Jeanne-Marie	45		femme	12
+316	du Bourg	La Grée	2	2	Robert	Jeanne-Marie	17		enfant	12
+317	du Bourg	La Grée	2	2	Robert	Anne-Marie	16		enfant	12
+318	du Bourg	La Grée	2	2	Robert	François	12		enfant	12
+319	du Bourg	La Grée	2	2	Robert	Joséphine	9		enfant	12
+320	du Bourg	La Grée	2	2	Voland	François	27		domestique	12
+321	du Bourg	La Grée	3	3	Joussé	Jean-Marie	58	cultivateur	chef de maison	12
+322	du Bourg	La Grée	3	3	Bossard	Jeanne	57		femme	12
+323	du Bourg	La Grée	3	3	Joussé	Jeanne-Marie	32		enfant	12
+324	du Bourg	La Grée	3	3	Joussé	Jean-Marie	24		enfant	12
+325	du Bourg	La Grée	3	3	Joussé	Pierre	17		enfant	12
+326	du Bourg	La Grée	3	3	Joussé	Jean-Baptiste	14		enfant	12
+327	du Bourg	La Grée	4	4	Joussé	Pierre	42	cultivateur	chef de maison	12
+328	du Bourg	La Grée	4	4	Haicaud	Françoise	36		femme	12
+329	du Bourg	La Grée	4	4	Joussé	Virginie	16 mois		enfant	12
+330	du Bourg	La Grée	4	4	Joussé	Anne-Marie	13		enfant	12
+331	du Bourg	La Grée	5	5	Colin	René	49	journalier	chef de maison	13
+332	du Bourg	La Grée	5	5	Gefflot	Marie	41		femme	13
+333	du Bourg	La Grée	5	5	Colin	Anne-Marie	18	tailleuse	enfant	13
+334	du Bourg	La Grée	5	5	Colin	Victor	4		enfant	13
+335	du Bourg	La Grée	6	6	Garçon	Michel	72	cultivatrice	chef de maison	13
+336	du Bourg	La Grée	7	7	Tessier	Jean	42	cultivateur	chef de maison	13
+337	du Bourg	La Grée	7	7	Ribot	Julienne	36		femme	13
+338	du Bourg	La Grée	7	7	Tessier	Julien	10		enfant	13
+339	du Bourg	La Grée	7	7	Tessier	Jeanne	8		enfant	13
+340	du Bourg	La Grée	7	7	Tessier	Jean-Baptiste	1		enfant	13
+341	du Bourg	La Grée	7	7	Danard	Julienne	64		belle-mère	13
+342	du Bourg	La Grée	8	8	Bossard	Julien	46	tisserand	chef de maison	13
+343	du Bourg	La Grée	8	8	Laurent	Françoise	44		femme	13
+344	du Bourg	La Grée	8	8	Bossard	François	9		enfant	13
+345	du Bourg	La Grée	8	8	Bossard	Véronique	4		enfant	13
+346	du Bourg	La Grée	9	9	Provost	Julien	50	menuisier	chef de maison	13
+347	du Bourg	La Grée	10	10	Serpault	Auguste	25	cultivateur	chef de maison	13
+348	du Bourg	La Grée	10	10	Chevalier	Jeanne-Marie	23		femme	13
+349	du Bourg	La Grée	10	10	Serpault	Eulalie	2		enfant	13
+350	du Bourg	La Grée	10	10	Colin	Pierre-Marie	17		domestique	13
+351	du Bourg	La Grée	10	10	Serpault	Sainte	16		domestique	13
+352	du Bourg	La Grée	11	11	Guibert	François	46	cultivateur	chef de maison	13
+353	du Bourg	La Grée	11	11	Michel	Anne-Marie	53		femme	13
+354	du Bourg	La Grée	11	11	Guibert	Jean-Marie	22		enfant	13
+355	du Bourg	La Grée	11	11	Guibert	François	16		enfant	13
+356	du Bourg	La Grée	11	11	Guibert	Véronique	13		enfant	13
+357	du Bourg	La Grée	11	11	Saudrais	Louise	26		domestique	13
+358	du Bourg	La Grée	12	12	Dubois	Jean	33	meunier	chef de maison	13
+359	du Bourg	La Grée	12	12	Leparoux	Marie	32		femme	13
+360	du Bourg	La Grée	12	12	Dubois	Émile	4		enfant	13
+361	du Bourg	La Grée	12	12	Dubois	Augustine	2		enfant	14
+362	du Bourg	La Grée	12	12	Dubois	Arsène	16 mois		enfant	14
+363	du Bourg	La Grée	12	12	Dubois	Noëlli [?]	4 mois		enfant	14
+364	du Bourg	La Grée	12	12	Delouche	Jean	18		ouvrier	14
+365	du Bourg	La Grée	12	12	Barré	Marie	15		domestique	14
+366	du Bourg	La Bourdonnais	1	1	Hamon	Louis	75	cultivateur	chef de maison	14
+367	du Bourg	La Bourdonnais	1	1	Guiheux	Louis	42		gendre	14
+368	du Bourg	La Bourdonnais	1	1	Hamon	Louise	43		femme	14
+369	du Bourg	La Bourdonnais	1	1	Guiheux	Marie-Rose	7		enfant	14
+370	du Bourg	La Bourdonnais	1	1	Guiheux	Pierre-Marie	4		enfant	14
+371	du Bourg	La Bourdonnais	1	1	Guiheux	Marie-Joseph	1		enfant	14
+372	du Bourg	La Bourdonnais	1	1	Belliot	Louis	23		domestique	14
+373	du Bourg	La Bourdonnais	1	1	Bouvais	Anne-Marie	25		domestique	14
+374	du Bourg	La Bourdonnais	1	1	Bouvais	Françoise	13		domestique	14
+375	du Bourg	La Bourdonnais	2	2	Guiheux	Pierre	41	cultivateur	chef de maison	14
+376	du Bourg	La Bourdonnais	2	2	Romier	Françoise	30		femme	14
+377	du Bourg	La Bourdonnais	2	2	Guiheux	Marie	12 jours		enfant	14
+378	du Bourg	La Bourdonnais	3	3	Grasland	Louis	78	cultivateur	chef de maison	14
+379	du Bourg	La Bourdonnais	3	3	Cormerais	Louise	74		femme	14
+380	du Bourg	La Bourdonnais	3	3	Grasland	Alexandre	31		enfant	14
+381	du Bourg	La Bourdonnais	3	3	Guiheux	Marie	32		femme	14
+382	du Bourg	La Bourdonnais	3	3	Grasland	Émile	5		enfant	14
+383	du Bourg	La Bourdonnais	3	3	Grasland	Arsène	4		enfant	14
+384	du Bourg	La Bourdonnais	3	3	Grasland	Alexandre	2		enfant	14
+385	du Bourg	La Bourdonnais	3	3	Grasland	Alexandrine	2 mois		enfant	14
+386	du Bourg	La Bourdonnais	3	3	Grasland	Jean-Baptiste	13		petit-fils	14
+387	du Bourg	La Bourdonnais	3	4	Lecoq	Jean	27	cultivateur	chef de maison	14
+388	du Bourg	La Bourdonnais	3	4	Dupas	Françoise	27		femme	14
+389	du Bourg	La Bourdonnais	4	5	Mariette	Pierre	25	cultivateur	chef de maison	14
+390	du Bourg	La Bourdonnais	4	5	Mariette	Marie	30		sœur	14
+391	du Bourg	La Bourdonnais	4	5	Mariette	Jeanne	27		sœur	15
+392	du Bourg	La Bourdonnais	4	5	Mariette	Françoise	21		sœur	15
+393	du Bourg	La Bourdonnais	4	5	Mariette	Anne-Marie	17		sœur	15
+394	du Bourg	La Bourdonnais	4	5	Mariette	Jean-Marie	15		frère	15
+395	de la Bilais	Bonnehieux [?]	1	1	Roul	François	29	cultivateur	chef de maison	15
+396	de la Bilais	Bonnehieux [?]	1	1	Hamon	Marie	23		femme	15
+397	de la Bilais	Bonnehieux [?]	2	2	Guillois	Julien	40	cultivateur	chef de maison	15
+398	de la Bilais	Bonnehieux [?]	2	2	Blanchard	Jeanne	36		femme	15
+399	de la Bilais	Bonnehieux [?]	2	2	Guillois	Joseph	9		enfant	15
+400	de la Bilais	Bonnehieux [?]	2	2	Guillois	Marie-Rose	7		enfant	15
+401	de la Bilais	Bonnehieux [?]	2	2	Guillois				enfant	15
+402	de la Bilais	Bonnehieux [?]	2	2	Guillois				enfant	15
+403	de la Bilais	La Bonnais	1	1	Courgeon	Jean-Baptiste	35	cultivateur	chef de maison	15
+404	de la Bilais	La Bonnais	1	1	Laurent	Renée	32		femme	15
+405	de la Bilais	La Bonnais	1	1	Jamin	Marie	17		domestique	15
+406	de la Bilais	La Bonnais	1	1	Jollivel	Pierre	16		domestique	15
+407	de la Bilais	La Bonnais	2	2	Lavigne	Jean-Baptiste	38	cultivateur	chef de maison	15
+408	de la Bilais	La Bonnais	2	2	Monnier	Perrine	24		femme	15
+409	de la Bilais	La Bonnais	2	2	Lavigne	Marie-Julie	3		enfant	15
+410	de la Bilais	La Bonnais	2	2	Rabu	Louise	52		belle-mère	15
+411	de la Bilais	La Bonnais	3	3	Renier	Pierre	58	cultivateur	chef de maison	15
+412	de la Bilais	La Bonnais	3	3	Laurent	Anne	45		femme	15
+413	de la Bilais	La Bonnais	3	3	Renier	Anne-Marie	18		enfant	15
+414	de la Bilais	La Bonnais	3	3	Renier	Mélanie	16		enfant	15
+415	de la Bilais	La Bonnais	3	3	Renier	Pierre	11		enfant	15
+416	de la Bilais	La Bonnais	3	3	Renier	Jeanne-Marie	9		enfant	15
+417	de la Bilais	La Bonnais	4	4	David	Pierre	59	cultivateur	chef de maison	15
+418	de la Bilais	La Bonnais	4	4	Biette	Marie	50		femme	15
+419	de la Bilais	La Bonnais	4	4	David	Françoise	17		enfant	15
+420	de la Bilais	La Bonnais	4	4	David	Joséphine	15		enfant	15
+421	de la Bilais	La Bonnais	4	4	David	Isidore	10		enfant	16
+422	de la Bilais	La Bonnais	4	4	David	Victoire	9		enfant	16
+423	de la Bilais	La Bonnais	4	4	David	Julienne	7		enfant	16
+424	de la Bilais	La Bonnais	5	5	Marchand	Jean	38	cultivateur	chef de maison	16
+425	de la Bilais	La Bonnais	5	5	Gauvin	Julienne	29		femme	16
+426	de la Bilais	La Bonnais	5	5	Marchand	Jean	6		enfant	16
+427	de la Bilais	La Bonnais	5	5	Marchand	Jean-Baptiste	4		enfant	16
+428	de la Bilais	La Bonnais	5	5	Marchand	Jean	13		domestique	16
+429	de la Bilais	La Bonnais	6	6	Lefeuvre	Julien	38	cultivateur	chef de maison	16
+430	de la Bilais	La Bonnais	6	6	Letort	Marie	28		femme	16
+431	de la Bilais	La Bonnais	6	6	Lefeuvre	François	2		enfant	16
+432	de la Bilais	La Bonnais	6	6	Bossard	Marie	12		domestique	16
+433	de la Bilais	La Bonnais	7	7	Arondel	Pierre	52	cultivateur	chef de maison	16
+434	de la Bilais	La Bonnais	7	7	Romier	Julien	68		beau-frère	16
+435	de la Bilais	La Bonnais	7	7	Arondel	Perrine	61		femme	16
+436	de la Bilais	La Bonnais	7	7	Romier	Anne-Marie	21		enfant	16
+437	de la Bilais	La Bonnais	8	8	Lasne	Louise	51	cultivatrice	chef de maison	16
+438	de la Bilais	La Bonnais	8	8	Lasne	Julien	30		enfant	16
+439	de la Bilais	La Bonnais	9	9	Leloup	Anne	68	cultivatrice	chef de maison	16
+440	de la Bilais	La Bonnais	9	9	Marchand	Anne-Marie	35		enfant	16
+441	de la Bilais	La Bonnais	9	9	Marchand	Marie-Rose	33		enfant	16
+442	de la Bilais	La Bonnais	9	9	Marchand	François	6		enfant	16
+443	de la Bilais	La Bonnais	9	9	Chapeau	Joseph	11		domestique	16
+444	de la Bilais	La Bonnais	9	9	Letournel	Julien	20		domestique	16
+445	de la Bilais	La Bonnais	10	10	Saulnier	Pierre	25	cultivateur	chef de maison	16
+446	de la Bilais	La Bonnais	10	10	Saulnier	Élisabeth	31		sœur	16
+447	de la Bilais	La Bonnais	10	10	Saulnier	Françoise	28		sœur	16
+448	de la Bilais	La Bonnais	10	10	Saulnier	Félix	4		enfant	16
+449	de la Bilais	La Bonnais	11	11	Marchand	Pierre	31	cultivateur	chef de maison	16
+450	de la Bilais	La Bonnais	11	11	Letort	Véronique	26		femme	16
+451	de la Bilais	La Bonnais	11	11	Marchand	Anne-Marie	4 mois		enfant	17
+452	de la Bilais	La Bonnais	11	11	Coupel	Michelle	75		tante	17
+453	de la Bilais	La Bonnais	12	12	Renier	François	33	cultivateur	chef de maison	17
+454	de la Bilais	La Bonnais	12	12	Guérin	Françoise	29		femme	17
+455	de la Bilais	La Bonnais	13	13	David	Julien	62	cultivateur	chef de maison	17
+456	de la Bilais	La Bonnais	13	13	David	Jeanne-Marie	28		enfant	17
+457	de la Bilais	La Bonnais	13	13	David	Julien	26		enfant	17
+458	de la Bilais	La Bonnais	13	13	David	Marie	24		enfant	17
+459	de la Bilais	La Bonnais	14	14	Guérin	René	59	cultivateur	chef de maison	17
+460	de la Bilais	La Bonnais	14	14	Ollivier	Marie	62		femme	17
+461	de la Bilais	La Bonnais	14	14	Guérin	Pierre	21		enfant	17
+462	de la Bilais	La Bonnais	14	14	Guérin	Jean	18		enfant	17
+463	de la Bilais	La Bonnais	15	15	David	Julien	58	cultivateur	chef de maison	17
+464	de la Bilais	La Bonnais	15	15	Lemeaux	Julienne	47		femme	17
+465	de la Bilais	La Bonnais	15	15	David	Pierre	13		enfant	17
+466	de la Bilais	La Bonnais	16	16	David	François	50	cultivateur	chef de maison	17
+467	de la Bilais	La Bonnais	16	16	Lasne	Anne-Marie	48		femme	17
+468	de la Bilais	La Bonnais	16	16	David	Rose	13		enfant	17
+469	de la Bilais	La Bonnais	16	16	David	Émile	10		enfant	17
+470	de la Bilais	La Bonnais	16	16	David	Eugénie	9		enfant	17
+471	de la Bilais	La Bonnais	16	16	David	Auguste	7		enfant	17
+472	de la Bilais	La Bonnais	17	17	Rihet	Pierre	63	cultivateur	chef de maison	17
+473	de la Bilais	La Bonnais	17	17	Lasne	Perrine	61		femme	17
+474	de la Bilais	La Bonnais	17	17	Rihet	Pierre	6		enfant	17
+475	de la Bilais	La Bonnais	17	17	Rihet	Alexandre	4		enfant	17
+476	de la Bilais	La Bonnais	18	18	Ménager	Julien	61	cultivateur	chef de maison	17
+477	de la Bilais	La Bonnais	18	18	Ferré	Marie	56		femme	17
+478	de la Bilais	La Bonnais	18	18	Ménager	Jeanne	31		enfant	17
+479	de la Bilais	La Bonnais	18	18	Ménager	Pierre	29		enfant	17
+480	de la Bilais	La Bonnais	18	18	Ménager	Marie	26		enfant	17
+481	de la Bilais	La Bonnais	18	18	Ménager	Julien	22		enfant	18
+482	de la Bilais	La Bonnais	18	18	Ménager	Auguste	19		enfant	18
+483	de la Bilais	Hauteville	1	1	Athimon	Louis	30	cultivateur	chef de maison	18
+484	de la Bilais	Hauteville	1	1	Letournel	Anne-Marie	26		femme	18
+485	de la Bilais	Hauteville	1	1	Athimon	Anne-Marie	4		enfant	18
+486	de la Bilais	Hauteville	1	1	Athimon	Jean-Baptiste	2		enfant	18
+487	de la Bilais	Hauteville	1	1	Pelé	Jeanne	61		mère	18
+488	de la Bilais	Hauteville	2	2	Poirier	Marie	62	cultivatrice	chef de maison	18
+489	de la Bilais	Hauteville	2	2	Hamon	Julien	19		enfant	18
+490	de la Bilais	Hauteville	3	3	Tourillon	Pierre	49	cultivateur	chef de maison	18
+491	de la Bilais	Hauteville	3	3	Moquet	Anne-Marie	43		femme	18
+492	de la Bilais	La Fossardais	1	1	Fratel	Jean	65	cultivateur	chef de maison	18
+493	de la Bilais	La Fossardais	1	1	Yvon	Charlotte	61		femme	18
+494	de la Bilais	La Fossardais	1	1	Fratel	Julien	32		enfant	18
+495	de la Bilais	La Fossardais	1	1	Fratel	Baptiste	25		enfant	18
+496	de la Bilais	La Fossardais	1	1	Fratel	Philomène	22		enfant	18
+497	de la Bilais	La Fossardais	1	1	Yvon	Joseph	59		beau-frère	18
+498	de la Bilais	La Fossardais	2	2	Paichoux	Jean	60	cultivateur	chef de maison	18
+499	de la Bilais	La Fossardais	2	2	Poussin	Jeanne-Marie	46		femme	18
+500	de la Bilais	La Fossardais	2	2	Paichoux	Jeanne-Marie	24		enfant	18
+501	de la Bilais	La Fossardais	2	2	Paichoux	Adeline	17		enfant	18
+502	de la Bilais	La Fossardais	2	2	Paichoux	Jean-Marie	13		enfant	18
+503	de la Bilais	La Fossardais	2	2	Paichoux	Victor	9		enfant	18
+504	de la Bilais	La Fossardais	2	2	Paichoux	François	6		enfant	18
+505	de la Bilais	La Fossardais	3	3	Moquet	Jean	39	cultivateur	chef de maison	18
+506	de la Bilais	La Fossardais	3	3	Guérin	Marie-Rose	33		femme	18
+507	de la Bilais	La Fossardais	3	3	Moquet	Jean-Marie	11		enfant	18
+508	de la Bilais	La Fossardais	3	3	Moquet	Auguste	7		enfant	18
+509	de la Bilais	La Fossardais	3	3	Moquet	Marie-Rose	1		enfant	18
+510	de la Bilais	La Fossardais	4	4	Vinouse	Louis	38	aubergiste	chef de maison	18
+511	de la Bilais	La Fossardais	4	4	Joussé	Marie	39		femme	19
+512	de la Bilais	La Fossardais	4	4	Vinouse	Anne-Marie	12		enfant	19
+513	de la Bilais	La Fossardais	4	4	Vinouse	Marie-Rose	8		enfant	19
+514	de la Bilais	La Fossardais	4	4	Vinouse	Rosalie	6		enfant	19
+515	de la Bilais	La Fossardais	4	4	Vinouse	Jean-Marie	4		enfant	19
+516	de la Bilais	Bellevue	1	1	Paichoux	Julienne	57	aubergiste	chef de maison	19
+517	de la Bilais	Bellevue	1	1	Duperrin	Yvonne	22	tailleuse	enfant	19
+518	de la Bilais	Bellevue	1	1	Paichoux	Angélique	15		ouvrière	19
+519	de la Bilais	La Bilais	1	1	Blouin	Pierre	53	cultivateur	chef de maison	19
+520	de la Bilais	La Bilais	1	1	Renier	Jeanne	55		femme	19
+521	de la Bilais	La Bilais	1	1	Blouin	Françoise	23		enfant	19
+522	de la Bilais	La Bilais	1	1	Blouin	Perrine	21		enfant	19
+523	de la Bilais	La Bilais	1	1	Blouin	Jeanne	17		enfant	19
+524	de la Bilais	La Bilais	1	1	Blouin	Pierre	14		enfant	19
+525	de la Bilais	La Bilais	1	1	Blouin	Joseph	12		enfant	19
+526	de la Bilais	La Bilais	1	1	Guillois	Julien	35		domestique	19
+527	de la Bilais	La Bilais	2	2	Marchand	Jean	63	cultivateur	chef de maison	19
+528	de la Bilais	La Bilais	2	2	Légaré	Perrine	67		femme	19
+529	de la Bilais	La Bilais	2	2	Marchand	Pierre	28		enfant	19
+530	de la Bilais	La Bilais	3	3	Vivien	Louis	41	cultivateur	chef de maison	19
+531	de la Bilais	La Bilais	3	3	Marchand	Victoire	37		femme	19
+532	de la Bilais	La Bilais	3	3	Vivien	Jeanne-Marie	3		enfant	19
+533	de la Bilais	La Bilais	3	3	Vivien	Alfred	2		enfant	19
+534	de la Bilais	La Bilais	4	4	Guérin	Jean	60	cultivateur	chef de maison	19
+535	de la Bilais	La Bilais	4	4	Audion	Anne	44		femme	19
+536	de la Bilais	La Bilais	4	4	Guérin	Pierre	26		enfant	19
+537	de la Bilais	La Bilais	4	4	Guérin	Maxime	25	charpentier	enfant	19
+538	de la Bilais	La Bilais	4	4	Guérin	François	20	cultivateur	enfant	19
+539	de la Bilais	La Bilais	4	4	Guérin	Marie-Rose	17		enfant	19
+540	de la Bilais	La Bilais	4	4	Lévêque	Julien	29	charpentier	ouvrier	19
+541	de la Bilais	La Bilais	5	5	Fossé	René	60	cultivateur	chef de maison	20
+542	de la Bilais	La Bilais	5	5	Divet	Julienne	57		femme	20
+543	de la Bilais	La Bilais	5	5	Fossé	Anne-Marie	26		enfant	20
+544	de la Bilais	La Bilais	5	5	Fossé	Jean-Marie	19		enfant	20
+545	de la Bilais	La Bilais	5	5	Fossé	Pierre-Marie	17		enfant	20
+546	de la Bilais	La Bilais	5	5	Fossé	René	15		enfant	20
+547	de la Bilais	La Bilais	6	6	Dubois	Perrine	64	cultivatrice	chef de maison	20
+548	de la Bilais	La Bilais	6	6	Michel	Pierre	39		gendre	20
+549	de la Bilais	La Bilais	6	6	Romier	Anne-Marie	36		femme	20
+550	de la Bilais	La Bilais	6	6	Michel	Anne-Marie	3		enfant	20
+551	de la Bilais	La Bilais	6	6	Romier	Françoise	27		enfant	20
+552	de la Bilais	La Bilais	7	7	Joussé	Julien	42	cultivateur	chef de maison	20
+553	de la Bilais	La Bilais	7	7	Tessier	Marie-Rose	36		femme	20
+554	de la Bilais	La Bilais	7	7	Joussé	Julien	6		enfant	20
+555	de la Bilais	La Bilais	7	7	Joussé	Auguste	4 jours		enfant	20
+556	de la Bilais	La Bilais	7	7	Joussé	Henri	70		père	20
+557	de la Bilais	La Bilais	8	8	Vivien	Julien	74	cultivateur	chef de maison	20
+558	de la Bilais	La Bilais	8	8	Dominel	Perrine	75		femme	20
+559	de la Bilais	La Bilais	8	8	Vivien	Jeanne	46		enfant	20
+560	de la Bilais	La Bilais	8	8	Vivien	Julien	34		enfant	20
+561	de la Bilais	La Bilais	9	9	Marchand	Louis	44	cultivateur	chef de maison	20
+562	de la Bilais	La Bilais	9	9	Frangeul	Anne	34		femme	20
+563	de la Bilais	La Bilais	9	9	Marchand	Louis	7		enfant	20
+564	de la Bilais	La Bilais	9	9	Marchand	Julien	85		père	20
+565	de la Bilais	La Bilais	9	9	Marchand	Pierre	38		frère	20
+566	de la Bilais	La Bilais	9	9	Glain	Rose	18		domestique	20
+567	de la Bilais	La Bilais	10	10	Marchand	Joseph	41	journalier	chef de maison	20
+568	de la Bilais	La Bilais	10	10	Lemeaux	Julienne	37		femme	20
+569	de la Bilais	La Bilais	10	10	Marchand	Joseph	10		enfant	20
+570	de la Bilais	La Bilais	10	10	Marchand	Guy	5		enfant	20
+571	de la Bilais	La Bilais	11	11	Leblais	François	37	cultivateur	chef de maison	21
+572	de la Bilais	La Bilais	11	11	Leblais	Jeanne-Marie	29		femme	21
+573	de la Bilais	La Bilais	11	11	Leblais	Marie	8		enfant	21
+574	de la Bilais	La Bilais	11	11	Leblais	Françoise	6		enfant	21
+575	de la Bilais	La Bilais	11	11	Leblais	Anne-Marie	2		enfant	21
+576	de la Bilais	La Bilais	11	11	Leblais	François	7 mois		enfant	21
+577	de la Bilais	La Bilais	11	11	Le Meur	Guillaume	42		domestique	21
+578	de la Bilais	La Bilais	11	11	Hugron	Jeanne	24		domestique	21
+579	de la Bilais	La Bilais	12	12	Légaré	René	67	cultivateur	chef de maison	21
+580	de la Bilais	La Bilais	12	12	Cocon	Anne-Marie	57		femme	21
+581	de la Bilais	La Bilais	12	12	Légaré	Julien	27		enfant	21
+582	de la Bilais	La Bilais	12	12	Légaré	Jean	24		enfant	21
+583	de la Bilais	La Vignelais	1	1	Tourillon	François	50	cultivateur	chef de maison	21
+584	de la Bilais	La Vignelais	1	1	Roué	Perrine	56		femme	21
+585	de la Bilais	La Vignelais	1	1	Tourillon	Jean-Marie	17		enfant	21
+586	de la Bilais	La Vignelais	1	1	Gicoul	Anne-Marie	24		domestique	21
+587	de la Bilais	La Vignelais	2	2	Guérin	Jean-Baptiste	58	cultivateur	chef de maison	21
+588	de la Bilais	La Vignelais	2	2	Bodier	Philomène	47		femme	21
+589	de la Bilais	La Vignelais	2	2	Guérin	Marie	18		enfant	21
+590	de la Bilais	La Vignelais	2	2	Guérin	François	12		enfant	21
+591	de la Bilais	La Vignelais	2	2	Bodier	Pierre	50		domestique	21
+592	de la Bilais	La Vignelais	2	2	Horel	Pierre	19		domestique	21
+593	de la Bilais	La Vignelais	3	3	Frangeul	François	57	journalier	chef de maison	21
+594	de la Bilais	La Vignelais	3	3	Amouriaux	Marie	56		femme	21
+595	de la Bilais	La Vignelais	3	3	Lasnier	Pierre	29		gendre	21
+596	de la Bilais	La Vignelais	3	3	Frangeul	Marie	24		femme	21
+597	de la Bilais	La Vignelais	3	3	Lasnier	Pierre	3		enfant	21
+598	de la Bilais	La Vignelais	4	4	Bossard	Jeanne	47	cultivatrice	chef de maison	21
+599	de la Bilais	La Vignelais	4	4	Tessier	Anne-Marie	18		enfant	21
+600	de la Bilais	La Vignelais	4	4	Harel	François	12		enfant	21
+601	de la Bilais	La Vignelais	5	5	Tessier	Jean	75	cultivateur	chef de maison	22
+602	de la Bilais	La Vignelais	6	6	Bossard	Perrine	41	journalière	chef de maison	22
+603	de la Bilais	La Vignelais	7	7	Romier	Renée	70	cultivatrice	chef de maison	22
+604	de la Bilais	La Vignelais	7	7	Lefeuvre	Anne-Marie	31	tailleuse	enfant	22
+605	de la Bilais	La Vignelais	7	7	Dufresne	Anastasie	14		ouvrière	22
+606	de la Bilais	La Corbelais	1	1	Rouessard	Julien	31	cultivateur	chef de maison	22
+607	de la Bilais	La Corbelais	1	1	Perraud	Louise	37		femme	22
+608	de la Bilais	La Corbelais	1	1	Rouessard	Anne-Marie	5		enfant	22
+609	de la Bilais	La Corbelais	1	1	Rouessard	Julien	4		enfant	22
+610	de la Bilais	La Corbelais	1	1	Rouessard	Anastasie	1		enfant	22
+611	de la Bilais	La Corbelais	2	2	Racapé	Pierre	35	cantonnier	chef de maison	22
+612	de la Bilais	La Corbelais	2	2	Métayer	Louise	33		femme	22
+613	de la Bilais	La Corbelais	2	2	Racapé	Adélaïde	6		enfant	22
+614	de la Bilais	La Corbelais	2	2	Hervé	Perrine	64		belle-mère	22
+615	de la Bilais	La Corbelais	3	3	Coupel	Perrine	81	journalière	chef de maison	22
+616	de la Bilais	La Corbelais	3	3	Poulain	Marie	23		nièce	22
+617	de la Bilais	Créon	1	1	Leclerc	Michelle	77	journalière	chef de maison	22
+618	de la Bilais	Créon	2	2	Badier	Françoise	67	chiffonnière	chef de maison	22
+619	de la Bilais	Créon	2	2	Bretagne	Julien	37	journalier	enfant	22
+620	de la Bilais	Créon	2	2	Bretagne	Jacques	36		enfant	22
+621	de la Bilais	Créon	2	2	Bretagne	Marie	46		enfant	22
+622	de la Bilais	Créon	2	2	Rio	Julien	38	journalier	gendre	22
+623	de la Bilais	Créon	2	2	Bretagne	Françoise	42		femme	22
+624	de la Bilais	Créon	2	2	Rio	Anne-Marie	6		enfant	22
+625	de la Bilais	Créon	2	2	Rio	Joséphine	4		enfant	22
+626	de la Bilais	Créon	3	3	Michel	Jean-Marie	50	cultivateur	chef de maison	22
+627	de la Bilais	Créon	3	3	Guibert	Jeanne-Marie	44		femme	22
+628	de la Bilais	Créon	3	3	Michel	Anne-Marie	19		enfant	22
+629	de la Bilais	Créon	3	3	Michel	Jean-Baptiste	15		enfant	22
+630	de la Bilais	Créon	3	3	Michel	Virginie	10		enfant	22
+631	de la Bilais	Créon	3	3	Michel	François	8		enfant	23
+632	de la Bilais	Créon	3	3	Guibert	Perrine	53		belle-sœur	23
+633	de la Bilais	Créon	3	3	Prime	Julien	23		domestique	23
+634	de la Bilais	Créon	4	4	Perraud	Louis	33	cultivateur	chef de maison	23
+635	de la Bilais	Créon	4	4	Hervaut	Jeanne	20		femme	23
+636	de la Bilais	Créon	4	4	Chopin	François	13		domestique	23
+637	de la Bilais	Créon	5	5	Perraud	Jacques	46	cultivateur	chef de maison	23
+638	de la Bilais	Créon	5	5	Gérard	Renée	31		femme	23
+639	de la Bilais	Créon	5	5	Perraud	Louise	2 mois		enfant	23
+640	de la Bilais	Créon	6	6	Bossard	François	74	cultivateur	chef de maison	23
+641	de la Bilais	Créon	6	6	Guillois	Louise	65		femme	23
+642	de la Bilais	Créon	6	6	Bossard	Françoise	34		enfant	23
+643	de la Bilais	Créon	6	6	Bossard	François	28		enfant	23
+644	de la Bilais	Créon	6	6	Bossard	Marie-Rose	23		enfant	23
+645	de la Bilais	Créon	6	6	Bossard	Jean	21		enfant	23
+646	de la Bilais	Créon	6	6	Bossard	Virginie	1		enfant	23
+647	de la Bilais	Créon	6	6	Duhoux	Jean	14		domestique	23
+648	de la Bilais	La Roussière	1	1	Mercier	Jeanne	68	journalière	chef de maison	23
+649	de la Bilais	La Roussière	2	2	Jagenet	Jeanne	59	journalière	chef de maison	23
+650	de la Bilais	La Roussière	2	2	Lebâtard	Pierre	29		enfant	23
+651	de la Bilais	La Roussière	3	3	Bouhours	Jean	39	cultivateur	chef de maison	23
+652	de la Bilais	La Roussière	3	3	Rouessard	Jeanne	41		femme	23
+653	de la Bilais	La Roussière	3	3	Bouhours	Marie	12		enfant	23
+654	de la Bilais	La Roussière	3	3	Bouhours	Françoise	9		enfant	23
+655	de la Bilais	La Roussière	4	4	Moineau	Pierre	53	cultivateur	chef de maison	23
+656	de la Bilais	La Roussière	4	4	Leclerc	Jeanne	49		femme	23
+657	de la Bilais	La Roussière	4	4	Moineau	Marie	16		enfant	23
+658	de la Bilais	La Roussière	4	4	Moineau	Célestine	9		enfant	23
+659	de la Bilais	La Roussière	5	5	Robert	François	48	cultivateur	chef de maison	23
+660	de la Bilais	La Roussière	5	5	Cotterel	Renée	48		femme	23
+661	de la Bilais	La Roussière	5	5	Robert	François	18		enfant	24
+662	de la Bilais	La Roussière	5	5	Robert	Anne-Marie	15		enfant	24
+663	de la Bilais	La Roussière	5	5	Robert	Marie	14		enfant	24
+664	de la Bilais	La Roussière	5	5	Marchand	Louis	58		domestique	24
+665	de la Bilais	La Roussière	6	6	Rouessard	Jacques	33	cultivateur	chef de maison	24
+666	de la Bilais	La Roussière	6	6	Guerrier	Jeanne	34		femme	24
+667	de la Bilais	La Roussière	6	6	Rouessard	Jeanne-Marie	2		enfant	24
+668	de la Bilais	La Roussière	6	6	Rouessard	Eulalie	5 mois		enfant	24
+669	de la Bilais	La Roussière	6	6	Rouessard	Julien	78		père	24
+670	de la Bilais	La Roussière	6	6	Mousseau	Marie	14		domestique	24
+671	de la Bilais	La Roussière	7	7	Rouessard	Jean	44	cultivateur	chef de maison	24
+672	de la Bilais	La Roussière	8	8	Glédel	Auguste	28	cultivateur	chef de maison	24
+673	de la Bilais	La Roussière	8	8	Janot	Anne-Marie	59		mère	24
+674	de la Bilais	La Roussière	8	8	Bourdin	Albert	12		domestique	24
+675	de la Bilais	La Roussière	8	8	Bily	Marie-Rose	15		domestique	24
+676	de la Bilais	La Roussière	9	9	Guionnet	François	39	cultivateur	chef de maison	24
+677	de la Bilais	La Roussière	9	9	Dubois	Marie	28		femme	24
+678	de la Bilais	La Roussière	9	9	Guionnet	François	5		enfant	24
+679	de la Bilais	La Roussière	9	9	Guionnet	Marie	2		enfant	24
+680	de la Bilais	La Roussière	9	9	Guionnet	Alexandre	36		frère	24
+681	de la Bilais	La Roussière	9	9	Guionnet	Anne-Marie	42		sœur	24
+682	de la Bilais	La Roussière	9	9	Guionnet	Anne-Marie	6		enfant	24
+683	de la Bilais	La Roussière	9	9	David	Henri	18		domestique	24
+684	de la Bilais	La Roussière	9	9	Voland	Marie	13		domestique	24
+685	de la Bilais	La Roussière	10	10	Chesnais	François	63	cultivateur	chef de maison	24
+686	de la Bilais	La Roussière	10	10	Chapelais	Rosalie	66		femme	24
+687	de la Bilais	La Roussière	10	10	Chesnais	Pierre	25		enfant	24
+688	de la Bilais	La Roussière	10	10	Chesnais	Rosalie	20		enfant	24
+689	de la Bilais	La Roussière	10	10	Horel	Émilie	13		domestique	24
+690	de la Bilais	La Roussière	11	11	Paichoux	Julien	46	cultivateur	chef de maison	24
+691	de la Bilais	La Roussière	11	11	Aubrée	Anne-Marie	44		femme	25
+692	de la Bilais	La Roussière	11	11	Paichoux	Émile	16		enfant	25
+693	de la Bilais	La Roussière	11	11	Paichoux	Marie-Rose	10		enfant	25
+694	de la Bilais	La Roussière	11	11	Paichoux	René	7		enfant	25
+695	de la Bilais	La Roussière	11	11	Paichoux	Adélaïde	3		enfant	25
+696	de la Bilais	La Roussière	12	12	Guerrier	René	32	cultivateur	chef de maison	25
+697	de la Bilais	La Roussière	12	12	Guerrier	Jean	29		frère	25
+698	de la Bilais	La Roussière	12	12	Guerrier	François	27		frère	25
+699	de la Bilais	La Roussière	12	12	Guerrier	Julien	25		frère	25
+700	de la Bilais	La Roussière	12	12	Guerrier	Françoise	31		sœur	25
+701	de la Bilais	La Roussière	12	12	Guerrier	Jean-Marie	1		enfant	25
+702	de la Noë	La Hellandais	1	1	Claret	François	48	cultivateur	chef de maison	25
+703	de la Noë	La Hellandais	1	1	Tessier	Jeanne	47	cultivateur	femme	25
+704	de la Noë	La Hellandais	1	1	Claret	Jeanne	19		enfant	25
+705	de la Noë	La Hellandais	1	1	Claret	François	17		enfant	25
+706	de la Noë	La Hellandais	1	1	Claret	Rose	14		enfant	25
+707	de la Noë	La Hellandais	1	1	Claret	Pierre	12		enfant	25
+708	de la Noë	La Hellandais	1	1	Claret	Adèle	4		enfant	25
+709	de la Noë	La Hellandais	2	2	Barré	François	72	journalier	chef de maison	25
+710	de la Noë	La Hellandais	2	2	Gaudin	Marie	58		femme	25
+711	de la Noë	La Hellandais	3	3	Gislais	François	57	cultivateur	chef de maison	25
+712	de la Noë	La Hellandais	3	3	Paisnel	Anne-Marie	46		femme	25
+713	de la Noë	La Hellandais	3	3	Gislais	Marie-Rose	17		enfant	25
+714	de la Noë	La Hellandais	3	3	Gislais	Pierre	14		enfant	25
+715	de la Noë	La Hellandais	3	3	Gislais	Anne-Marie	12		enfant	25
+716	de la Noë	La Hellandais	3	3	Gislais	Reine	10		enfant	25
+717	de la Noë	La Hellandais	3	3	Gislais	François	9		enfant	25
+718	de la Noë	La Hellandais	3	3	Gislais	Jean-Marie	6		enfant	25
+719	de la Noë	La Hellandais	3	3	Gislais	Marie-Joseph	3		enfant	25
+720	de la Noë	La Bornière	1	1	Coupel	Jean	60	cultivateur	chef de maison	25
+721	de la Noë	La Bornière	1	1	Ségaud	Louise	52		femme	26
+722	de la Noë	La Bornière	1	1	Urvoy	Julien	16		domestique	26
+723	de la Noë	La Bornière	2	2	Tessier	Louis	58	cultivateur	chef de maison	26
+724	de la Noë	La Bornière	2	2	Tessier	Marie-Joseph	11		enfant	26
+725	de la Noë	La Bornière	2	2	Tessier	Louis	18		domestique	26
+726	de la Noë	La Bornière	2	2	Morice	Eugénie	24		domestique	26
+727	de la Noë	La Bornière	3	3	Gislais	Louis	64	cultivateur	chef de maison	26
+728	de la Noë	La Bornière	3	3	Gislais	François	30		enfant	26
+729	de la Noë	La Bornière	3	3	Amouriaux	Anne-Marie	22		femme	26
+730	de la Noë	La Bornière	3	3	Gislais	René	26		enfant	26
+731	de la Noë	La Bornière	3	3	Gislais	Joséphine	24		enfant	26
+732	de la Noë	La Bornière	3	3	Gislais	Louis	18		enfant	26
+733	de la Noë	La Bornière	3	3	Guihard	Jeanne	18		domestique	26
+734	de la Noë	La Bornière	4	4	Gicquel	Jean	52	cultivateur	chef de maison	26
+735	de la Noë	La Bornière	4	4	Tessier	Michelle	50		femme	26
+736	de la Noë	La Bornière	4	4	Gicquel	Anne-Marie	18		enfant	26
+737	de la Noë	La Bornière	4	4	Gicquel	Jean	16		enfant	26
+738	de la Noë	La Bornière	4	4	Gicquel	François	11		enfant	26
+739	de la Noë	La Bornière	4	4	Gicquel	Julien	10		enfant	26
+740	de la Noë	La Bornière	5	5	Tessier	Maurice	57	cultivateur	chef de maison	26
+741	de la Noë	La Bornière	5	5	Lucas	Françoise	61		femme	26
+742	de la Noë	La Bornière	5	5	Tessier	Maurice	13		enfant	26
+743	de la Noë	La Bornière	5	5	Tessier	Michelle	11		enfant	26
+744	de la Noë	La Bornière	5	5	Tessier	François	10		neveu	26
+745	de la Noë	La Bornière	5	5	Tessier	Jean	62		frère	26
+746	de la Noë	La Groulière	1	1	Tessier	Jacques	50	cultivateur	chef de maison	26
+747	de la Noë	La Groulière	1	1	Lucas	Anne	51		femme	26
+748	de la Noë	La Groulière	1	1	Tessier	Pierre	16		neveu	26
+749	de la Noë	La Groulière	1	1	Tessier	Jeanne	15		nièce	26
+750	de la Noë	La Groulière	2	2	Joliveau	Michel	51	cultivateur	chef de maison	26
+751	de la Noë	La Groulière	2	2	Souffleux	Julienne	50		femme	27
+752	de la Noë	La Groulière	2	2	Joliveau	Jean	18		enfant	27
+753	de la Noë	La Groulière	2	2	Joliveau	Michel	16		enfant	27
+754	de la Noë	La Groulière	2	2	Joliveau	Pierre	13		enfant	27
+755	de la Noë	La Groulière	2	2	Joliveau	Marie	7		enfant	27
+756	de la Noë	La Groulière	2	2	Coupel	Françoise	26		domestique	27
+757	de la Noë	La Groulière	3	3	Ségaud	Pierre	58	cultivateur	chef de maison	27
+758	de la Noë	La Groulière	3	3	Coupel	Renée	52		femme	27
+759	de la Noë	La Groulière	3	3	Ségaud	Jean	16		enfant	27
+760	de la Noë	La Groulière	3	3	Ségaud	Julien	14		enfant	27
+761	de la Noë	La Groulière	3	3	Coupel	Perrine	60		belle-sœur	27
+762	de la Noë	La Groulière	4	4	Glédel	Antoine	65	cultivateur	chef de maison	27
+763	de la Noë	La Groulière	4	4	Moineau	Louise	65		femme	27
+764	de la Noë	La Groulière	4	4	Glédel	René	29		enfant	27
+765	de la Noë	La Groulière	4	4	Glédel	Pierre	27		enfant	27
+766	de la Noë	La Groulière	4	4	Glédel	Jean	22		enfant	27
+767	de la Noë	La Groulière	5	5	Poligné	Louis	29	cultivateur	chef de maison	27
+768	de la Noë	La Groulière	5	5	Glédel	Jeanne	62		mère	27
+769	de la Noë	La Groulière	5	5	Richomme	Marie	12		domestique	27
+770	de la Noë	La Groulière	6	6	Ermoin	François	38	cultivateur	chef de maison	27
+771	de la Noë	La Groulière	6	6	Saulnier	Rose	32		femme	27
+772	de la Noë	La Groulière	6	6	Ermoin	François	5		enfant	27
+773	de la Noë	La Groulière	6	6	Ermoin	Marie-Joseph	3 mois		enfant	27
+774	de la Noë	La Groulière	6	6	Deroche	Anne	76		domestique	27
+775	de la Noë	La Groulière	7	7	Tessier	Jean	51	cultivateur	chef de maison	27
+776	de la Noë	La Groulière	7	7	Haubois	Jeanne	36		femme	27
+777	de la Noë	La Groulière	7	7	Tessier	François	15		enfant	27
+778	de la Noë	La Groulière	7	7	Tessier	Jeanne	13		enfant	27
+779	de la Noë	La Groulière	7	7	Haubois	François	70		beau-père	27
+780	de la Noë	La Groulière	8	8	Jeuffe	Jean	50	cultivateur	chef de maison	27
+781	de la Noë	La Groulière	8	8	Tessier	Perrine	60		femme	28
+782	de la Noë	La Groulière	8	8	Morice	François	1		enfant	28
+783	de la Noë	La Chaufrenière	1	1	Simon	François	41	cultivateur	chef de maison	28
+784	de la Noë	La Chaufrenière	1	1	Lemeaux	Julienne	32		femme	28
+785	de la Noë	La Chaufrenière	1	1	Simon	François	8		enfant	28
+786	de la Noë	La Chaufrenière	1	1	Simon	Julien-Marie	6		enfant	28
+787	de la Noë	La Chaufrenière	1	1	Simon	Louis	3		enfant	28
+788	de la Noë	La Chaufrenière	1	1	Simon	Étienne	73		père	28
+789	de la Noë	La Chaufrenière	2	2	Brémond	François	34	cultivateur	chef de maison	28
+790	de la Noë	La Chaufrenière	2	2	Saulnier	Jeanne-Marie	30		femme	28
+791	de la Noë	La Chaufrenière	2	2	Brémond	Emmanuel	7		enfant	28
+792	de la Noë	La Chaufrenière	2	2	Brémond	Marie	6		enfant	28
+793	de la Noë	La Chaufrenière	2	2	Brémond	Constance	4		enfant	28
+794	de la Noë	La Chaufrenière	2	2	Brémond	Eugénie	3		enfant	28
+795	de la Noë	La Chaufrenière	2	2	Brémond	François	2		enfant	28
+796	de la Noë	La Chaufrenière	2	2	Brémond	Marie-Ange	3 mois		enfant	28
+797	de la Noë	La Chaufrenière	2	2	Richard	Victoire	66		mère	28
+798	de la Noë	La Chaufrenière	3	3	Chevalier	Pierre	57	cultivateur	chef de maison	28
+799	de la Noë	La Chaufrenière	3	3	Marchand	Marie	46		femme	28
+800	de la Noë	La Chaufrenière	3	3	Chevalier	Pierre-Marie	20		enfant	28
+801	de la Noë	La Chaufrenière	3	3	Chevalier	Marie	19		enfant	28
+802	de la Noë	La Chaufrenière	3	3	Chevalier	Charles	17		enfant	28
+803	de la Noë	La Chaufrenière	3	3	Chevalier	Françoise	14		enfant	28
+804	de la Noë	La Chaufrenière	3	3	Chevalier	Jean	12		enfant	28
+805	de la Noë	La Chaufrenière	3	3	Chevalier	Julien	9		enfant	28
+806	de la Noë	La Chaufrenière	3	3	Chevalier	Eugénie	5		enfant	28
+807	de la Noë	La Souchardière	1	1	Poligné	Jean	47	cultivateur	chef de maison	28
+808	de la Noë	La Souchardière	1	1	Cornu	Jeanne	44		femme	28
+809	de la Noë	La Souchardière	1	1	Poligné	Jeanne-Marie	16		enfant	28
+810	de la Noë	La Souchardière	1	1	Poligné	Marie-Joseph	14		enfant	28
+811	de la Noë	La Souchardière	1	1	Poligné	Victoire	11		enfant	29
+812	de la Noë	La Souchardière	1	1	Poligné	Jean	4		enfant	29
+813	de la Noë	La Souchardière	2	2	Giboire	Bernard	50	cultivateur	chef de maison	29
+814	de la Noë	La Souchardière	2	2	Poligné	Michelle	41		femme	29
+815	de la Noë	La Souchardière	2	2	Giboire	Jean	17		enfant	29
+816	de la Noë	La Souchardière	2	2	Giboire	François	13		enfant	29
+817	de la Noë	La Souchardière	2	2	Giboire	René	2		enfant	29
+818	de la Noë	La Noë	1	1	Dupont	François	28	cultivateur	chef de maison	29
+819	de la Noë	La Noë	1	1	Primaud	Marguerite	52		belle-mère	29
+820	de la Noë	La Noë	2	2	Duhoux	Jean	43	couvreur	chef de maison	29
+821	de la Noë	La Noë	3	3	Michel	Jean-Marie	34	cultivateur	chef de maison	29
+822	de la Noë	La Noë	3	3	Letort	Jeanne-Marie	27		femme	29
+823	de la Noë	La Noë	3	3	Michel	Jean-Marie	6 mois		enfant	29
+824	de la Noë	La Noë	3	3	Claret	Marie	78		mère	29
+825	de la Noë	La Noë	4	4	Michel	Marie	47	cultivatrice	chef de maison	29
+826	de la Noë	La Noë	4	4	Chouin	Anne-Marie	21		enfant	29
+827	de la Noë	La Noë	4	4	Chouin	Louis	19		enfant	29
+828	de la Noë	La Noë	5	5	Hervé	René	34	cultivateur	chef de maison	29
+829	de la Noë	La Noë	5	5	Gauduchon	Marie-Rose	24		femme	29
+830	de la Noë	La Noë	5	5	Hervé	Marie-Rose	6		enfant	29
+831	de la Noë	La Noë	5	5	Hervé	Anne-Marie	3		enfant	29
+832	de la Noë	La Noë	5	5	Hervé	Marie-Ange	16 mois		enfant	29
+833	de la Noë	La Noë	5	5	David	Pierre	16		domestique	29
+834	de la Noë	La Noë	6	6	Saudrais	René	68	cultivateur	chef de maison	29
+835	de la Noë	La Noë	6	6	Bily	Perrine	59		femme	29
+836	de la Noë	La Noë	6	6	Saudrais	Jeanne-Marie	16		enfant	29
+837	de la Noë	La Noë	6	6	Saudrais	Joseph	20		domestique	29
+838	de la Noë	La Noë	7	7	Voland	René	72	cultivateur	chef de maison	29
+839	de la Noë	La Noë	7	7	Lorant	Julienne	68		femme	29
+840	de la Noë	La Noë	7	7	Voland	Jeanne-Marie	32		enfant	29
+841	de la Noë	La Noë	7	7	Voland	Pierre	30		enfant	30
+842	de la Noë	La Noë	8	8	Aubry	Jean	57	cultivateur	chef de maison	30
+843	de la Noë	La Noë	8	8	Labbé	Françoise	55		femme	30
+844	de la Noë	La Noë	8	8	Aubry	Françoise	18		enfant	30
+845	de la Noë	La Noë	8	8	Aubry	Anne-Marie	15		enfant	30
+846	de la Noë	La Noë	9	9	Prime	René	39	cultivateur	chef de maison	30
+847	de la Noë	La Noë	9	9	Jardin	Marie	37		femme	30
+848	de la Noë	La Noë	9	9	Prime	Élise	12		enfant	30
+849	de la Noë	La Noë	9	9	Prime	Aristide	10		enfant	30
+850	de la Noë	La Noë	9	9	Prime	Eulalie	9		enfant	30
+851	de la Noë	La Noë	9	9	Prime	Prosper	5		enfant	30
+852	de la Noë	La Noë	9	9	Prime	Pierre	2		enfant	30
+853	de la Noë	La Noë	10	10	Labbé	Pierre	55	cultivateur	chef de maison	30
+854	de la Noë	La Noë	10	10	Simon	Marie	37		femme	30
+855	de la Noë	La Noë	10	10	Labbé	Pierre	11		enfant	30
+856	de la Noë	La Noë	10	10	Labbé	Anne-Marie	2		enfant	30
+857	de la Noë	La Noë	11	11	Coupel	François	39	cultivateur	chef de maison	30
+858	de la Noë	La Noë	11	11	Saudrais	Marie	42		domestique	30
+859	de la Noë	La Noë	11	11	Lasne	Pierre	14		domestique	30
+860	de la Noë	La Noë	12	12	Labbé	René	59	cultivateur	chef de maison	30
+861	de la Noë	La Noë	12	12	Coupel	Félicité	47		femme	30
+862	de la Noë	La Noë	12	12	Labbé	Pierre	20		enfant	30
+863	de la Noë	La Noë	12	12	Labbé	Émilie	18		enfant	30
+864	de la Noë	La Noë	12	12	Labbé	Jeanne-Marie	17		enfant	30
+865	de la Noë	La Noë	12	12	Labbé	Françoise	13		enfant	30
+866	de la Noë	La Noë	12	12	Rimbaud	Ferdinand	25		domestique	30
+867	de la Noë	Le Mortier	1	1	Fratel	Michel	57	cultivateur	chef de maison	30
+868	de la Noë	Le Mortier	1	1	Romier	Anne	61		femme	30
+869	de la Noë	Le Mortier	1	1	Fratel	Anne-Marie	22		enfant	30
+870	de la Noë	Le Mortier	1	1	Gicquel	Jean	21		domestique	30
+871	de la Noë	Le Mortier	1	1	Lefeuvre	Marie	17		domestique	31
+872	de la Noë	Les Riais	1	1	Labbé	Michel	46	cultivateur	chef de maison	31
+873	de la Noë	Les Riais	1	1	Friot	Michel [sic]	30		femme	31
+874	de la Noë	Les Riais	1	1	Labbé	Anne-Marie	8		enfant	31
+875	de la Noë	Les Riais	1	1	Labbé	Jean-Marie	5		enfant	31
+876	de la Noë	Les Riais	1	1	Labbé	Jeanne-Marie	3		enfant	31
+877	de la Noë	Les Riais	2	2	Urvoy	Joseph	62	cultivateur	chef de maison	31
+878	de la Noë	Les Riais	2	2	Brard	Françoise	65		femme	31
+879	de la Noë	Les Riais	2	2	Urvoy	Joseph	26		enfant	31
+880	de la Noë	Les Riais	2	2	Urvoy	Victor	24		enfant	31
+881	de la Noë	Les Riais	2	2	Urvoy	Anne-Marie	18		enfant	31
+882	de la Noë	Les Riais	2	2	Bretagne	Marie	14		domestique	31
+883	de la Noë	Les Riais	3	3	Glet	Louis	60	cultivateur	chef de maison	31
+884	de la Noë	Les Riais	3	3	Glet	Louis	25		enfant	31
+885	de la Noë	Les Riais	3	3	Guibert	Françoise	22		enfant	31
+886	de la Noë	Les Riais	3	3	Glet	Véronique	5 mois		enfant	31
+887	de la Noë	Les Riais	3	3	Glet	Virginie	5 mois		enfant	31
+888	de la Noë	Les Riais	3	3	Guibert	Virginie	20		domestique	31
+889	de la Noë	Les Riais	3	3	Paichoux	François	25		domestique	31
+890	de la Noë	Les Riais	3	3	Lorant	Pierre	12		domestique	31
+891	de la Noë	Les Riais	4	4	Louis	Jean	46	cultivateur	chef de maison	31
+892	de la Noë	Les Riais	4	4	Fratel	Anne-Marie	36		femme	31
+893	de la Noë	Les Riais	4	4	Louis	Jean-Marie	6		enfant	31
+894	de la Noë	Les Riais	4	4	Louis	Anne-Marie	5		enfant	31
+895	de la Noë	Les Riais	4	4	Louis	Marie-Joseph	2		enfant	31
+896	de la Noë	Les Riais	4	4	Paichoux	Clarisse	19		domestique	31
+897	de la Noë	Les Riais	5	5	Lefeuvre	François	54	cultivateur	chef de maison	31
+898	de la Noë	Les Riais	5	5	Ricoul	Marie-Perrine	46		femme	31
+899	de la Noë	Les Riais	5	5	Lefeuvre	François	19		enfant	31
+900	de la Noë	Les Riais	5	5	Lefeuvre	Anne-Marie	17		enfant	31
+901	de la Noë	Les Riais	5	5	Lefeuvre	Jean	14		enfant	32
+902	de la Noë	Les Riais	6	6	Bossard	Jean	71	cultivateur	chef de maison	32
+903	de la Noë	Les Riais	6	6	Tessier	Jeanne	70		femme	32
+904	de la Noë	Les Riais	6	6	Bossard	René	34		enfant	32
+905	de la Noë	Les Riais	6	6	Bossard	Jean	30		enfant	32
+906	de la Noë	Les Riais	6	6	Bossard	Jeanne	26		enfant	32
+907	de la Noë	Les Riais	6	6	Tessier	Jean	17		enfant	32
+908	de la Noë	Les Riais	7	7	Bily	Pierre	26	cultivateur	chef de maison	32
+909	de la Noë	Les Riais	7	7	Pigré	Marie	21		femme	32
+910	de la Noë	Les Riais	7	7	Bily	Pierre	2 mois		enfant	32
+911	de la Noë	Les Riaux	1	1	Tuard	Michel	84	cultivateur	chef de maison	32
+912	de la Noë	Les Riaux	1	1	Giffard	Michelle	74		femme	32
+913	de la Noë	Les Riaux	2	2	Landais	Julien	61	cultivateur	chef de maison	32
+914	de la Noë	Les Riaux	2	2	Guibert	Jeanne-Marie	56		femme	32
+915	de la Noë	Les Riaux	2	2	Landais	Jean-Marie	13		neveu	32
+916	de la Noë	Les Riaux	2	2	Bricaud	Anne-Marie	22		domestique	32
+917	de la Noë	Les Riaux	3	3	Michel	Julienne	49	cultivatrice	chef de maison	32
+918	de la Noë	Les Riaux	3	3	Lefeuvre	Jeanne-Marie	19		enfant	32
+919	de la Noë	Les Riaux	3	3	Lefeuvre	Pierre	18		enfant	32
+920	de la Noë	La Rochelle	1	1	Jauny	Jean	31	couvreur	chef de maison	32
+921	de la Noë	La Rochelle	1	1	Ribot	Anne	34		femme	32
+922	de la Noë	La Rochelle	1	1	Jauny	Anne-Marie	15 jours		enfant	32
+923	de la Noë	La Rochelle	2	2	Landais	Victor	27	cultivateur	chef de maison	32
+924	de la Noë	La Rochelle	2	2	Bily	Anne-Marie	18		femme	32
+925	de la Gressière	La Bourdinière	1	1	Gautier	Jacques	75	cultivateur	chef de maison	32
+926	de la Gressière	La Bourdinière	1	1	Lavigne	Jeanne	70		femme	32
+927	de la Gressière	La Bourdinière	1	1	Hamon	Pierre	31		gendre	32
+928	de la Gressière	La Bourdinière	1	1	Gautier	Marie	34		femme	32
+929	de la Gressière	La Bourdinière	1	1	Hamon	Pierre-Marie	2		enfant	32
+930	de la Gressière	La Bourdinière	1	1	Hamon	Anne-Marie	3 mois		enfant	32
+931	de la Gressière	La Bourdinière	1	1	Gautier	Anne-Marie	31		enfant	33
+932	de la Gressière	La Bourdinière	1	1	Aubry	Charles	29		domestique	33
+933	de la Gressière	La Martinais	1	1	Bily	Julien	51	cultivateur	chef de maison	33
+934	de la Gressière	La Martinais	1	1	Bily	Julien	17		enfant	33
+935	de la Gressière	La Martinais	1	1	Paichoux	Marie-Louise	54		domestique	33
+936	de la Gressière	La Martinais	1	1	Dacret	Jean	13		domestique	33
+937	de la Gressière	La Martinais	2	2	Moineau	Henri	69	journalier	chef de maison	33
+938	de la Gressière	La Martinais	2	2	Marchand	Marie	79		femme	33
+939	de la Gressière	La Martinais	3	3	Dacret	Louise	37	tailleuse	chef de maison	33
+940	de la Gressière	La Martinais	3	3	Lodiau	Marie	21		ouvrière	33
+941	de la Gressière	La Martinais	4	4	Bily	Jean	55	cultivateur	chef de maison	33
+942	de la Gressière	La Martinais	4	4	Labbé	Perrine	46		femme	33
+943	de la Gressière	La Martinais	4	4	Bily	Jeanne-Marie	22		enfant	33
+944	de la Gressière	La Martinais	4	4	Bily	Pierre	21		enfant	33
+945	de la Gressière	La Martinais	4	4	Bily	Jean	18		enfant	33
+946	de la Gressière	La Martinais	4	4	Bily	Émile	17		enfant	33
+947	de la Gressière	La Martinais	4	4	Bily	Auguste	14		enfant	33
+948	de la Gressière	La Martinais	4	4	Bily	Françoise	11		enfant	33
+949	de la Gressière	La Martinais	4	4	Bily	Anne-Marie	9		enfant	33
+950	de la Gressière	La Martinais	4	4	Bily	Adèle	4		enfant	33
+951	de la Gressière	La Martinais	4	4	Bily	Julien	2		enfant	33
+952	de la Gressière	La Martinais	5	5	Salmon	François	46	journalier	chef de maison	33
+953	de la Gressière	La Martinais	5	5	Briand	Jeanne-Marie	46		femme	33
+954	de la Gressière	La Martinais	5	5	Salmon	Marie-Rose	14		enfant	33
+955	de la Gressière	La Martinais	5	5	Salmon	Pierre	11		enfant	33
+956	de la Gressière	La Martinais	6	6	Leblais	Marie	39	journalière	chef de maison	33
+957	de la Gressière	La Martinais	6	6	Voland	Jean-Marie	11		enfant	33
+958	de la Gressière	La Martinais	6	6	Voland	Joseph	6		enfant	33
+959	de la Gressière	La Martinais	6	6	Leblais	Anne-Marie	1		enfant	33
+960	de la Gressière	La Delais	1	1	Lavigne	Julien	53	cultivateur	chef de maison	33
+961	de la Gressière	La Delais	1	1	Tourillon	Anne-Marie	49		femme	34
+962	de la Gressière	La Delais	1	1	Lavigne	Anne-Marie	17		enfant	34
+963	de la Gressière	La Delais	1	1	Lavigne	Julien	12		enfant	34
+964	de la Gressière	La Delais	1	1	Lavigne	Joseph	10		enfant	34
+965	de la Gressière	La Delais	1	1	Lavigne	Pierre	7		enfant	34
+966	de la Gressière	La Delais	1	1	Lavigne	Perrine	5		enfant	34
+967	de la Gressière	La Delais	1	1	Robert	Pierre	20		domestique	34
+968	de la Gressière	Guérinais du Pont des Îles	1	1	Jaminais	François	29	cultivateur	chef de maison	34
+969	de la Gressière	Guérinais du Pont des Îles	1	1	Gobin	Michelle	49		femme	34
+970	de la Gressière	Guérinais du Pont des Îles	1	1	Frangeul	Julienne	31		domestique	34
+971	de la Gressière	Guérinais du Pont des Îles	2	2	Guiheux	Marie	63	journalière	chef de maison	34
+972	de la Gressière	Guérinais du Pont des Îles	3	3	Chevé	Julien	28	cultivateur	chef de maison	34
+973	de la Gressière	Guérinais du Pont des Îles	3	3	David	Renée	61		mère	34
+974	de la Gressière	Guérinais du Pont des Îles	3	3	Poirier	Jeanne	27		domestique	34
+975	de la Gressière	Guérinais du Pont des Îles	4	4	Guérin	Julienne	50	cultivatrice	chef de maison	34
+976	de la Gressière	Guérinais du Pont des Îles	4	4	Ségaud	Anne-Marie	20		enfant	34
+977	de la Gressière	Guérinais du Pont des Îles	4	4	Ségaud	Pierre	15		enfant	34
+978	de la Gressière	Guérinais du Pont des Îles	4	4	Ségaud	François	13		enfant	34
+979	de la Gressière	Guérinais du Pont des Îles	4	4	Ségaud	Jean	10		enfant	34
+980	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Joseph	69	cultivateur	chef de maison	34
+981	de la Gressière	Guérinais du Pont des Îles	5	5	Siloret	Françoise	70		femme	34
+982	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Julien	31		enfant	34
+983	de la Gressière	Guérinais du Pont des Îles	5	5	Divet	Jeanne	30		femme	34
+984	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Marie	4		enfant	34
+985	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Julien	3		enfant	34
+986	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Émilie	2		enfant	34
+987	de la Gressière	Guérinais du Pont des Îles	5	5	Leblais	Joseph	8 mois		enfant	34
+988	de la Gressière	Guérinais du Pont des Îles	5	5	Barbier	Jeanne	23		domestique	34
+989	de la Gressière	Guérinais du Pont des Îles	5	5	Bardoul	Pierre	17		domestique	34
+990	de la Gressière	Guérinais du Pont des Îles	6	6	Pichot	Jeanne	25	journalière	chef de maison	34
+991	de la Gressière	Guérinais du Pont des Îles	7	7	Letort	Louis	61	cultivateur	chef de maison	35
+992	de la Gressière	Guérinais du Pont des Îles	7	7	Gislais	Marie	58		femme	35
+993	de la Gressière	Guérinais du Pont des Îles	7	7	Letort	Louis	25		enfant	35
+994	de la Gressière	Guérinais du Pont des Îles	7	7	Letort	Julien	21		enfant	35
+995	de la Gressière	La Rivière Chauvin	1	1	Urvoy	Jean	46	journalier	chef de maison	35
+996	de la Gressière	La Rivière Chauvin	1	1	Jouan	Marie	42		femme	35
+997	de la Gressière	La Rivière Chauvin	2	2	Lodiau	Marguerite	71	journalière	chef de maison	35
+998	de la Gressière	Pont des Îles	1	1	Urvoy	Jean	58	cultivateur	chef de maison	35
+999	de la Gressière	Pont des Îles	1	1	Terrien	Julienne	50		femme	35
+1000	de la Gressière	Pont des Îles	1	1	Bourdin	Pierre	12		domestique	35
+1001	de la Gressière	Pont des Îles	2	2	Martin	Angélique	63	journalière	chef de maison	35
+1002	de la Gressière	Pont des Îles	2	2	Legendre	François	65		beau-frère	35
+1003	de la Gressière	Pont des Îles	3	3	Gérard	Perrine	52	cultivatrice	chef de maison	35
+1004	de la Gressière	Pont des Îles	3	3	Jaminais	Jean	27		enfant	35
+1005	de la Gressière	Pont des Îles	3	3	Jaminais	Pierre	26		enfant	35
+1006	de la Gressière	Pont des Îles	3	3	Jaminais	René	17		enfant	35
+1007	de la Gressière	Pont des Îles	3	3	Jaminais	Perrine	67		belle-sœur	35
+1008	de la Gressière	Pont des Îles	4	4	Cornu	Pierre	70	journalier	chef de maison	35
+1009	de la Gressière	Pont des Îles	4	4	Cornu	Michelle	34		enfant	35
+1010	de la Gressière	Pont des Îles	5	5	Guionnet	Jean-Baptiste	43	cultivateur	chef de maison	35
+1011	de la Gressière	Pont des Îles	5	5	Hervé	Marie	36		femme	35
+1012	de la Gressière	Pont des Îles	5	5	Guionnet	Jean-Baptiste	12		enfant	35
+1013	de la Gressière	Pont des Îles	5	5	Guionnet	Rose	8		enfant	35
+1014	de la Gressière	Pont des Îles	5	5	Guionnet	Marie	10 mois		enfant	35
+1015	de la Gressière	Pont des Îles	5	5	Horel	Anne-Marie	15		domestique	35
+1016	de la Gressière	Pont des Îles	6	6	Jugedé	Eugène	29	cultivateur	chef de maison	35
+1017	de la Gressière	Pont des Îles	6	6	Terclay	Anne-Marie	31		femme	35
+1018	de la Gressière	Pont des Îles	6	6	Jugedé	Eugénie	4		enfant	35
+1019	de la Gressière	Pont des Îles	6	6	Jugedé	Alexandre	2		enfant	35
+1020	de la Gressière	Pont des Îles	6	6	Mary	Françoise	72		mère	35
+1021	de la Gressière	Pont des Îles	6	6	Jugedé	Jean	43		frère	36
+1022	de la Gressière	Pont des Îles	7	7	Josse	René	46	cultivateur	chef de maison	36
+1023	de la Gressière	Pont des Îles	7	7	Siloret	Marie	32		femme	36
+1024	de la Gressière	Pont des Îles	7	7	Josse	René	3		enfant	36
+1025	de la Gressière	Pont des Îles	7	7	Josse	Marie	2		enfant	36
+1026	de la Gressière	Pont des Îles	7	7	Josse	René	80		père	36
+1027	de la Gressière	Pont des Îles	7	7	Siloret	Julienne	22		domestique	36
+1028	de la Gressière	Pont des Îles	8	8	Guerrier	François	55	cultivateur	chef de maison	36
+1029	de la Gressière	Pont des Îles	8	8	Rialland	Angélique	50		femme	36
+1030	de la Gressière	Pont des Îles	8	8	Guerrier	François	20		enfant	36
+1031	de la Gressière	Pont des Îles	8	8	Guerrier	Jean	19		enfant	36
+1032	de la Gressière	Pont des Îles	8	8	Guerrier	Victoire	18		enfant	36
+1033	de la Gressière	Pont des Îles	8	8	Guerrier	Mélanie	15		enfant	36
+1034	de la Gressière	Pont des Îles	8	8	Guerrier	Angélique	10		enfant	36
+1035	de la Gressière	Pont des Îles	8	8	Rialland	Jean-Louis	47		beau-frère	36
+1036	de la Gressière	La Gressière	1	1	Lizé	Julien	54	cultivateur	chef de maison	36
+1037	de la Gressière	La Gressière	1	1	Ruffé	Françoise	42		femme	36
+1038	de la Gressière	La Gressière	1	1	Lizé	Françoise	13		enfant	36
+1039	de la Gressière	La Gressière	1	1	Lizé	Anne-Marie	11		enfant	36
+1040	de la Gressière	La Gressière	1	1	Lizé	Julien	9		enfant	36
+1041	de la Gressière	La Gressière	1	1	Lizé	Jean-Baptiste	5		enfant	36
+1042	de la Gressière	La Gressière	1	1	Tuard	Pierre	25		domestique	36
+1043	de la Gressière	La Gressière	2	2	Lefeuvre	Jean	42	cultivateur	chef de maison	36
+1044	de la Gressière	La Gressière	2	2	Lemeaux	Jeanne	30		femme	36
+1045	de la Gressière	La Gressière	2	2	Lefeuvre	François	3		enfant	36
+1046	de la Gressière	La Gressière	2	2	Lefeuvre	Jeanne	1		enfant	36
+1047	de la Gressière	La Gressière	2	2	Goude	Jean	29		domestique	36
+1048	de la Gressière	La Gressière	2	2	Lefeuvre	Pierre	11		domestique	36
+1049	de la Gressière	La Gressière	3	3	Cornu	Jean-Marie	32	cultivateur	chef de maison	36
+1050	de la Gressière	La Gressière	3	3	Martel	Françoise	31		femme	36
+1051	de la Gressière	La Gressière	3	3	Cornu	Françoise	15 mois		enfant	37
+1052	de la Gressière	La Gressière	3	3	Romier	Julienne	69		belle-mère	37
+1053	de la Gressière	La Gressière	4	4	Lefeuvre	François	79	cultivateur	chef de maison	37
+1054	de la Gressière	La Gressière	4	4	Ronceray	Marie-Rose	72		femme	37
+1055	de la Gressière	La Gressière	4	4	Lefeuvre	Louise	28		enfant	37
+1056	de la Gressière	La Gressière	4	4	Lefeuvre	Baptiste	26		enfant	37
+1057	de la Gressière	La Gressière	4	4	Lefeuvre	Jean	5		petit-fils	37
+1058	de la Gressière	Chiouzé	1	1	Lefeuvre	René	46	cultivateur	chef de maison	37
+1059	de la Gressière	Chiouzé	1	1	Trihan	Jeanne	47		femme	37
+1060	de la Gressière	Chiouzé	1	1	Lefeuvre	Julienne	13		enfant	37
+1061	de la Gressière	Chiouzé	1	1	Lefeuvre	Rose	11		enfant	37
+1062	de la Gressière	Chiouzé	1	1	Lefeuvre	Françoise	9		enfant	37
+1063	de la Gressière	Chiouzé	1	1	Lefeuvre	François	8		enfant	37
+1064	de la Gressière	Chiouzé	1	1	Lefeuvre	Jean-Marie	5		enfant	37
+1065	de la Gressière	Chiouzé	2	2	Laisné	Françoise	38	journalière	chef de maison	37
+1066	de la Gressière	Chiouzé	2	2	Leblais	Jean-Marie	8		enfant	37
+1067	de la Gressière	Chiouzé	2	2	Leblais	Anne-Marie	6		enfant	37
+1068	de la Gressière	Chiouzé	2	2	Gougeon	Michel	46	tisserand	ouvrier	37
+1069	de la Gressière	Chiouzé	3	3	Houizot	Victoire	41	journalière	chef de maison	37
+1070	de la Gressière	Chiouzé	3	3	Tripon	Louis	15		enfant	37
+1071	de la Gressière	Chiouzé	3	3	Tripon	Joseph	13		enfant	37
+1072	de la Gressière	Chiouzé	3	3	Tripon	François	11		enfant	37
+1073	de la Gressière	Chiouzé	4	4	Massicot	Henri	26	cultivateur	chef de maison	37
+1074	de la Gressière	Chiouzé	4	4	Gobin	Julienne	60		mère	37
+1075	de la Gressière	Chiouzé	5	5	Péniguel	Louis	46	cultivateur	chef de maison	37
+1076	de la Gressière	Chiouzé	5	5	Roinel	Julienne	45		femme	37
+1077	de la Gressière	Chiouzé	5	5	Péniguel	Marie-Louise	10		enfant	37
+1078	de la Gressière	Chiouzé	6	6	Gervais	François	49	cultivateur	chef de maison	37
+1079	de la Gressière	Chiouzé	6	6	Catreux	Françoise	40		femme	37
+1080	de la Gressière	Chiouzé	6	6	Gervais	François	15		enfant	37
+1081	de la Gressière	Chiouzé	6	6	Gervais	Marie-Rose	12		enfant	38
+1082	de la Gressière	Chiouzé	6	6	Gervais	Auguste	10		enfant	38
+1083	de la Gressière	Chiouzé	7	7	Catreux	François	36	cultivateur	chef de maison	38
+1084	de la Gressière	Chiouzé	7	7	Gervais	Jeanne-Marie	38		femme	38
+1085	de la Gressière	Chiouzé	7	7	Catreux	François	10		enfant	38
+1086	de la Gressière	Chiouzé	7	7	Catreux	Philomène	8		enfant	38
+1087	de la Gressière	Chiouzé	7	7	Catreux	Pierre	4		enfant	38
+1088	de la Gressière	Chiouzé	7	7	Catreux	Marie	1		enfant	38
+1089	de la Gressière	Chiouzé	8	8	Marmion	René	51	cultivateur	chef de maison	38
+1090	de la Gressière	Chiouzé	8	8	Marmion	Anne	54		sœur	38
+1091	de la Gressière	Chiouzé	9	9	Trihan	Jacques	40	cultivateur	chef de maison	38
+1092	de la Gressière	Chiouzé	9	9	Gervais	Julienne	33		femme	38
+1093	de la Gressière	Chiouzé	9	9	Trihan	Anne-Marie	7		enfant	38
+1094	de la Gressière	Chiouzé	9	9	Trihan	Mélanie	6		enfant	38
+1095	de la Gressière	Chiouzé	9	9	Trihan	Jean-Marie	5		enfant	38
+1096	de la Gressière	Chiouzé	9	9	Trihan	Alexandre	14 mois		enfant	38
+1097	de la Gressière	La Dévalériais	1	1	Lefeuvre	François	45	cultivateur	chef de maison	38
+1098	de la Gressière	La Dévalériais	1	1	Chauvin	Julienne	40		femme	38
+1099	de la Gressière	La Dévalériais	2	2	Marchand	Julien	54	cultivateur	chef de maison	38
+1100	de la Gressière	La Dévalériais	2	2	Renaud	Marie	33		femme	38
+1101	de la Gressière	La Dévalériais	2	2	Marchand	Marie-Rose	2		enfant	38
+1102	de la Gressière	La Dévalériais	3	3	Pinaud	Jean	60	cultivateur	chef de maison	38
+1103	de la Gressière	La Dévalériais	3	3	Briand	Françoise	51		femme	38
+1104	de la Gressière	La Dévalériais	3	3	Pinaud	Marie	26		enfant	38
+1105	de la Gressière	La Dévalériais	3	3	Pinaud	Françoise	22		enfant	38
+1106	de la Gressière	La Dévalériais	4	4	Garnier	Jean	54	cultivateur	chef de maison	38
+1107	de la Gressière	La Dévalériais	4	4	Morel	Marie	48		femme	38
+1108	de la Gressière	La Dévalériais	4	4	Garnier	Marie	21		enfant	38
+1109	de la Gressière	La Dévalériais	4	4	Garnier	Jean-Marie	20		enfant	38
+1110	de la Gressière	La Dévalériais	5	5	Tripon	Jean	34	cultivateur	chef de maison	38
+1111	de la Gressière	La Dévalériais	5	5	Haubois	Anne-Marie	34		femme	39
+1112	de la Gressière	La Dévalériais	5	5	Tripon	Julien	9		enfant	39
+1113	de la Gressière	La Dévalériais	5	5	Tripon	François	6		enfant	39
+1114	de la Gressière	La Dévalériais	5	5	Tripon	Eugène	5		enfant	39
+1115	de la Gressière	La Dévalériais	6	6	Horel	Renée	42	journalière	chef de maison	39
+1116	de la Gressière	La Dévalériais	6	6	Horel	René	10		enfant	39
+1117	de la Gressière	La Dévalériais	7	7	Briand	Julien	61	cultivateur	chef de maison	39
+1118	de la Gressière	La Dévalériais	7	7	Bossard	Jeanne	49		femme	39
+1119	de la Gressière	La Dévalériais	7	7	Briand	Jean-Marie	20		enfant	39
+1120	de la Gressière	La Dévalériais	7	7	Briand	Louis	14		enfant	39
+1121	de la Gressière	La Dévalériais	7	7	Briand	François	11		enfant	39
+1122	de la Gressière	La Dévalériais	7	7	Briand	Éléonore	7		enfant	39
+1123	de la Gressière	La Dévalériais	8	8	Évain	Jean	51	cultivateur	chef de maison	39
+1124	de la Gressière	La Dévalériais	8	8	Monnier	Julienne	49		femme	39
+1125	de la Gressière	La Dévalériais	8	8	Évain	Pierre	12		enfant	39
+1126	de la Gressière	La Dévalériais	8	8	Évain	François	9		enfant	39
+1127	de la Gressière	La Dévalériais	8	8	Évain	Anne-Marie	8		enfant	39
+1128	de la Gressière	La Dévalériais	9	9	Péniguel	Jean	47	cultivateur	chef de maison	39
+1129	de la Gressière	La Dévalériais	9	9	Évain	Anne-Marie	47		femme	39
+1130	de la Gressière	La Dévalériais	9	9	Péniguel	Jean	9		enfant	39
+1131	de la Gressière	La Dévalériais	10	10	Bily	Jeanne	76	cultivatrice	chef de maison	39
+1132	de la Gressière	La Dévalériais	11	11	Bréger	Jacques	45	cultivateur	chef de maison	39
+1133	de la Gressière	La Dévalériais	11	11	Tripon	Anne	54		femme	39
+1134	de la Gressière	La Dévalériais	12	12	Ségaud	François	72	cultivateur	chef de maison	39
+1135	de la Gressière	La Dévalériais	12	12	Hamon	Julienne	72		femme	39
+1136	de la Gressière	La Dévalériais	12	12	Ségaud	Jeanne	31		enfant	39
+1137	de la Gressière	La Dévalériais	12	12	Ségaud	Julien	30		enfant	39
+1138	de la Gressière	La Dévalériais	13	13	Rondel	François	48	cultivateur	chef de maison	39
+1139	de la Gressière	La Dévalériais	13	13	Gobin	Marie	44		femme	39
+1140	de la Gressière	La Dévalériais	13	13	Rondel	Julien	20		enfant	39
+1141	de la Gressière	La Dévalériais	13	13	Rondel	Marie	18		enfant	40
+1142	de la Gressière	La Dévalériais	13	13	Rondel	Mélanie	16		enfant	40
+1143	de la Gressière	La Dévalériais	13	13	Rondel	Françoise	11		enfant	40
+1144	de la Gressière	La Dévalériais	13	13	Rondel	Julienne	6		enfant	40
+1145	de la Gressière	La Dévalériais	14	14	Burel	Félix	37	cultivateur	chef de maison	40
+1146	de la Gressière	La Dévalériais	14	14	Rouessard	Marie-Joseph	42		femme	40
+1147	de la Gressière	La Dévalériais	15	15	Grandhomme	Jean	50	cultivateur	chef de maison	40
+1148	de la Gressière	La Dévalériais	15	15	Lorant	Françoise	42		femme	40
+1149	de la Gressière	La Dévalériais	15	15	Grandhomme	Joseph	13		enfant	40
+1150	de la Gressière	La Dévalériais	15	15	Grandhomme	Françoise	10		enfant	40
+1151	de la Gressière	La Dévalériais	15	15	Grandhomme	Pierre	8		enfant	40
+1152	de la Gressière	La Dévalériais	15	15	Grandhomme	Jean-Baptiste	4		enfant	40
+1153	de la Gressière	La Dévalériais	16	16	Houizot	Eugène	32	journalier	chef de maison	40
+1154	de la Gressière	La Dévalériais	16	16	Lefeuvre	Marguerite	38		femme	40
+1155	de la Gressière	La Dévalériais	16	16	Houizot	Julien	6		enfant	40
+1156	de la Gressière	La Dévalériais	16	16	Houizot	Jean-Marie	4		enfant	40
+1157	de la Gressière	La Dévalériais	16	16	Houizot	Eugène	2		enfant	40
+1158	de la Gressière	La Dévalériais	16	16	Houizot	François	7 mois		enfant	40
+1159	de la Gressière	La Dévalériais	17	17	Roul	Jean	26	cultivateur	chef de maison	40
+1160	de la Gressière	La Dévalériais	17	17	Roul	Julienne	27		sœur	40
+1161	de la Gressière	La Dévalériais	17	17	Prévert	Adélaïde	11		nièce	40
+1162	de la Gressière	La Dévalériais	18	18	Roul	Julien	31	cultivateur	chef de maison	40
+1163	de la Gressière	La Dévalériais	18	18	Noël	Françoise	33		femme	40
+1164	de la Gressière	La Dévalériais	18	18	Roul	Marie	6 mois		enfant	40
+1165	de la Gressière	La Dévalériais	19	19	Michel	Jean-Baptiste	51	cultivateur	chef de maison	40
+1166	de la Gressière	La Dévalériais	19	19	Esnaud	Perrine	48		femme	40
+1167	de la Gressière	La Dévalériais	19	19	Esnaud	Marie	27		enfant	40
+1168	de la Gressière	La Dévalériais	19	19	Michel	Pierre	26		enfant	40
+1169	de la Gressière	La Dévalériais	19	19	Michel	Françoise	21		enfant	40
+1170	de la Gressière	La Dévalériais	19	19	Michel	Anne-Marie	23		enfant	40
+1171	de la Gressière	La Dévalériais	20	20	Gervais	Julien	41	cultivateur	chef de maison	41
+1172	de la Gressière	La Dévalériais	20	20	Gobin	Marie	40		femme	41
+1173	de la Gressière	La Dévalériais	20	20	Gervais	Marie-Rose	10		enfant	41
+1174	de la Gressière	La Dévalériais	20	20	Gervais	Julien	8		enfant	41
+1175	de la Gressière	La Dévalériais	20	20	Gervais	Jean-Marie	5		enfant	41
+1176	de la Gressière	La Dévalériais	20	20	Gervais	Clémentine	2		enfant	41
+1177	de la Gressière	La Dévalériais	20	20	Jan	Joseph	18		domestique	41
+1178	de la Gressière	La Dévalériais	21	21	Noël	Julien	33	maçon	chef de maison	41
+1179	de la Gressière	La Dévalériais	21	21	Roul	Marie	43		femme	41
+1180	de la Gressière	La Dévalériais	22	22	Gahier	Jacques	65	cultivateur	chef de maison	41
+1181	de la Gressière	La Dévalériais	22	22	Clouet	Marie	71		femme	41
+1182	de la Gressière	La Dévalériais	22	22	Gahier	Julien	38		enfant	41
+1183	de la Gressière	La Dévalériais	22	22	Brochard	Jeanne	26		domestique	41
+1184	de la Gressière	La Dévalériais	22	22	Pouessel	Jean	19		domestique	41
+1185	de la Gressière	La Dévalériais	22	22	Leblais	Marie	4		petite-fille	41
+1186	de la Gressière	La Roulais	1	1	Roul	Louis	71	cultivateur	chef de maison	41
+1187	de la Gressière	La Roulais	1	1	Roul	Julienne	44		enfant	41
+1188	de la Gressière	La Roulais	1	1	Roul	Joseph	27		enfant	41
+1189	de la Gressière	La Roulais	1	1	Guerrier	Pierre	29		domestique	41
+1190	de la Gressière	La Roulais	1	1	Briand	Jeanne	22		domestique	41
+1191	de la Gressière	La Roulais	2	2	Planchais	Pierre	46	cultivateur	chef de maison	41
+1192	de la Gressière	La Roulais	3	3	Morel	Pierre	48	journalier	chef de maison	41
+1193	de la Gressière	La Roulais	3	3	Érard	Anne-Marie	46		femme	41
+1194	de la Gressière	La Roulais	3	3	Morel	Pierre	11		enfant	41
+1195	de la Gressière	La Roulais	3	3	Morel	Jean	2		enfant	41
+1196	de la Gressière	La Roulais	4	4	Planchais	Julien	43	cultivateur	chef de maison	41
+1197	de la Gressière	La Roulais	4	4	Planchais	Louise	46		sœur	41
+1198	de la Gressière	La Roulais	4	4	Mercier	Marie	22		domestique	41
+1199	de la Gressière	La Roulais	4	4	Gouesnard	Pierre	17		domestique	41
+1200	de la Gressière	La Roulais	5	5	Divet	Jean	38	cultivateur	chef de maison	41
+1201	de la Gressière	La Roulais	5	5	Leblais	Anne-Marie	40		femme	42
+1202	de la Gressière	La Roulais	5	5	Divet	Anne-Marie	6		enfant	42
+1203	de la Gressière	La Roulais	5	5	Divet	François	4		enfant	42
+1204	de la Gressière	La Roulais	5	5	Divet	Joseph	3		enfant	42
+1205	de la Gressière	La Roulais	5	5	Divet	Anna	2		enfant	42
+1206	de la Gressière	La Roulais	5	5	Renaudin	Joséphine	21		domestique	42
+1207	de la Gressière	La Roulais	6	6	Daudin	Jean	42	cultivateur	chef de maison	42
+1208	de la Gressière	La Roulais	6	6	Chenuel	Jeanne-Marie	36		femme	42
+1209	de la Gressière	La Roulais	6	6	Daudin	François	11		enfant	42
+1210	de la Gressière	La Roulais	6	6	Daudin	Julien	10		enfant	42
+1211	de la Gressière	La Roulais	6	6	Daudin	Jean-Marie	8		enfant	42
+1212	de la Gressière	La Roulais	6	6	Daudin	Louis	9 mois		enfant	42
+1213	de la Gressière	La Roulais	6	6	Chenuel	Julien	71		beau-père	42
+1214	de la Gressière	La Roulais	7	7	Guénel	Jeanne	57	cultivatrice	chef de maison	42
+1215	de la Gressière	La Roulais	7	7	Fraslin	Marie	34		enfant	42
+1216	de la Gressière	La Roulais	7	7	Fraslin	Rose	31		enfant	42
+1217	de la Gressière	La Roulais	7	7	Fraslin	Jean	28		enfant	42
+1218	de la Gressière	La Roulais	7	7	Morel	Louise	5		petite-fille	42
+1219	de la Gressière	La Roulais	7	7	Morel	Albert	2		petit-fils	42
+1220	de la Gressière	La Roulais	7	7	Bardoul	Louis	15		domestique	42
+1221	de la Gressière	La Roulais	8	8	Roul	Louis	34	journalier	chef de maison	42
+1222	de la Gressière	La Roulais	8	8	Besseiche	Jeanne	28		femme	42
+1223	de la Gressière	La Roulais	9	9	Jauny	François	76	cultivateur	chef de maison	42
+1224	de la Gressière	La Roulais	10	10	Paitel	René	46	cultivateur	chef de maison	42
+1225	de la Gressière	La Roulais	10	10	Bossard	Renée	44		femme	42
+1226	de la Gressière	La Roulais	10	10	Briand	Julien	18		domestique	42
+1227	de la Gressière	La Roulais	11	11	Richomme	Pierre	51	cultivateur	chef de maison	42
+1228	de la Gressière	La Roulais	11	11	Planchais	Marie	49		femme	42
+1229	de la Gressière	La Roulais	11	11	Richomme	Marie	8		enfant	42
+1230	de la Gressière	La Roulais	11	11	Hamon	Jean	14		domestique	42
+1231	de la Gressière	La Roulais	12	12	Jauny	Françoise	64	journalière	chef de maison	43
+1232	de la Gressière	La Roulais	12	12	Jauny	Julienne	61		sœur	43
+1233	de la Gressière	La Roulais	13	13	Dufils	Julienne	53	cultivatrice	chef de maison	43
+1234	de la Gressière	La Roulais	13	13	Robert	Jean	24		enfant	43
+1235	de la Gressière	La Roulais	13	13	Robert	Rose	22		enfant	43
+1236	de la Gressière	La Roulais	14	14	Planchais	François	40	cultivateur	chef de maison	43
+1237	de la Gressière	La Roulais	14	14	Radin	Marie	59		domestique	43
+1238	de la Gressière	La Roulais	15	15	Chevalier	Louis	29	cultivateur	chef de maison	43
+1239	de la Gressière	La Roulais	15	15	Chevé	Anne-Marie	26		femme	43
+1240	de la Gressière	La Roulais	15	15	Chevalier	Anne-Marie	3		enfant	43
+1241	de la Gressière	La Roulais	15	15	Chevalier	Pierre-Marie	9 mois		enfant	43
+1242	de la Gressière	La Roulais	16	16	Bardoul	Julien	44	cultivateur	chef de maison	43
+1243	de la Gressière	La Roulais	16	16	Paistel	Louise	45		femme	43
+1244	de la Gressière	La Roulais	16	16	Bardoul	Julien	11		enfant	43
+1245	de la Gressière	La Roulais	16	16	Bardoul	Jean-Baptiste	9		enfant	43
+1246	de la Gressière	La Roulais	16	16	Bardoul	Joséphine	7		enfant	43
+1247	de la Gressière	La Roulais	17	17	Lefeuvre	Pierre	56	cultivateur	chef de maison	43
+1248	de la Gressière	La Roulais	17	17	Ricoul	Julie	52		femme	43
+1249	de la Gressière	La Roulais	17	17	Lefeuvre	Jean	22		enfant	43
+1250	de la Gressière	La Roulais	17	17	Lefeuvre	Anne-Marie	20		enfant	43
+1251	de la Gressière	La Roulais	17	17	Lefeuvre	François	15		enfant	43
+1252	de la Gressière	La Roulais	17	17	Lefeuvre	Aristide	13		enfant	43
+1253	de la Gressière	La Roulais	18	18	Ablin	Louis	35	cultivateur	chef de maison	43
+1254	de la Gressière	La Roulais	18	18	Gageot	Véronique	36		femme	43
+1255	de la Gressière	La Roulais	18	18	Ablin	Véronique	7		enfant	43
+1256	de la Gressière	La Roulais	18	18	Ablin	Louis	5		enfant	43
+1257	de la Gressière	La Roulais	18	18	Pouessel	Laurent	52		domestique	43
+1258	de la Gressière	La Roulais	18	18	Leparoux	Pierre	18		domestique	43
+1259	de la Gressière	La Roulais	19	19	Lavigne	François	38	cultivateur	chef de maison	43
+1260	de la Gressière	La Roulais	19	19	Évalet	Marie-Joseph	24		femme	43
+1261	de la Gressière	La Roulais	19	19	Lavigne	François	2		enfant	44
+1262	de la Gressière	La Roulais	19	19	Besseiche	Eugénie	23		domestique	44
+1263	de la Gressière	La Hamériais	1	1	Bourdeaud	Perrine	53	cultivatrice	chef de maison	44
+1264	de la Gressière	La Hamériais	1	1	Gendrot	Pierre	30		enfant	44
+1265	de la Gressière	La Hamériais	1	1	Gendrot	Rosalie	26		enfant	44
+1266	de la Gressière	La Hamériais	1	1	Glain	Marie	14		domestique	44
+1267	de la Gressière	La Hamériais	2	2	Chardron	Joseph	57	cultivateur	chef de maison	44
+1268	de la Gressière	Léa [?]	1	1	Leroux	Jean	38	cultivateur	chef de maison	44
+1269	de la Gressière	Léa [?]	1	1	Roul	Perrine	27		femme	44
+1270	de la Gressière	Léa [?]	1	1	Leroux	Jean	8		enfant	44
+1271	de la Gressière	Léa [?]	1	1	Leroux	Marie	7		enfant	44
+1272	de la Gressière	Léa [?]	1	1	Leroux	Rose	1		enfant	44
+1273	de la Gressière	Léa [?]	1	1	Leroux	Eulalie	3 mois		enfant	44
+1274	de la Gressière	Le Gard [?]	1	1	Cornu	Julienne	46	meunière	chef de maison	44
+1275	de la Gressière	Le Gard [?]	1	1	Bretagne	François	21		enfant	44
+1276	de la Gressière	Le Gard [?]	1	1	Bretagne	Jeanne-Marie	19		enfant	44
+1277	de la Gressière	Le Gard [?]	1	1	Bretagne	Célestine	16		enfant	44
+1278	de la Gressière	Le Gard [?]	1	1	Bretagne	Jean-Baptiste	10		enfant	44
+1279	de la Gressière	Le Gard [?]	1	1	Debet	Julien	34		domestique	44
+1280	de la Gressière	Le Gard [?]	1	1	Leroux	Auguste	49		domestique	44
+1281	de la Gressière	Le Gard [?]	1	1	Cornu	Joséphine	7		nièce	44
+1282	de la Groussinais	La Cordais	1	1	Michel	René	28	cultivateur	chef de maison	44
+1283	de la Groussinais	La Cordais	1	1	Morel	Perrine	42		femme	44
+1284	de la Groussinais	La Cordais	1	1	Hamon	Perrine	71		belle-mère	44
+1285	de la Groussinais	La Cordais	2	2	Morel	Jean	62	cultivateur	chef de maison	44
+1286	de la Groussinais	La Cordais	2	2	Morel	Jean	20		enfant	44
+1287	de la Groussinais	La Cordais	2	2	Masson	Louise	25		domestique	44
+1288	de la Groussinais	La Cordais	3	3	Ségaud	Perrine	65	cultivatrice	chef de maison	44
+1289	de la Groussinais	La Cordais	3	3	Bouhours	Marie	39		enfant	44
+1290	de la Groussinais	La Cordais	3	3	Bouhours	Françoise	29		enfant	44
+1291	de la Groussinais	La Cordais	3	3	Seillet	Pierre	20		domestique	45
+1292	de la Groussinais	La Cordais	4	4	Briand	François	40	cultivateur	chef de maison	45
+1293	de la Groussinais	La Cordais	4	4	Laurent	Julienne	30		femme	45
+1294	de la Groussinais	La Cordais	4	4	Briand	François	1		enfant	45
+1295	de la Groussinais	La Cordais	5	5	Laurent	Anne	57	cultivatrice	chef de maison	45
+1296	de la Groussinais	La Cordais	5	5	Ségaud	Julienne	24		enfant	45
+1297	de la Groussinais	La Cordais	6	6	Laurent	Pierre	29	cultivateur	chef de maison	45
+1298	de la Groussinais	La Cordais	6	6	Bourdeaud	Marie	27		femme	45
+1299	de la Groussinais	La Cordais	7	7	Roul	François	32	cantonnier	chef de maison	45
+1300	de la Groussinais	La Cordais	7	7	Roul	Marie	11		enfant	45
+1301	de la Groussinais	La Cordais	7	7	Roul	Anastasie	7		enfant	45
+1302	de la Groussinais	La Cordais	7	7	Roul	Jean-Marie	5		enfant	45
+1303	de la Groussinais	La Cordais	7	7	Roul	Célestine	2		enfant	45
+1304	de la Groussinais	La Cordais	8	8	Ségaud	Louis	67	cultivateur	chef de maison	45
+1305	de la Groussinais	La Cordais	9	9	Grandhomme	Joseph	35	cultivateur	chef de maison	45
+1306	de la Groussinais	La Cordais	9	9	Grégoire	Jeanne	31		femme	45
+1307	de la Groussinais	La Cordais	9	9	Grandhomme	Jean	4		enfant	45
+1308	de la Groussinais	La Cordais	9	9	Grandhomme	Joseph	1		enfant	45
+1309	de la Groussinais	La Cordais	10	10	Baudu	Julien	37	couvreur	chef de maison	45
+1310	de la Groussinais	La Cordais	11	11	Roux	Julien	45	cultivateur	chef de maison	45
+1311	de la Groussinais	La Cordais	11	11	Ladrière	Lucie	30		femme	45
+1312	de la Groussinais	La Cordais	11	11	Roux	Lucien	12		enfant	45
+1313	de la Groussinais	La Cordais	11	11	Roux	Alphonse	10		enfant	45
+1314	de la Groussinais	La Cordais	11	11	Roux	Marie	8		enfant	45
+1315	de la Groussinais	La Cordais	11	11	Roux	Pierre	5		enfant	45
+1316	de la Groussinais	La Cordais	11	11	Roux	Stéphane	17 mois		enfant	45
+1317	de la Groussinais	La Cordais	12	12	Javel	Julien	26	cultivateur	chef de maison	45
+1318	de la Groussinais	La Cordais	12	12	Ségaud	Philomène	25		femme	45
+1319	de la Groussinais	La Cordais	12	12	Javel	Léon	2		enfant	45
+1320	de la Groussinais	La Cordais	12	12	Chevalier	Marie	12		domestique	45
+1321	de la Groussinais	La Mingais	1	1	Gobin	François	34	cultivateur	chef de maison	46
+1322	de la Groussinais	La Mingais	1	1	Chevalier	Anne-Marie	29		femme	46
+1323	de la Groussinais	La Mingais	1	1	Gobin	François	6		enfant	46
+1324	de la Groussinais	La Mingais	1	1	Gobin	Anne-Marie	5		enfant	46
+1325	de la Groussinais	La Mingais	1	1	Gobin	Pierre	4		enfant	46
+1326	de la Groussinais	La Mingais	1	1	Gobin	Clémentine	2		enfant	46
+1327	de la Groussinais	La Mingais	2	2	Tessier	Jean	48	cultivateur	chef de maison	46
+1328	de la Groussinais	La Mingais	2	2	Véron	Marie	29		femme	46
+1329	de la Groussinais	La Mingais	2	2	Tessier	Marie	7		enfant	46
+1330	de la Groussinais	La Mingais	2	2	Saulnier	Jacques	20		domestique	46
+1331	de la Groussinais	La Mingais	3	3	Érard	Pierre	49	cultivateur	chef de maison	46
+1332	de la Groussinais	La Mingais	3	3	Poulain	Julienne	50		femme	46
+1333	de la Groussinais	La Mingais	3	3	Érard	Julienne	15		enfant	46
+1334	de la Groussinais	La Mingais	3	3	Érard	Pierre	12		enfant	46
+1335	de la Groussinais	La Mingais	3	3	Érard	Julien	9		enfant	46
+1336	de la Groussinais	La Mingais	4	4	Chevalier	François	52	cultivateur	chef de maison	46
+1337	de la Groussinais	La Mingais	4	4	Déhys	Angélique	37		femme	46
+1338	de la Groussinais	La Mingais	4	4	Chevalier	Julienne	9		enfant	46
+1339	de la Groussinais	La Mingais	4	4	Chevalier	Françoise	8		enfant	46
+1340	de la Groussinais	La Mingais	4	4	Chevalier	François	5		enfant	46
+1341	de la Groussinais	La Mingais	4	4	Chevalier	Hélène	3		enfant	46
+1342	de la Groussinais	La Mingais	5	5	Ribot	Joséphine	50	cultivatrice	chef de maison	46
+1343	de la Groussinais	La Mingais	5	5	Morice	Pierre	26		enfant	46
+1344	de la Groussinais	La Mingais	5	5	Morice	Anne-Marie	14		enfant	46
+1345	de la Groussinais	La Mingais	5	5	Morice	Marie	17 mois		enfant	46
+1346	de la Groussinais	La Mingais	6	6	Nourry	Pierre	59	cultivateur	chef de maison	46
+1347	de la Groussinais	La Mingais	6	6	Guiheux	Anne-Marie	36		femme	46
+1348	de la Groussinais	La Mingais	6	6	Nourry	Marie	11		enfant	46
+1349	de la Groussinais	La Mingais	6	6	Nourry	Joséphine	9		enfant	46
+1350	de la Groussinais	La Mingais	6	6	Nourry	Pierre	7		enfant	46
+1351	de la Groussinais	La Mingais	6	6	Nourry	Auguste	5		enfant	47
+1352	de la Groussinais	La Mingais	6	6	Nourry	Léon	2		enfant	47
+1353	de la Groussinais	La Mingais	6	6	Guiheux	Anne-Marie	17		enfant	47
+1354	de la Groussinais	La Mingais	7	7	Menuet	François	48	journalier	chef de maison	47
+1355	de la Groussinais	La Mingais	7	7	Laurince	Louise	55		femme	47
+1356	de la Groussinais	La Mingais	7	7	Menuet	Édouard	14		enfant	47
+1357	de la Groussinais	La Mingais	8	8	Guerrier	René	66	journalier	chef de maison	47
+1358	de la Groussinais	La Mingais	8	8	Halet	Marie	51		femme	47
+1359	de la Groussinais	La Mingais	8	8	Guerrier	Joséphine	24		enfant	47
+1360	de la Groussinais	La Mingais	8	8	Guerrier	Julien	13		enfant	47
+1361	de la Groussinais	La Mingais	9	9	Joussé	Angélique	68	cultivatrice	chef de maison	47
+1362	de la Groussinais	La Mingais	9	9	Leroux	Julien	31		enfant	47
+1363	de la Groussinais	La Mingais	9	9	Leroux	Marie	27		enfant	47
+1364	de la Groussinais	La Mingais	10	10	Guibert	René	28	cultivateur	chef de maison	47
+1365	de la Groussinais	La Mingais	10	10	Guibert	Perrine	72		tante	47
+1366	de la Groussinais	La Mingais	10	10	Morice	Auguste	15		domestique	47
+1367	de la Groussinais	La Mingais	11	11	Jouan	Jean	56	cultivateur	chef de maison	47
+1368	de la Groussinais	La Mingais	11	11	Briand	Angélique	53		femme	47
+1369	de la Groussinais	La Mingais	11	11	Jouan	Jeanne-Marie	16		enfant	47
+1370	de la Groussinais	La Mingais	11	11	Jouan	Pierre	14		enfant	47
+1371	de la Groussinais	La Mingais	11	11	Jouan	Angélique	13		enfant	47
+1372	de la Groussinais	La Mingais	12	12	Javel	Julien	54	cultivateur	chef de maison	47
+1373	de la Groussinais	La Mingais	12	12	Aubry	Michelle	51		femme	47
+1374	de la Groussinais	La Mingais	12	12	Paînel	Julien	31		gendre	47
+1375	de la Groussinais	La Mingais	12	12	Javel	Marie	29		femme	47
+1376	de la Groussinais	La Mingais	12	12	Javel	Adélaïde	16		enfant	47
+1377	de la Groussinais	La Mingais	12	12	Javel	Anne-Marie	13		enfant	47
+1378	de la Groussinais	La Mingais	12	12	Javel	Émile	10		enfant	47
+1379	de la Groussinais	La Mingais	12	12	Javel	François	5		enfant	47
+1380	de la Groussinais	La Mingais	13	13	Hoguet	Julien	67	cultivateur	chef de maison	47
+1381	de la Groussinais	La Mingais	13	13	Menuet	Julienne	47		femme	48
+1382	de la Groussinais	La Mingais	13	13	Hoguet	Julienne	25		enfant	48
+1383	de la Groussinais	La Mingais	13	13	Hoguet	Alexandre	19		enfant	48
+1384	de la Groussinais	La Mingais	13	13	Hoguet	Pierre	14		enfant	48
+1385	de la Groussinais	La Mingais	13	13	Hoguet	Jean-Baptiste	10		enfant	48
+1386	de la Groussinais	La Mingais	14	14	Tuard	Julien	32	cultivateur	chef de maison	48
+1387	de la Groussinais	La Mingais	14	14	Tuard	Anne-Marie	25		femme	48
+1388	de la Groussinais	La Mingais	14	14	Tuard	Julien	5		enfant	48
+1389	de la Groussinais	La Mingais	14	14	Tuard	Marie	3		enfant	48
+1390	de la Groussinais	La Mingais	15	15	Leblais	Perrine	52	cultivatrice	chef de maison	48
+1391	de la Groussinais	La Mingais	15	15	Roul	Anne-Marie	25	tailleuse	enfant	48
+1392	de la Groussinais	La Mingais	15	15	Leroux	Anne-Marie	5		petite-fille	48
+1393	de la Groussinais	La Mingais	15	15	Guérard	Marie	15		ouvrière	48
+1394	de la Groussinais	La Mingais	16	16	Herrouin	Julien	46	journalier	chef de maison	48
+1395	de la Groussinais	La Mingais	16	16	Renaud	Mélanie	41		femme	48
+1396	de la Groussinais	La Mingais	16	16	Herrouin	Julien	12		enfant	48
+1397	de la Groussinais	La Mingais	16	16	Herrouin	François	4		enfant	48
+1398	de la Groussinais	La Druchère	1	1	Richomme	Julien	43	cultivateur	chef de maison	48
+1399	de la Groussinais	La Druchère	1	1	Marsac	Marie	42		femme	48
+1400	de la Groussinais	La Druchère	1	1	Richomme	Pierre	14		enfant	48
+1401	de la Groussinais	La Druchère	1	1	Richomme	Adèle	11		enfant	48
+1402	de la Groussinais	La Druchère	1	1	Richomme	Julien	10		enfant	48
+1403	de la Groussinais	La Druchère	1	1	Richomme	Louis	9		enfant	48
+1404	de la Groussinais	La Druchère	1	1	Richomme	Anne-Marie	6		enfant	48
+1405	de la Groussinais	La Druchère	1	1	Richomme	Marie-Joseph	3		enfant	48
+1406	de la Groussinais	La Druchère	2	2	Déhys	Mathurin	62	maçon	chef de maison	48
+1407	de la Groussinais	La Druchère	2	2	Déhys	Louis	33		enfant	48
+1408	de la Groussinais	La Druchère	3	3	Letournel	Julienne	60	journalière	chef de maison	48
+1409	de la Groussinais	La Druchère	4	4	Tuard	Michel	25	cultivateur	chef de maison	48
+1410	de la Groussinais	L'Hôtel-au-Roux	1	1	Rabu	Julien	31	maçon	chef de maison	48
+1411	de la Groussinais	L'Hôtel-au-Roux	1	1	Dubois	Victoire	31		femme	49
+1412	de la Groussinais	L'Hôtel-au-Roux	1	1	Rabu	Auguste	3		enfant	49
+1413	de la Groussinais	L'Hôtel-au-Roux	1	1	Rabu	Jean-Baptiste	2		enfant	49
+1414	de la Groussinais	La Groussinais	1	1	Hamon	Jean	52	journalier	chef de maison	49
+1415	de la Groussinais	La Groussinais	1	1	Érard	Perrine	56		femme	49
+1416	de la Groussinais	La Groussinais	2	2	Leray	Jeanne-Marie	56	journalière	chef de maison	49
+1417	de la Groussinais	La Groussinais	3	3	Langouet	Jeanne	62	journalière	chef de maison	49
+1418	de la Groussinais	La Groussinais	4	4	Saudrais	Jean	56	cultivateur	chef de maison	49
+1419	de la Groussinais	La Groussinais	4	4	Bréger	Marie	55		femme	49
+1420	de la Groussinais	La Groussinais	4	4	Saudrais	Joseph	22		enfant	49
+1421	de la Groussinais	La Groussinais	4	4	Saudrais	Jean	21		enfant	49
+1422	de la Groussinais	La Groussinais	4	4	Saudrais	Pierre	18		enfant	49
+1423	de la Groussinais	La Groussinais	5	5	Bourgeois	Aristide	25	menuisier	chef de maison	49
+1424	de la Groussinais	La Groussinais	5	5	Houizot	Jeanne	28		femme	49
+1425	de la Groussinais	La Groussinais	5	5	Bourgeois	Marie-Joseph	6		enfant	49
+1426	de la Groussinais	La Groussinais	5	5	Bourgeois	Marie-Louise	4		enfant	49
+1427	de la Groussinais	La Groussinais	5	5	Bourgeois	Albertine	2		enfant	49
+1428	de la Groussinais	La Groussinais	6	6	Bouhours	Julien	34	cultivateur	chef de maison	49
+1429	de la Groussinais	La Groussinais	6	6	Tuard	Françoise	34		femme	49
+1430	de la Groussinais	La Groussinais	6	6	Bouhours	Louis	9		enfant	49
+1431	de la Groussinais	La Groussinais	6	6	Bouhours	Jean	7		enfant	49
+1432	de la Groussinais	La Groussinais	6	6	Bouhours	Marie	5		enfant	49
+1433	de la Groussinais	La Groussinais	7	7	Poligné	Pierre	34	cultivateur	chef de maison	49
+1434	de la Groussinais	La Groussinais	7	7	Moineau	Julienne	25		femme	49
+1435	de la Groussinais	La Groussinais	7	7	Poligné	Louis	3		enfant	49
+1436	de la Groussinais	La Groussinais	7	7	Tessier	Pierre	15		domestique	49
+1437	de la Groussinais	La Groussinais	8	8	Bouhours	Louis	41	cultivateur	chef de maison	49
+1438	de la Groussinais	La Groussinais	8	8	Lorant	Jeanne	37		femme	49
+1439	de la Groussinais	La Groussinais	8	8	Bouhours	Michel	13		enfant	49
+1440	de la Groussinais	La Groussinais	8	8	Bouhours	Marie	11		enfant	49
+1441	de la Groussinais	La Groussinais	8	8	Bouhours	Julien	8		enfant	50
+1442	de la Groussinais	La Groussinais	8	8	Bouhours	Eulalie	5		enfant	50
+1443	de la Groussinais	La Groussinais	8	8	Bouhours	Anne	3		enfant	50
+1444	de la Groussinais	La Groussinais	8	8	Bouhours	Julienne	8 mois		enfant	50
+1445	de la Groussinais	La Groussinais	9	9	Amossé	François	32	cultivateur	chef de maison	50
+1446	de la Groussinais	La Groussinais	9	9	Halet	Julienne	34		femme	50
+1447	de la Groussinais	La Groussinais	9	9	Amossé	Jean	8		enfant	50
+1448	de la Groussinais	La Groussinais	9	9	Amossé	François	1		enfant	50
+1449	de la Groussinais	La Groussinais	9	9	Amossé	Anne-Marie	2		enfant	50
+1450	de la Groussinais	La Groussinais	9	9	Halet	Anne	46		belle-sœur	50
+1451	de la Groussinais	La Groussinais	9	9	Halet	Julien	44		beau-frère	50
+1452	de la Groussinais	La Groussinais	9	9	Richomme	François	25		domestique	50
+1453	de la Groussinais	La Groussinais	10	10	Gouesnard	Louis	46	cultivateur	chef de maison	50
+1454	de la Groussinais	La Groussinais	10	10	Blouin	Jeanne	50		femme	50
+1455	de la Groussinais	La Groussinais	10	10	Gouesnard	Auguste	8		enfant	50
+1456	de la Groussinais	La Groussinais	10	10	Gouesnard	Louis	5		enfant	50
+1457	de la Groussinais	La Groussinais	11	11	Lorant	Julien	46	cultivateur	chef de maison	50
+1458	de la Groussinais	La Groussinais	11	11	Lorant	François	19		enfant	50
+1459	de la Groussinais	La Groussinais	11	11	Lorant	Françoise	13		enfant	50
+1460	de la Groussinais	La Groussinais	12	12	Genêt	Jean	42	cultivateur	chef de maison	50
+1461	de la Groussinais	La Groussinais	12	12	Houizot	Julienne	38		femme	50
+1462	de la Groussinais	La Groussinais	12	12	Genêt	Marie	11		enfant	50
+1463	de la Groussinais	La Groussinais	12	12	Genêt	Julienne	9		enfant	50
+1464	de la Groussinais	La Groussinais	12	12	Genêt	Marie-Rose	7		enfant	50
+1465	de la Groussinais	La Groussinais	12	12	Genêt	Anne-Marie	6		enfant	50
+1466	de la Groussinais	La Groussinais	12	12	Genêt	Joséphine	2		enfant	50
+1467	de la Groussinais	La Groussinais	13	13	Harrouet	Pierre	33	cultivateur	chef de maison	50
+1468	de la Groussinais	La Groussinais	13	13	Roul	Marie	43		femme	50
+1469	de la Groussinais	La Groussinais	13	13	Harrouet	Pierre-Marie	5		enfant	50
+1470	de la Groussinais	La Groussinais	13	13	Harrouet	Jean-Baptiste	2		enfant	50
+1471	de la Groussinais	La Groussinais	14	14	Roul	Louis	33	cultivateur	chef de maison	51
+1472	de la Groussinais	La Groussinais	14	14	Mercier	Anne-Marie	30		femme	51
+1473	de la Groussinais	La Groussinais	14	14	Roul	François	3		enfant	51
+1474	de la Groussinais	La Groussinais	15	15	Planchais	Jean	47	cultivateur	chef de maison	51
+1475	de la Groussinais	La Groussinais	15	15	Lefrêche	Julienne	44		femme	51
+1476	de la Groussinais	La Groussinais	15	15	Planchais	François	16		enfant	51
+1477	de la Groussinais	La Groussinais	15	15	Planchais	Jean	15		enfant	51
+1478	de la Groussinais	La Groussinais	15	15	Planchais	Joseph	14		enfant	51
+1479	de la Groussinais	La Groussinais	15	15	Planchais	Isidore	7		enfant	51
+1480	de la Groussinais	La Minière	1	1	Lavigne	Louis	58	cultivateur	chef de maison	51
+1481	de la Groussinais	La Minière	1	1	Ribot	Françoise	44		femme	51
+1482	de la Groussinais	La Minière	1	1	Lavigne	Joseph	17		enfant	51
+1483	de la Groussinais	La Minière	1	1	Lavigne	Anne-Marie	15		enfant	51
+1484	de la Groussinais	La Minière	1	1	Lavigne	Louis	12		enfant	51
+1485	de la Groussinais	La Minière	1	1	Voland	Angélique	23		domestique	51
+1486	de la Groussinais	La Minière	2	2	Morel	Jean	45	cultivateur	chef de maison	51
+1487	de la Groussinais	La Minière	2	2	Ernaud	Jeanne	38		femme	51
+1488	de la Groussinais	La Minière	2	2	Morel	Marie	10		enfant	51
+1489	de la Groussinais	La Minière	2	2	Morel	Eulalie	9		enfant	51
+1490	de la Groussinais	La Minière	2	2	Morel	Louise	7		enfant	51
+1491	de la Groussinais	La Minière	2	2	Morel	Auguste	4		enfant	51
+1492	de la Groussinais	La Minière	2	2	Morel	Joséphine	2		enfant	51
+1493	de la Groussinais	La Minière	3	3	Paillusson	Louis	54	cultivateur	chef de maison	51
+1494	de la Groussinais	La Minière	3	3	Landais	Agathe	51		femme	51
+1495	de la Groussinais	La Minière	3	3	Paillusson	Marie	26		enfant	51
+1496	de la Groussinais	La Minière	3	3	Paillusson	Louis	21		enfant	51
+1497	de la Groussinais	La Minière	3	3	Paillusson	Mélanie	16		enfant	51
+1498	de la Groussinais	La Minière	3	3	Paillusson	Rose	14		enfant	51
+1499	de la Groussinais	La Minière	3	3	Paillusson	Jean-Baptiste	10		enfant	51
+1500	de la Groussinais	La Minière	4	4	Roul	François	40	cultivateur	chef de maison	51
+1501	de la Groussinais	La Minière	4	4	Roul	Julien	9		enfant	52
+1502	de la Groussinais	La Minière	4	4	Roul	Françoise	8		enfant	52
+1503	de la Groussinais	La Minière	4	4	Roul	Julienne	7		enfant	52
+1504	de la Groussinais	La Minière	4	4	Roul	François	4		enfant	52
+1505	de la Groussinais	La Minière	4	4	Phelippot	Jeanne	25		enfant	52
+1506	de la Groussinais	La Minière	5	5	Bretagne	Julien	40	cultivateur	chef de maison	52
+1507	de la Groussinais	La Minière	5	5	Giboire	Marie	36		femme	52
+1508	de la Groussinais	La Minière	5	5	Bretagne	Julien	12		enfant	52
+1509	de la Groussinais	La Minière	5	5	Bretagne	Angèle	15		enfant	52
+1510	de la Groussinais	La Minière	5	5	Bretagne	Marie-Joseph	8		enfant	52
+1511	de la Groussinais	La Minière	5	5	Bretagne	Marie-Rose	4		enfant	52
+1512	de la Groussinais	La Minière	5	5	Bretagne	Joseph	13 mois		enfant	52
+1513	de la Groussinais	La Minière	5	5	Giboire	Michel	73		beau-père	52
+1514	de la Groussinais	La Minière	5	5	Bretagne	Anne-Marie	84		mère	52
+1515	de la Groussinais	La Minière	6	6	Hamon	Anne-Marie	52	cultivatrice	chef de maison	52
+1516	de la Groussinais	La Minière	6	6	Delalande	Auguste	28		gendre	52
+1517	de la Groussinais	La Minière	6	6	Lavigne	Louise	23		femme	52
+1518	de la Groussinais	La Minière	6	6	Seillet	François	27		domestique	52
+1519	de la Groussinais	La Minière	6	6	Tessier	Marie	14		domestique	52
+1520	de la Groussinais	La Minière	7	7	Voland	Pierre	28	cultivateur	chef de maison	52
+1521	de la Groussinais	La Minière	7	7	Paillusson	Louise	24		femme	52
+1522	de la Groussinais	La Minière	8	8	Moineau	Perrine	63	cultivatrice	chef de maison	52
+1523	de la Groussinais	La Minière	9	9	Denis	René	53	cultivateur	chef de maison	52
+1524	de la Groussinais	La Minière	9	9	Voland	Julienne	42		femme	52
+1525	de la Groussinais	La Minière	9	9	Denis	François	21		enfant	52
+1526	de la Groussinais	La Minière	9	9	Denis	Julienne	17		enfant	52
+1527	de la Groussinais	La Minière	9	9	Denis	Marie	14		enfant	52
+1528	de la Groussinais	La Minière	9	9	Denis	Pierre	12		enfant	52
+1529	de la Groussinais	La Minière	9	9	Denis	Julien	8		enfant	52
+1530	de la Groussinais	La Minière	9	9	Denis	Louis	5		enfant	52
+1531	de la Groussinais	La Minière	9	9	Denis	Émile	5		enfant	53
+1532	de la Groussinais	La Minière	9	9	Denis	Félix	4 mois		enfant	53
+1533	de la Groussinais	La Minière	10	10	Lemasson	Constant	30	cultivateur	chef de maison	53
+1534	de la Groussinais	La Minière	10	10	Lemasson	Marie	44		sœur	53
+1535	de la Groussinais	La Minière	10	10	Lévêque	Marie	14		nièce	53
+1536	de la Groussinais	La Minière	11	11	Lebreton	Julien	44	cultivateur	chef de maison	53
+1537	de la Groussinais	La Minière	11	11	Gageot	Perrine	38		femme	53
+1538	de la Groussinais	La Minière	11	11	Lebreton	Marie	14		enfant	53
+1539	de la Groussinais	La Minière	11	11	Lebreton	Perrine	13		enfant	53
+1540	de la Groussinais	La Minière	11	11	Lebreton	Julien	12		enfant	53
+1541	de la Groussinais	La Minière	11	11	Lebreton	Jean	11		enfant	53
+1542	de la Groussinais	La Minière	11	11	Lebreton	Mélanie	8		enfant	53
+1543	de la Groussinais	La Minière	11	11	Lebreton	Élisabeth	6		enfant	53
+1544	de la Groussinais	La Minière	11	11	Ripaud	François	26		domestique	53
+1545	de la Groussinais	La Minière	11	11	Lélan	Pierre	20		domestique	53
+1546	de la Groussinais	La Minière	12	12	Friot	Jean	39	cultivateur	chef de maison	53
+1547	de la Groussinais	La Minière	12	12	Lefrêche	Jeanne	40		femme	53
+1548	de la Groussinais	La Minière	12	12	Friot	Marie	10		enfant	53
+1549	de la Groussinais	La Minière	12	12	Friot	Émilie	9		enfant	53
+1550	de la Groussinais	La Minière	12	12	Friot	Jean-Marie	6		enfant	53
+1551	de la Groussinais	La Minière	12	12	Friot	Julien	4		enfant	53
+1552	de la Groussinais	La Minière	12	12	Friot	Anne-Marie	3		enfant	53
+1553	de la Groussinais	La Minière	12	12	Tuard	Perrine	84		belle-mère	53
+1554	de la Groussinais	La Minière	12	12	Morel	Jean	15		domestique	53
+1555	de la Groussinais	La Minière	13	13	Michel	Isidore	46	cultivateur	chef de maison	53
+1556	de la Groussinais	La Minière	13	13	Bouvais	Michelle	56		domestique	53
+1557	de la Groussinais	La Minière	14	14	Seillet	Pierre	62	journalier	chef de maison	53
+1558	de la Groussinais	La Minière	14	14	Yvon	Mathurine	64		femme	53
+1559	de la Groussinais	La Minière	14	14	Seillet	Philomène	24	tailleuse	enfant	53
+1560	de la Groussinais	La Minière	14	14	Bretagne	Célestine	15		ouvrière	53
+1561	de la Groussinais	La Minière	15	15	Lecoq	François	65	journalier	chef de maison	54
+1562	de la Groussinais	La Minière	15	15	Hardy	Anne-Marie	61		femme	54
+1563	de la Groussinais	La Minière	16	16	Hamon	Pierre	49	cultivateur	chef de maison	54
+1564	de la Groussinais	La Minière	16	16	Latête	Gabrielle	46		femme	54
+1565	de la Groussinais	La Minière	16	16	Hamon	Joséphine	21		enfant	54
+1566	de la Groussinais	La Minière	16	16	Hamon	Jean-Marie	15		enfant	54
+1567	de la Groussinais	La Minière	16	16	Hamon	Anne-Marie	10		enfant	54
+1568	de la Groussinais	La Minière	16	16	Hamon	Pierre	8		enfant	54
+1569	de la Groussinais	La Rouerie	1	1	Gaudin	Joseph	40	cultivateur	chef de maison	54
+1570	de la Groussinais	La Rouerie	1	1	Couriole	Philomène	28		femme	54
+1571	de la Groussinais	La Rouerie	1	1	Gaudin	Philomène	9		enfant	54
+1572	de la Groussinais	La Rouerie	1	1	Gaudin	Joséphine	7		enfant	54
+1573	de la Groussinais	La Rouerie	1	1	Gaudin	Joseph	6		enfant	54
+1574	de la Groussinais	La Rouerie	1	1	Gaudin	Michel	2		enfant	54
+1575	de la Groussinais	La Rouerie	1	1	Gaudin	Anne-Marie	8 jours		enfant	54
+1576	de la Groussinais	La Rouerie	1	1	Fratel	Alexis	19		domestique	54
+1577	de la Groussinais	La Rouerie	2	2	Gaudin	Michel	69	cultivateur	chef de maison	54
+1578	de la Groussinais	La Rouerie	2	2	Guihard	Joséphine	79		femme	54
+1579	de la Groussinais	La Rouerie	2	2	Gaudin	Joséphine	46		enfant	54
+1580	de la Groussinais	La Rouerie	2	2	Jambu	Marie	14		enfant	54
+1581	de la Groussinais	La Rouerie	2	2	Guérin	François	26		domestique	54
+1582	de la Groussinais	L'Omerais	1	1	Parthenay	Anne	66	cultivatrice	chef de maison	54
+1583	de la Groussinais	L'Omerais	1	1	Lelièvre	François	36		enfant	54
+1584	de la Groussinais	L'Omerais	1	1	Aubry	Françoise	32		femme	54
+1585	de la Groussinais	L'Omerais	1	1	Lelièvre	Pierre	26		enfant	54
+1586	de la Groussinais	L'Omerais	1	1	Lelièvre	Perrine	20		enfant	54
+1587	de la Groussinais	L'Omerais	1	1	Lelièvre	Rose	10		enfant	54
+1588	de la Groussinais	L'Omerais	1	1	Lelièvre	François	8		enfant	54
+1589	de la Groussinais	L'Omerais	1	1	Lelièvre	Joseph	5		enfant	54
+1590	de la Groussinais	L'Omerais	1	1	Lelièvre	Angèle	10 mois		enfant	54
