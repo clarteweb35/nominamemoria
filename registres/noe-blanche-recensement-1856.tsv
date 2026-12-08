@@ -1,0 +1,747 @@
+n	quartier	hameau	maison	menage	nom	prenoms	age	profession	situation	vue
+1		Bourg de Noë-Blanche		1	Simon	Emmanuel	52	curé	chef	2
+2		Bourg de Noë-Blanche		1	Jauchoux [?]	François	28	vicaire [?]	vicaire	2
+3		Bourg de Noë-Blanche		1	Philipart	Narcisse	29	domestique	domestique	2
+4		Bourg de Noë-Blanche		1	Pellier	Gilette	47	domestique	domestique	2
+5		Bourg de Noë-Blanche		2	Amice	Louis	64	laboureur	chef	2
+6		Bourg de Noë-Blanche		2	Bouriot	Françoise	64		sa femme	2
+7		Bourg de Noë-Blanche		2	Amice	Anne	21		leur fille aînée	2
+8		Bourg de Noë-Blanche		2	Amice	Marie	20		leur fille cadette	2
+9		Bourg de Noë-Blanche		2	Oriévette [?]	Joséphine	43	domestique	domestique	2
+10		Bourg de Noë-Blanche		3	Basille	Perrine	46	tisserande	chef	2
+11		Bourg de Noë-Blanche		3	Basille	Julien	75		son père	2
+12		Bourg de Noë-Blanche		4	Monnier	Julien	37	[meunier ?] (qualité illisible)	chef	2
+13		Bourg de Noë-Blanche		4	Boulier	Perrine	31		sa femme	2
+14		Bourg de Noë-Blanche		4	Monnier	Perrine	4		leur fille aînée	2
+15		Bourg de Noë-Blanche		4	Monnier	Julienne	2		leur fille cadette	2
+16		Bourg de Noë-Blanche		4	Judais [?]	Julienne	7? [71 ?]		mère de l'épouse [?]	2
+17		Bourg de Noë-Blanche		4	Monnier	Julienne	38	domestique	domestique	2
+18		Bourg de Noë-Blanche		5	Briand veuve Péraud	Renée	41	cultivatrice	chef	2
+19		Bourg de Noë-Blanche		5	Péraud	Françoise	10		sa fille	2
+20		Bourg de Noë-Blanche		5	Péraud	Joseph-Marie	7		son fils	2
+21		Bourg de Noë-Blanche		6	Robert	Julienne	34	lingère	chef	2
+22		Bourg de Noë-Blanche		6	Robert	Julienne	11		sa nièce	2
+23		Bourg de Noë-Blanche		6	Pellier	Anne	15	apprentie	apprentie	2
+24		Bourg de Noë-Blanche		7	Chapin	Jean	41	charpentier	chef	2
+25		Bourg de Noë-Blanche		7	Portais [?]	Angélique	49		sa femme	2
+26		Bourg de Noë-Blanche		7	Chapin	Julien	13		leur fils aîné	2
+27		Bourg de Noë-Blanche		7	Chapin	Joseph	10		leur fils cadet	2
+28		Bourg de Noë-Blanche		8	Guilonnais [Guillonnais ?]	Pierre	41	laboureur	chef	2
+29		Bourg de Noë-Blanche		8	Bouchard	Gilette	37		sa femme	2
+30		Bourg de Noë-Blanche		8	Guilonnais	Gilette	13		leur fille aînée	2
+31		Bourg de Noë-Blanche		8	Guilonnais	Jeanne	10		leur fille cadette	3
+32		Bourg de Noë-Blanche		8	Guilonnais	Pierre	9		leur fils aîné	3
+33		Bourg de Noë-Blanche		8	Guilonnais	François	5		leur fils cadet	3
+34		Bourg de Noë-Blanche		8	Guilonnais	Jean-Marie	3		leur autre fils	3
+35		Bourg de Noë-Blanche		8	Guilonnais	Julien	1		leur jeune fils	3
+36		Bourg de Noë-Blanche		8	Dubois	Jean-Marie	32	cantonnier	pensionnaire (chez eux)	3
+37		Bourg de Noë-Blanche		9	Lemaux [Lemaire ?]	François	37	laboureur	chef	3
+38		Bourg de Noë-Blanche		9	Cessier	Jeanne	38		sa femme	3
+39		Bourg de Noë-Blanche		9	Lemaux	François	9		leur fils	3
+40		Bourg de Noë-Blanche		9	Lemaux	Jeanne-Marie	11		leur fille	3
+41		Bourg de Noë-Blanche		10	Chauvin	René	59	châtreur	chef	3
+42		Bourg de Noë-Blanche		10	Guibard	Perrine	52		sa femme	3
+43		Bourg de Noë-Blanche		10	Chauvin	Pierre	26		leur fils aîné	3
+44		Bourg de Noë-Blanche		10	Chauvin	Louis	19		leur fils cadet	3
+45		Bourg de Noë-Blanche		10	Chauvin	Émile	12		leur fils jeune	3
+46		Bourg de Noë-Blanche		11	Marchand	Jean	32	laboureur	chef	3
+47		Bourg de Noë-Blanche		11	Messé [?]	Marie	26		sa femme	3
+48		Bourg de Noë-Blanche		11	Marchand	Marie	5		leur fille	3
+49		Bourg de Noë-Blanche		11	Marchand	Alexis	2		leur fils	3
+50		Bourg de Noë-Blanche		11	Fouque veuve Marchand	Jeanne	7? [78 ?]		leur mère et belle-mère	3
+51		Bourg de Noë-Blanche		12	Monnier	Julien	36	buraliste	chef	3
+52		Bourg de Noë-Blanche		12	Lelièvre	Perrine	33		sa femme	3
+53		Bourg de Noë-Blanche		12	Monnier	Louise-Marie	1		leur fille	3
+54		Bourg de Noë-Blanche		12	Lebrun [?]	Anne	20	domestique	domestique	3
+55		Village de Sévignac [?]		1	Herrouin	Michel	61	laboureur	chef de maison	3
+56		Village de Sévignac [?]		1	Herrouin	Pierre	33		son fils	3
+57		Village de Sévignac [?]		1	Brillant femme Herrouin	Julienne	41		sa belle-fille	3
+58		Village de Sévignac [?]		2	Leroux	Julien	26	laboureur	chef	3
+59		Village de Sévignac [?]		2	Lefeuvre	Jeanne	28		sa femme	3
+60		Village de Sévignac [?]		2	Leroux	Jeanne-Marie	[quelques mois]		leur fille	3
+61		Village de Sévignac [?]		3	Hervaux	Julien	54	laboureur	chef	4
+62		Village de Sévignac [?]		3	Lepinay [?]	Jeanne	48		sa femme	4
+63		Village de Sévignac [?]		3	Hervaux	Joseph	16 [?]		leur fils	4
+64		Village de Sévignac [?]		3	Hervaux	Julie	17		leur fille aînée	4
+65		Village de Sévignac [?]		3	Hervaux	Anne	13		leur fille cadette	4
+66		Village de Sévignac [?]		3	Hervaux	Perrine	7		leur fille	4
+67		Village de Sévignac [?]		4	Clouet	Pierre	58	laboureur	chef	4
+68		Village de Sévignac [?]		4	Clouet	Françoise	31		sa fille	4
+69		Village de Sévignac [?]		5	Hamon	Louis	47	laboureur	chef	4
+70		Village de Sévignac [?]		5	Herrouin	Louise	38		sa femme	4
+71		Village de Sévignac [?]		5	Hamon	Julienne	4		leur fille	4
+72		Village de Sévignac [?]		5	Hamon	Jean	2 mois		leur fils	4
+73		Village de Sévignac [?]		6	Fesais [Plesais ?]	René	52 [?]	laboureur	chef	4
+74		Village de Sévignac [?]		6	Fesais	Julien	18		son fils cadet	4
+75		Village de Sévignac [?]		6	Fesais	Françoise	23		sa fille aînée	4
+76		Village de Sévignac [?]		6	Fesais	Julienne	14		sa fille cadette	4
+77		Village de Sévignac [?]		6	Leroux	Perrine	42	cultivatrice	sa belle-fille, cultivatrice	4
+78		Village de Sévignac [?]		7	Herrouin	Joseph	57	laboureur	chef	4
+79		Village de Sévignac [?]		7	Dubois	Perrine	48		sa femme	4
+80		Village de Sévignac [?]		7	Herrouin	Joseph	21		leur fils	4
+81		Village de Sévignac [?]		8	Dubois	André	55	laboureur	chef	4
+82		Village de Sévignac [?]		8	Oliveau	Julienne	64		sa femme	4
+83		Village de Sévignac [?]		9	Briand	Joseph	34	laboureur	chef	4
+84		Village de Sévignac [?]		9	Herrouin	Perrine	37		sa femme	4
+85		Village de Sévignac [?]		9	Briand	Pierre	3		leur fils	4
+86		Village de Sévignac [?]		10	Primault	André	34	couvreur	chef	4
+87		Village de Sévignac [?]		10	Foré	Julienne	43		sa femme	4
+88		Village de Sévignac [?]		10	Primault	Julienne-Marie	4		leur fille	4
+89		Village de Sévignac [?]		10	Primault	Pierre-Marie	2		leur fils	4
+90		Village de Sévignac [?]		10	Herrouin	Anne	14	domestique	domestique	4
+91		Village de Sévignac [?]		11	Foré	François	38	laboureur	chef	5
+92		Village de Sévignac [?]		11	Duval	Jeanne	32		sa femme	5
+93		Village de Sévignac [?]		11	Foré	François	9		leur fils aîné	5
+94		Village de Sévignac [?]		11	Foré	Joseph	7		leur fils cadet	5
+95		Village de Sévignac [?]		11	Foré	Julien	5		leur fils	5
+96		Village de Sévignac [?]		11	Foré	Pierre-Marie	2		leur fils	5
+97		Village de Sévignac [?]		12	Boulier	François	34	maréchal	chef	5
+98		Village de Sévignac [?]		12	Rivet [Divet ?]	Marie	29		sa femme	5
+99		Village de Sévignac [?]		12	Boulier	Julien-Marie	2		leur fils	5
+100		Village de Sévignac [?]		12	Boulier	Perrine	1		leur fille	5
+101		Village de Sévignac [?]		12	Langlais	Marguerite	14	domestique	domestique	5
+102		Village de Sévignac [?]		13	Dubois	Julien	49	laboureur	chef	5
+103		Village de Sévignac [?]		13	Durand	Renée	44 [?]		sa femme	5
+104		Village de Sévignac [?]		13	Dubois	Anne	10		leur fille	5
+105		Village de Sévignac [?]		13	Dubois	Julien	6		leur fils aîné	5
+106		Village de Sévignac [?]		13	Dubois	François	3		leur fils cadet	5
+107		Village de Sévignac [?]		14	Giffard	Louis	60	laboureur	chef	5
+108		Village de Sévignac [?]		14	Brillant [Rialland ?]	Anne	5? [55 ?]		sa femme	5
+109		Village de Sévignac [?]		14	Giffard	Julien	26		leur fils aîné	5
+110		Village de Sévignac [?]		14	Giffard	Pierre	18		leur fils	5
+111		Village de Sévignac [?]		14	Giffard	André	11		leur fils	5
+112		Village de Sévignac [?]		14	Giffard	Marguerite	23		leur fille	5
+113		Village de Sévignac [?]		15	Chatrel [?] veuve Louvrier [?]	Perrine	64	journalière	chef	5
+114		Village de Sévignac [?]		16	Hervaux	Michel	57	laboureur	chef	5
+115		Village de Sévignac [?]		16	Hervaux	René	27	laboureur	son fils aîné	5
+116		Village de Sévignac [?]		16	Hervaux	Julien	17		son fils puîné	5
+117		Village de Sévignac [?]		16	Hervaux	Marguerite	23		sa fille cadette	5
+118		Village de Sévignac [?]		16	Hervaux	Julienne	18		sa fille	5
+119		Village de Sévignac [?]		17	Orain [?] veuve Besnard	Françoise	49	tisserande	chef	5
+120		Village de Sévignac [?]		17	Besnard	Françoise	10		sa fille	5
+121		Village de Sévignac [?]		18	Dubois	Pierre	4? [44 ?]	laboureur	chef de ménage	6
+122		Village de Sévignac [?]		18	Guiheux	Jeanne	34 [?]		sa femme	6
+123		Village de Sévignac [?]		18	Dubois	Julien	12		leur fils aîné	6
+124		Village de Sévignac [?]		18	Dubois	Pierre	9		leur fils cadet	6
+125		Village de Sévignac [?]		18	Dubois	Perrine	3		leur fille	6
+126		Village de Sévignac [?]		18	Dubois	Philomène	14 [?]	domestique	domestique	6
+127		Village de Sévignac [?]		19	Dubois	Jacques	37 [?]	journalier	chef	6
+128		Village de Sévignac [?]		19	Robin	Marie	31		sa femme	6
+129		Village de Sévignac [?]		19	Dubois	Anne-Marie	10		leur fille cadette	6
+130		Village de Sévignac [?]		19	Dubois	Philomène	4 mois [?]		leur fille	6
+131		Village de Sévignac [?]		19	Dubois	Véronique	4 ans [?]		leur fille	6
+132		Village de Sévignac [?]		20	Dubois	René	46	laboureur	chef de ménage	6
+133		Village de Sévignac [?]		20	Briand	Françoise	47		sa femme	6
+134		Village de Sévignac [?]		20	Dubois	Perrine	9		leur fille	6
+135		Village de Sévignac [?]		21	Souffleux veuve Brochard	Anne	51	journalière	chef	6
+136		Village de Sévignac [?]		21	Brochard	Marie	22	lingère	sa fille	6
+137		Village de Sévignac [?]		22	Bourdin	André	38	laboureur	chef de ménage	6
+138		Village de Sévignac [?]		22	Briand	Renée	37		sa femme	6
+139		Village de Sévignac [?]		22	Bourdin	Perrine	4		leur fille	6
+140		Village de Sévignac [?]		22	Leroux	Julien	[14-20 ?]	domestique	domestique	6
+141		Village de Sévignac [?]		23	Souffleux	Michel	33	maçon	chef	6
+142		Village de Sévignac [?]		23	Souffleux	Anne	27 [?]	journalière	sa sœur	6
+143		Village de Sévignac [?]		24	Decueton [Decauteau ?] veuve Monnier	Louise	63	propriétaire	chef de ménage	6
+144		Village de Sévignac [?]		24	Monnier	Julienne	27	[profession illisible]	sa fille	6
+145		Village de Sévignac [?]		24	Marchand	Jean	40	laboureur	son beau-fils	6
+146		Village de Sévignac [?]		24	Marchand	Jean	6		son petit-fils	6
+147		Village de Sévignac [?]		24	Marchand	Jeanne	11		sa petite-fille aînée	6
+148		Village de Sévignac [?]		24	Marchand	Julienne	2		sa petite-fille cadette	6
+149		Le Petit Bonheur		1	Morel	Pierre	24 [?]	tisserand	chef de ménage	6
+150		Le Petit Bonheur		1	Souffleux	Gilette	42 [?]		sa femme	6
+151		Village de Sévignac [?]		25	Boulier	Julien	40	laboureur	chef	7
+152		Village de Sévignac [?]		25	Herrouin	Anne	44 [?]		sa femme	7
+153		Village de Sévignac [?]		25	Boulier	François	7		leur fils	7
+154		Village de Sévignac [?]		25	Boulier	Perrine	9		leur fille aînée	7
+155		Village de Sévignac [?]		25	Boulier	Julienne	4 [?]		leur fille cadette	7
+156		Village de Sévignac [?]		26	Painel [Pâtel ?]	Louis	58	laboureur	chef	7
+157		Village de Sévignac [?]		26	Brochard	Marie	48		sa femme	7
+158		Village de Sévignac [?]		26	Painel	Perrine	23		leur fille aînée	7
+159		Village de Sévignac [?]		26	Painel	Julienne	8		leur fille cadette	7
+160		Village de Sévignac [?]		26	Painel	Louis	22		leur fils aîné	7
+161		Village de Sévignac [?]		26	Painel	Jean	20		leur fils cadet	7
+162		Village de Sévignac [?]		26	Painel	Julien	14		leur fils	7
+163		Village de Sévignac [?]		26	Painel	Victor	11		leur fils	7
+164		Village de Sévignac [?]		27	Leganour [?] veuve Judais	Perrine	60	propriétaire	chef	7
+165		Village de Sévignac [?]		27	Judais	François	22	laboureur	son fils	7
+166		Village de Sévignac [?]		27	Verdardin [?]	Perrine	21	propriétaire [?]	sa belle-fille	7
+167		Village de Sévignac [?]		27	Judais	François	11 [1 ?]		son petit-fils	7
+168		Village de Sévignac [?]		27	Judais	Perrine	10 [?]		sa petite-fille aînée	7
+169		Village de Sévignac [?]		27	Judais	Marie	5 [?]		sa petite-fille cadette	7
+170		Village de Sévignac [?]		27	Langlais	Pierre	24 [14 ?]	domestique	domestique	7
+171		Village de Sévignac [?]		28	Monnier	René	30 [?]	laboureur	chef	7
+172		Village de Sévignac [?]		28	Foré	Marguerite	29		sa femme	7
+173		Village de Sévignac [?]		28	Monnier	Pierre	3		leur fils	7
+174		Village de Sévignac [?]		29	Dubois veuve Giffard	Jacquette	71	propriétaire	chef de ménage	7
+175		Village de Sévignac [?]		29	Giffard	Pierre	32	laboureur	son fils cadet	7
+176		Village de Sévignac [?]		29	Giffard	Julien	40	laboureur	son fils aîné	7
+177		Village de Sévignac [?]		29	Briand	Françoise	33		sa belle-fille, femme de Julien	7
+178		Village de Sévignac [?]		29	Besnard	Julienne	14 [18 ?]	domestique	domestique	7
+179		Village de Sévignac [?]		30	Dubois	Julien	73	propriétaire	chef	7
+180		Village de Sévignac [?]		30	Judais	Perrine	71		sa femme	7
+181		Le Petit Bonheur		2	Morel	Françoise-Marie	7		leur fille (vivant du travail de ses parents)	8
+182		Le Petit Bonheur		2	Morel	Marie-Françoise	6		leur fille	8
+183		Le Petit Bonheur		2	Morel	Anne-Marie	2		leur fille	8
+184		Longerais		1	Langlais	Pierre	26	laboureur	chef	8
+185		Longerais		2	Langlais	Julien	35	laboureur	chef	8
+186		Longerais		2	Hervaux	Anne	32		sa femme	8
+187		Longerais		3	Riaux	Olivier	39	laboureur	chef de ménage	8
+188		Longerais		3	Souffleux	Jeanne	41		sa femme	8
+189		Longerais		3	Riaux	François	9		leur fils	8
+190		Longerais		3	Riaux	Anne	3		leur fille aînée	8
+191		Longerais		3	Riaux	Jeanne-Marie	6 mois [?]		leur fille cadette	8
+192		Longerais		4	Lezot	Mathurin	45 [?]	laboureur	chef de ménage	8
+193		Longerais		4	Fratel	Françoise	46		sa femme	8
+194		Longerais		4	Lezot	Jean	18		leur fils aîné	8
+195		Longerais		4	Lezot	Pierre	10		leur fils cadet	8
+196		Longerais		4	Lezot	Jeanne	7		leur fille	8
+197		Longerais		5	Péhy [Pély ?]	Jean	60	laboureur	chef	8
+198		Longerais		5	Guiheux	Anne	46		sa femme	8
+199		Longerais		6	Trahan	Pierre	28	laboureur	chef	8
+200		Longerais		6	Poirier	Renée	27		sa femme	8
+201		Longerais		6	Trahan	Pierre	10 mois [?]		leur fils	8
+202		Village de la Haute-Ville [?]		1	Bénoit	Jean	4? [41 ?]	cantonnier	chef	8
+203		Village de la Haute-Ville [?]		1	Migot	Renée	49		sa femme	8
+204		Village de la Haute-Ville [?]		1	Bénoit	Marie	18		leur fille aînée	8
+205		Village de la Haute-Ville [?]		1	Bénoit	Adèle	11		leur fille cadette	8
+206		Village de la Haute-Ville [?]		2	Briand	René	29	laboureur	chef	8
+207		Village de la Haute-Ville [?]		2	Josse	Perrine	27		sa femme	8
+208		Village de la Haute-Ville [?]		2	Briand	Julienne	7		leur fille aînée	8
+209		Village de la Haute-Ville [?]		2	Briand	Anne-Marie	4		leur fille cadette	8
+210		Village de la Haute-Ville [?]		2	Briand	Julien-Marie	2		leur fils	8
+211		Village de la Haute-Ville [?]		3	Jan [Jean ?] veuve Bourdin	Jeanne	5? [5? ans]	propriétaire	chef de ménage	9
+212		Village de la Haute-Ville [?]		3	Moineau	Jean	33	laboureur	son beau-fils	9
+213		Village de la Haute-Ville [?]		3	Bourdin femme Moineau	Perrine	22		sa femme	9
+214		Village de la Haute-Ville [?]		3	Moineau	Marie	4		leur fille aînée	9
+215		Village de la Haute-Ville [?]		3	Moineau	Jeanne-Marie	10 mois		leur fille cadette	9
+216		Village de la Haute-Ville [?]		3	Amice	René	12	domestique	domestique	9
+217		Village de la Haute-Ville [?]		4	Tessier	Julien	41	laboureur	chef de ménage	9
+218		Village de la Haute-Ville [?]		4	Rouxel [Rous ?]	Louise	43		sa femme	9
+219		Village de la Haute-Ville [?]		4	Tessier	Julienne	19		leur fille aînée	9
+220		Village de la Haute-Ville [?]		4	Tessier	Marie-Louise	12		leur fille cadette	9
+221		Village de la Haute-Ville [?]		4	Tessier	Françoise	9		leur fille	9
+222		Village de la Haute-Ville [?]		4	Tessier	Julien	14		leur fils aîné	9
+223		Village de la Haute-Ville [?]		4	Tessier	François	8		leur fils cadet	9
+224		Village de la Haute-Ville [?]		4	Tessier	Jean-Marie	5		leur fils	9
+225		Bas-Braseux		1	Marchand	Pierre	50	laboureur	chef de ménage	9
+226		Bas-Braseux		1	Vernier [?]	Anne	52		sa femme	9
+227		Bas-Braseux		1	Marchand	Jeanne	21		leur fille	9
+228		Bas-Braseux		1	Marchand	Michel	38	cultivateur	frère du chef de ménage	9
+229		Bas-Braseux		1	Marchand	Joseph	34	cultivateur	frère du chef de ménage	9
+230		Bas-Braseux		2	Bossard veuve Moineau	Marie	63	cultivatrice	chef de ménage	9
+231		Bas-Braseux		2	Moineau	René	23		son fils	9
+232		Bas-Braseux		2	Moineau	Marguerite	20		sa fille	9
+233		Bas-Braseux		2	Lesage	Pierre	14	domestique	domestique	9
+234		Bas-Braseux		3	Moineau	François	60	laboureur	chef de ménage	9
+235		Bas-Braseux		3	Hamon	Marguerite	57		sa femme	9
+236		Bas-Braseux		3	Moineau	Mathurin	32		leur fils	9
+237		Bas-Braseux		3	Moineau	Françoise	28		leur fille aînée	9
+238		Bas-Braseux		3	Moineau	Anne	18		leur fille cadette	9
+239		Bas-Braseux		4	Trahan	Pierre	68	laboureur	chef	9
+240		Bas-Braseux		4	Ségaud	Jeanne	51		sa femme	9
+241		Bas-Braseux		5	Ségaut [Ségaud ?]	Louis	33	laboureur	chef de ménage	10
+242		Bas-Braseux		5	Thibault [?]	Jeanne	43		sa femme	10
+243		Bas-Braseux		5	Ségaut	Françoise	8		leur fille aînée	10
+244		Bas-Braseux		5	Ségaut	Jeanne	4		leur fille cadette	10
+245		Bas-Braseux		5	Ségaut	Louis	6		leur fils aîné	10
+246		Bas-Braseux		5	Ségaut	Pierre	3		leur fils cadet	10
+247		Bas-Braseux		5	Ségaut	Jean-Marie	1		leur fils	10
+248		Bas-Braseux		5	Rivet	Pierre-Marie	19	domestique	domestique	10
+249		Bas-Braseux		5	Robert	Marie	33	domestique	domestique	10
+250		Bas-Braseux		6	Rouxel [Rouffel ?]	François	64	journalier	chef	10
+251		Bas-Braseux		6	Ladiaux [?]	Jean	22	laboureur	[domestique ?]	10
+252		Haut-Braseux		1	Migot	Jean	38	laboureur	chef de ménage	10
+253		Haut-Braseux		1	Duport	Julienne	25		sa femme	10
+254		Haut-Braseux		1	Migot	Pierre-Marie	2		leur fils	10
+255		Haut-Braseux		1	Migot	Françoise-Marie	3		leur fille aînée	10
+256		Haut-Braseux		1	Migot	Julienne-Marie	8 mois [?]		leur fille cadette	10
+257		Haut-Braseux		2	Migot	Pierre	30	cultivateur	chef de ménage	10
+258		Haut-Braseux		2	Duport femme Migot Pierre	Marie	23		sa femme (celle-ci chef de ménage ?)	10
+259		Haut-Braseux		2	Migot	Jean-Marie	1 an		fils des précédents	10
+260		Village de Bonnehieux [?]		1	Gilais [Gilbert ?]	Pierre	68	laboureur	chef de ménage	10
+261		Village de Bonnehieux [?]		1	Jumeaux [?]	Joseph	27	meunier	son beau-fils	10
+262		Village de Bonnehieux [?]		1	Gilais femme Jumeaux	Jeanne	33		sa femme	10
+263		Village de Bonnehieux [?]		1	Jumeaux	Joseph-Marie	1		leur fils	10
+264		Village de Bonnehieux [?]		2	Morel	Pierre	23	ouvrier meunier	ouvrier meunier	10
+265		Village de Bonnehieux [?]		2	Gauvin veuve Joyez [?]	Marie	76	journalière	journalière	10
+266		Village de Bonnehieux [?]		3	Béhommé [Réhomme ?]	Marie	21	lingère	lingère	10
+267		Village de Bonnehieux [?]		3	Béhommé	Marie	6		sa fille naturelle	10
+268		Village [illisible]		1	Michel veuve Mavin [?]	Perrine	53	fileuse de laine	fileuse de laine	10
+269		Village [illisible]		1	Orain	Pierre	23	fileur [?]	même profession	10
+270		Village [illisible]		1	Cunier [Ouvier ?]	Jean	60	journalier	journalier	10
+271		Village de Courgonnais [?]		1	Légaré	Julienne	43		du même ménage (suite du ménage 5 de la page manquante)	12
+272		Village de la Rémonais [?]		1	Lamier [Lanier ?]	Pierre	35 [?]	laboureur	chef de ménage	12
+273		Village de la Rémonais [?]		1	Guiheux	Perrine	42		sa femme	12
+274		Village de la Rémonais [?]		1	Lamier	Perrine	13		leur fille aînée	12
+275		Village de la Rémonais [?]		1	Lamier	Anne	11		leur fille	12
+276		Village de la Rémonais [?]		1	Lamier	Jeanne	5		leur fille	12
+277		Village de la Rémonais [?]		1	Lamier	Françoise	2		leur fille	12
+278		Village de la Rémonais [?]		1	Lamier	Louis	8		leur fils	12
+279		Village de la Rémonais [?]		2	Cuard	Pierre	50	laboureur	chef	12
+280		Village de la Rémonais [?]		2	Cuard	Anne	25		sa fille	12
+281		Village de la Rémonais [?]		3	Guiheux	André	43	laboureur	chef de ménage	12
+282		Village de la Rémonais [?]		3	Bouchard	Jeanne	40		sa femme	12
+283		Village de la Rémonais [?]		3	Guiheux	Anne	2		leur fille	12
+284		Village de la Rémonais [?]		3	Guiheux	Pierre	1		leur fils aîné	12
+285		Village de la Rémonais [?]		3	Guiheux	Jean-Baptiste	1 mois [?]		leur fils	12
+286		Village [nom illisible, Rotaloy ?]		1	Boulier	Pierre	33	laboureur	chef	12
+287		Village [nom illisible, Rotaloy ?]		1	Duvet [Rivet ?]	Marguerite	27		sa femme	12
+288		Village [nom illisible, Rotaloy ?]		1	Boulier	Pierre-Marie	8		leur fils aîné	12
+289		Village [nom illisible, Rotaloy ?]		1	Boulier	François	3		leur fils cadet	12
+290		Village [nom illisible, Rotaloy ?]		1	Boulier	Julien	2		leur fils	12
+291		Village [nom illisible, Rotaloy ?]		1	Boulier	Marie	4 [?]		leur fille aînée	12
+292		Village [nom illisible, Rotaloy ?]		1	Boulier	Perrine	6 [?]		leur fille cadette	12
+293		Village [nom illisible, Rotaloy ?]		2	Langlais	Julien	29	laboureur	chef	12
+294		Village [nom illisible, Rotaloy ?]		2	Langlais	Marguerite	22		sa sœur	12
+295		Grasonnay		1	Hoguet	Pierre	56 [?]	laboureur	chef	12
+296		Grasonnay		1	Simon	Julienne	42		sa femme	12
+297		Grasonnay		1	Hoguet	Marie	22		leur fille aînée	12
+298		Grasonnay		1	Hoguet	Julienne	19		leur fille	12
+299		Grasonnay		1	Hoguet	Philomène	16		leur fille	12
+300		Grasonnay		1	Hoguet	Anne	11 [21 ?]		sa fille	12
+301		Grasonnay		2	Hoguet	Pierre	10		fils de Marie Hoguet	13
+302		Grasonnay		3	Lemain [?] veuve Decouesson	Marguerite	54	cultivatrice	chef de ménage	13
+303		Grasonnay		3	Decouesson [?]	Perrine	23		sa fille	13
+304		Grasonnay		3	Decouesson	Anne	21		sa fille	13
+305		Grasonnay		3	Decouesson	Julienne	16		sa fille	13
+306		Grasonnay		3	Decouesson	Jean	18		son fils aîné	13
+307		Grasonnay		3	Decouesson	François	13		son fils	13
+308		Grasonnay		4	Lezot veuve Cuard	Julienne	52	cultivatrice	chef	13
+309		Grasonnay		4	Cuard	Françoise	21		sa fille	13
+310		Grasonnay		4	Cuard	Louis	19		son fils aîné	13
+311		Grasonnay		4	Cuard	François	17		son fils	13
+312		Grasonnay		4	Cuard	Jean-Marie	13		son fils	13
+313		Grasonnay		5	Judais	Jean	41	laboureur	chef de ménage	13
+314		Grasonnay		5	Hamon	Jean	41	charpentier	beau-frère du chef de ménage	13
+315		Grasonnay		5	Judais femme Hamon	Julienne	33		sœur du chef de ménage	13
+316		Grasonnay		5	Hamon	Julienne	6		nièce du chef de ménage	13
+317		Grasonnay		5	Hamon	Louise	4		nièce du chef de ménage	13
+318		Grasonnay		5	Hamon	Françoise	2 mois		nièce du chef de ménage	13
+319		Grasonnay		6	Guiheux	Pierre	42	laboureur	chef	13
+320		Grasonnay		6	Boulier	Julienne	44		sa femme	13
+321		Grasonnay		6	Guiheux	Julienne	13		leur fille aînée	13
+322		Grasonnay		6	Guiheux	Pierre	11		leur fils	13
+323		Grasonnay		6	Guiheux	André	8		leur fils	13
+324		Grasonnay		6	Guiheux	Julien	4		leur fils	13
+325		Grasonnay		6	Guiheux	Jean-Marie	2		leur fils	13
+326		Grasonnay		7	Houizot [Hervisot ?]	François	42	laboureur	chef	13
+327		Grasonnay		7	Lemaux	Perrine	36		sa femme	13
+328		Grasonnay		7	Houizot	Julien	6		leur fils	13
+329		Grasonnay		7	Houizot	Anne	5		leur fille	13
+330		Grasonnay		8	Coupel veuve Hamon	Françoise	62	cultivatrice	chef	13
+331		Grasonnay		8	Lemaux	Mathurin	32	laboureur	son beau-frère [?]	14
+332		Grasonnay		9	Amice	Louis	51	laboureur	chef de ménage	14
+333		Grasonnay		9	Gicquel	Perrine	48		sa femme	14
+334		Grasonnay		9	Amice	Julien	11		leur fils aîné	14
+335		Grasonnay		9	Amice	Pierre	7		leur fils cadet	14
+336		Grasonnay		9	Amice	Perrine	5		leur fille	14
+337		Village de la Canetais [?]		1	Lanier	André	62	laboureur	chef	14
+338		Village de la Canetais [?]		1	Guerrier	Jeanne	48		sa femme	14
+339		Village de la Canetais [?]		1	Lanier	Pierre	10		leur fils	14
+340		Village de la Canetais [?]		1	Lanier	Julien	8		leur fils	14
+341		Village de la Canetais [?]		2	Lefranc [?]	Julien	68	laboureur	chef	14
+342		Village de la Canetais [?]		2	Pélouas [?]	Anne	66		sa femme	14
+343		Village de la Canetais [?]		3	Bretagne	Pierre	49	laboureur	chef	14
+344		Village de la Canetais [?]		3	Rougé	Marie	62		sa femme	14
+345		Village de la Canetais [?]		4	Provost [Prosner ?]	Jean	55	tisserand	chef	14
+346		Village de la Canetais [?]		4	Michel	Jacquette	64		sa femme	14
+347		Village de la Canetais [?]		5	Leray	Julien	44	laboureur	chef	14
+348		Village de la Canetais [?]		5	Laboural [?]	Jeanne	41		sa femme	14
+349		Village de la Canetais [?]		5	Leray	Julien	7		leur fils aîné	14
+350		Village de la Canetais [?]		5	Leray	François	6		leur fils	14
+351		Village de la Canetais [?]		5	Leray	Jeanne-Marie	4		leur fille	14
+352		Village de la Canetais [?]		6	Guiheux	Pierre	41	laboureur	chef de ménage	14
+353		Village de la Canetais [?]		6	Decouesson	Marguerite	34		sa femme	14
+354		Village de la Canetais [?]		6	Guiheux	Jeanne-Marie	3		leur fille	14
+355		Village de la Canetais [?]		6	Guiheux	Perrine	1		leur fille	14
+356		Village de la Canetais [?]		6	Pénigue [?]	Françoise	13	domestique	domestique	14
+357		Village de la Canetais [?]		7	Pirot	Julien	43	laboureur	chef	14
+358		Village de la Canetais [?]		7	Guiheux	Perrine	34		sa femme	14
+359		Village de la Canetais [?]		7	Pirot	Jeanne-Marie	7		leur fille	14
+360		Village de la Canetais [?]		8	Lezot	Julien	64	laboureur	chef	14
+361		Village de la Canetais [?]		8	Déguy [?]	Perrine	60		femme du dernier	15
+362		Village de la Canetais [?]		8	Lezot	Julien	28		leur fils	15
+363		Village de la Canetais [?]		9	Lemoine [?]	Pierre	64	laboureur	chef	15
+364		Village de la Canetais [?]		9	Thomas	Anne	50		sa femme	15
+365		Village de la Canetais [?]		9	Lemoine	Anne	20		leur fille	15
+366		Village de la Canetais [?]		10	Roux	Louis	30	maçon	chef	15
+367		Village de la Canetais [?]		10	Hervouin	Julienne	28		sa femme	15
+368		Village de la Canetais [?]		11	Lamier veuve Roux	Perrine	63	cultivatrice	chef	15
+369		La Moncelais		1	Péniguel	Jean	60	laboureur	chef	15
+370		La Moncelais		1	Baudin	Anne	54		sa femme	15
+371		La Moncelais		1	Péniguel	Perrine	11 [?]		leur fille	15
+372		Village des Monts [?]		1	Péniguel	Pierre	64	charpentier	chef	15
+373		Village des Monts [?]		1	Briand	Perrine	57		sa femme	15
+374		Village des Monts [?]		1	Péniguel	Julienne	43 [?]		leur fille	15
+375		Village des Monts [?]		1	Péniguel	Jean	17	charpentier	leur fils	15
+376		Village des Monts [?]		1	Péniguel	François	13		leur fils	15
+377		Village des Monts [?]		2	Jan	Françoise	48	propriétaire	chef	15
+378		Village des Monts [?]		3	Rivet	Julien	48	maçon	chef	15
+379		Village des Monts [?]		3	Ménagé	Françoise	48		sa femme	15
+380		Village des Monts [?]		3	Rivet	François	23	maçon	leur fils	15
+381		Village des Monts [?]		3	Rivet	Julien	10		leur fils	15
+382		Village des Monts [?]		4	Jan	Pierre	29	laboureur	chef de ménage	15
+383		Village des Monts [?]		4	Jan	François	47 [27 ?]	laboureur	frère du chef de ménage	15
+384		Village des Monts [?]		4	Hoguet	Perrine	23	domestique	domestique	15
+385		Village des Monts [?]		4	Hoguet	Anne	26	domestique	domestique	15
+386		Village des Monts [?]		5	Péniguel	Anne	24	lingère	chef	15
+387		Village des Monts [?]		6	Bouchard	Julien	72		chef de ménage	15
+388		Village des Monts [?]		6	Hervé	Anne	60		sa femme	15
+389		Village des Monts [?]		6	Bouchard	Pierre	28	laboureur	leur fils	15
+390		Village des Monts [?]		7	Lavertis	Julien	33	maçon	chef	15
+391		Village des Monts [?]		7	Guedel	Françoise	32		sa femme	16
+392		Village des Monts [?]		7	Lavertis	Victoire	3		leur fille	16
+393		Village des Monts [?]		7	Lavertis	Thérèse-Marie	1		leur fille	16
+394		Village des Monts [?]		8	Migot	François	28	laboureur	chef	16
+395		Village des Monts [?]		8	Marchand	Jeanne	32		sa femme	16
+396		Village des Monts [?]		8	Migot	François	5		leur fils	16
+397		Village des Monts [?]		8	Migot	Perrine	10 mois		leur fille	16
+398		Village des Monts [?]		9	Hoguet	François	53	journalier	chef	16
+399		Village des Monts [?]		10	Lavertis veuve Davé [?]	Jeanne	56	cultivatrice	chef	16
+400		Village des Monts [?]		11	Rivet	Pierre	55	laboureur	chef de ménage	16
+401		Village des Monts [?]		11	Gicquel	François	30	laboureur	son beau-fils	16
+402		Village des Monts [?]		11	Rivet	Anne	26		sa fille	16
+403		Village des Monts [?]		11	Lebauf [?]	Anne	18 [28 ?]	domestique	domestique	16
+404		Village des Monts [?]		12	Labourot	Pierre	30	laboureur	chef de ménage	16
+405		Village des Monts [?]		12	Pirot	Jeanne	26		sa femme	16
+406		Village des Monts [?]		12	Labourot	Julien	2 mois		leur fils	16
+407		Village des Monts [?]		12	Labourot	Jean	24	charpentier	frère du chef de ménage	16
+408		Village des Monts [?]		12	Labourot	Joseph	21	laboureur	frère du chef de ménage	16
+409		Village des Monts [?]		12	Crouvé [?]	Julien	12	domestique	domestique	16
+410		Village des Monts [?]		13	Siloret	Jean	38	laboureur	chef	16
+411		Village des Monts [?]		13	Hamon	Anne	35		sa femme	16
+412		Village des Monts [?]		13	Siloret	Louis	9		leur fils aîné	16
+413		Village des Monts [?]		13	Siloret	Jean	7		leur fils cadet	16
+414		Village des Monts [?]		13	Siloret	François	1		leur fils	16
+415		Village des Monts [?]		13	Siloret	Julienne	4		leur fille	16
+416		Village du Peul [?]		1	Levesque	Jean-Julien	42	laboureur	chef de ménage	16
+417		Village du Peul [?]		1	Poirier	Jeanne-Marie	10		sa belle-fille	16
+418		Village du Peul [?]		1	Poirier	Marie	8		sa belle-fille	16
+419		Village du Peul [?]		1	Decouesson	Louise	28	domestique	domestique	16
+420		Village du Peul [?]		2	Létart	Guillaume	64	laboureur	chef	16
+421		Village du Peul [?]		2	Duval	Louise	64		femme du précédent (Létart Guillaume)	17
+422		Village du Peul [?]		3	Leray	François	61	propriétaire	chef de ménage	17
+423		Village du Peul [?]		3	Herrouin	Pierre	42	laboureur	son beau-fils	17
+424		Village du Peul [?]		3	Leray femme Herrouin	Gilette	43		sa fille	17
+425		Village du Peul [?]		3	Chérel [Herrouin ?]	Pierre	16	domestique	domestique	17
+426		Village du Peul [?]		3	Jamier	Anne	22	domestique	domestique	17
+427		Village du Peul [?]		3	Chardonnet [?]	Jeanne	14	domestique	domestique	17
+428		Village du Peul [?]		4	Dutemple	François	48	laboureur	chef de ménage	17
+429		Village du Peul [?]		4	Brillant femme Dutemple	Julienne	38		sa femme	17
+430		Village du Peul [?]		4	Dutemple	Julien	18		leur fils aîné	17
+431		Village du Peul [?]		4	Dutemple	François	7		leur fils cadet	17
+432		Village du Peul [?]		4	Dutemple	Jean	5		leur fils	17
+433		Village du Peul [?]		4	Dutemple	Pierre	10 mois		leur fils	17
+434		Village du Peul [?]		4	Mellier [?]	Louise	20	domestique	domestique	17
+435		Village du Peul [?]		5	Decortre [Decertre ?]	René	66	tisserand	chef	17
+436		Village du Peul [?]		5	Langlais	Perrine	74 [64 ?]		sa femme	17
+437		Village du Peul [?]		5	Migot femme Decortre	Anne	32		leur belle-fille	17
+438		Village du Peul [?]		5	Decortre	Jean	36	tisserand	fils de René Decortre	17
+439		Village du Peul [?]		6	Jamier	François	50	laboureur	chef de ménage	17
+440		Village du Peul [?]		6	Goupil	Perrine	50		sa femme	17
+441		Village du Peul [?]		6	Jumel [?]	Jeanne-Marie	10		leur fille et belle-fille [?]	17
+442		Village du Peul [?]		6	Jamier	Jean	10		son fils	17
+443		Village du Peul [?]		6	Jamier	François	7 [4 ?]		son fils	17
+444		Village du Peul [?]		6	Jamier	Perrine	13		sa fille	17
+445		Village du Peul [?]		7	Létort	Pierre	62	laboureur	chef	17
+446		Village du Peul [?]		7	Gallon	Mathurine	60		sa femme	17
+447		Village du Peul [?]		8	Roux	Julien	28	charpentier	chef	17
+448		Village du Peul [?]		8	Migot	Anne	27 [37 ?]		sa femme	17
+449		Village du Peul [?]		8	Roux	Marie	2		leur fille	17
+450		Village du Peul [?]		8	Roux	Perrine	2 mois		leur fille	17
+451		Village du Peul [?]		9	Langlais veuve Bouchard	Marguerite	68	propriétaire	chef de ménage	18
+452		Village du Peul [?]		9	Leray	François	39	laboureur	son beau-fils	18
+453		Village du Peul [?]		9	Bouchard femme Leray	Jeanne	37		fille de la veuve	18
+454		Village du Peul [?]		9	Leray	Pierre	6		son petit-fils	18
+455		Village du Peul [?]		9	Leray	Anne	4		sa petite-fille	18
+456		Village du Peul [?]		9	Leray	Perrine	2		sa petite-fille	18
+457		Village du Peul [?]		10	Migot	François	41	laboureur	chef	18
+458		Village du Peul [?]		10	Herrouin	Anne	38		sa femme	18
+459		Village du Peul [?]		10	Migot	François	13		leur fils aîné	18
+460		Village du Peul [?]		10	Migot	Pierre	8		leur fils	18
+461		Village du Peul [?]		10	Migot	Gilette	6		leur fille	18
+462		Village du Peul [?]		10	Migot	Anne	4		leur fille	18
+463		Village du Peul [?]		10	Migot	Jeanne-Marie	2		leur fille	18
+464		Village du Peul [?]		11	Migot	Gilles	44 [?]	laboureur	chef	18
+465		Village du Peul [?]		11	Renaud	Anne	40 [?]		sa femme	18
+466		Village du Peul [?]		11	Migot	François	16		leur fils	18
+467		Village du Peul [?]		11	Migot	Anne	13		leur fille	18
+468		Village du Peul [?]		11	Migot	Marguerite	11		leur fille	18
+469		Village de Rouzay [?]		1	Alain	Julien	32	tisserand	chef	18
+470		Village de Rouzay [?]		1	Denil	Françoise	27		sa femme	18
+471		Village de Rouzay [?]		1	Alain	Aimée	2		leur fille	18
+472		Village de Rouzay [?]		1	Alain	Marie	1		leur fille	18
+473		Village de Rouzay [?]		2	Alain	Louis	36	tisserand	chef	18
+474		Village de Rouzay [?]		2	Denil	Jeanne	32		sa femme	18
+475		Village de Rouzay [?]		3	Joubert	Jean	43	couvreur	chef	18
+476		Village de Rouzay [?]		3	Lesage	Anne	4? [45 ?]		sa femme	18
+477		Village de Rouzay [?]		3	Joubert	Isidore	14 [?]	couvreur	leur fils	18
+478		Village de Rouzay [?]		3	Joubert	Jean-Marie	9		leur fils	18
+479		Village de Rouzay [?]		3	Joubert	Jeanne-Marie	7		leur fille	18
+480		Village de Rouzay [?]		3	Joubert	Marie	4		leur fille	18
+481		La Mointais		1	Amoncé	Jean	39	laboureur	chef	19
+482		La Mointais		1	Grandhomme	Marie	30		sa femme	19
+483		La Mointais		1	Amoncé	Jean-Marie	12		leur fils	19
+484		La Mointais		1	Amoncé	Joseph-Marie	2		leur fils	19
+485		La Mointais		1	Amoncé	Marie	9		leur fille	19
+486		La Mointais		1	Amoncé	Julienne-Marie	2 mois		leur fille	19
+487		La Mointais		2	Langlais	Julien	47	laboureur	chef de ménage	19
+488		La Mointais		2	Langlais	Jean	16	laboureur	son fils	19
+489		La Mointais		2	Langlais	Pierre	13		son fils	19
+490		La Mointais		2	Langlais	Julien	12		son fils	19
+491		La Mointais		2	Langlais	Victor	4		sa fille [sic]	19
+492		La Mointais		2	Alain	Marie	71	domestique	domestique	19
+493		La Mointais		3	Renaut	Pierre	47	laboureur	chef	19
+494		La Mointais		3	Hamon	Marguerite	47		sa femme	19
+495		La Mointais		3	Renaut	Jean	12	laboureur	son fils	19
+496		La Mointais		3	Renaut	Pierre	9		son fils	19
+497		La Mointais		3	Renaut	Anne	8		sa fille	19
+498		Créel		1	Péniguel	Pierre	55	laboureur	chef	19
+499		Créel		1	Péniguel	Pierre	32	laboureur	son fils	19
+500		Créel		1	Péniguel	Julien	27	laboureur	son fils	19
+501		Créel		1	Péniguel	François	14		son fils	19
+502		Créel		1	Péniguel	Anne	29		sa fille	19
+503		Créel		1	Péniguel	Perrine	28		sa fille	19
+504		Créel		1	Péniguel	Marie	23		sa fille	19
+505		Créel		1	Péniguel	Marguerite	16		sa fille	19
+506		Créel		2	Rivet	Julien	41	laboureur	chef	19
+507		Créel		2	Rivet	Marie	4		sa fille	19
+508		Créel		2	Rivet	Marguerite	3		sa fille	19
+509		Créel		2	Guiheux	Anne	12	domestique	domestique	19
+510		Créel		3	Briand	Pierre	61	laboureur	chef	19
+511		Créel		3	Aubry	Perrine	62		femme du précédent	20
+512		Créel		3	Briand	Julien	29	laboureur	leur fils	20
+513		Créel		3	Briand	Perrine	27		leur fille	20
+514		Créel		3	Briand	Louise	21		leur fille	20
+515		Créel		4	Jolivet [?]	Perrine	60	cultivatrice	chef	20
+516		Créel		4	Jamier	Julien	29	laboureur	son fils	20
+517		Créel		4	Jamier	Pierre	18	laboureur	son fils	20
+518		Créel		5	Migot	Julien	43	tisserand	chef	20
+519		Créel		5	Roussel	Marguerite	52		sa femme	20
+520		Créel		5	Migot	Jean	9		leur fils	20
+521		Créel		5	Migot	François	7		leur fils	20
+522		Créel		5	Migot	Marie	12		leur fille	20
+523		Créel		6	Rogé	François	40	laboureur	chef	20
+524		Créel		6	Rivet	Louise	27		sa femme	20
+525		Créel		6	Rogé	Jeanne	5		leur fille	20
+526		Créel		7	Jan veuve Boutin	Julienne	64	propriétaire	chef	20
+527		Créel		7	Jan	Mathieu	42	domestique	domestique	20
+528		Créel		7	Denil	Perrine	44	domestique	domestique	20
+529		Créel		8	Boutin	Pierre	28	laboureur	chef	20
+530		Créel		8	Aubry	Françoise	29		sa femme	20
+531		Créel		8	Jamier	Jean	14	domestique	domestique	20
+532		Créel		9	Voland	Pierre	46	laboureur	chef	20
+533		Créel		9	Boutin	Jeanne	48		sa femme	20
+534		Créel		9	Voland	François	20	laboureur	leur fils	20
+535		Créel		9	Voland	Pierre	14		leur fils	20
+536		Créel		9	Voland	Julien	8		leur fils	20
+537		Créel		9	Voland	Perrine	21		leur fille	20
+538		Créel		9	Voland	Anne	13		leur fille	20
+539		Créel		10	Guiheux	Pierre	40	laboureur	chef	20
+540		Créel		10	Guiheux	Marguerite	36		sa sœur (même ménage)	20
+541		Créel		10	Bretagne	Jeanne	14	domestique	domestique (chez les Guiheux)	21
+542		Créel		11	Decouesson	François	48	laboureur	chef	21
+543		Créel		11	Guiheux	Anne	50		sa femme	21
+544		Créel		11	Decouesson	Julien	19	laboureur	leur fils	21
+545		Créel		11	Decouesson	Joseph [?]	17	laboureur	leur fils	21
+546		Créel		11	Decouesson	Jean	14	laboureur	leur fils	21
+547		Créel		11	Decouesson	Marguerite	13		leur fille	21
+548		Village de la Rigaudelais [?]		1	Roussel	Pierre	49	laboureur	chef	21
+549		Village de la Rigaudelais [?]		1	Fézard [?]	Anne	51		sa femme	21
+550		Village de la Rigaudelais [?]		1	Lemaux	Félix	28	domestique	domestique	21
+551		Village de la Rigaudelais [?]		2	Roussel	Louis	43	laboureur	chef	21
+552		Village de la Rigaudelais [?]		2	Clouet	Julienne	34		sa femme	21
+553		Village de la Rigaudelais [?]		2	Roussel	Julien	9		leur fils	21
+554		Village de la Rigaudelais [?]		2	Roussel	Pierre	3		leur fils	21
+555		Village de la Rigaudelais [?]		2	Roussel	Perrine	4 mois [?]		leur fille	21
+556		Village de la Rigaudelais [?]		3	Brochard veuve Lemaux	Perrine	46	cultivatrice	chef	21
+557		Village de la Rigaudelais [?]		3	Lemaux	Pierre	10		son fils	21
+558		Village de la Rigaudelais [?]		3	Lemaux	François	8		son fils	21
+559		Village de la Rigaudelais [?]		4	Renaut femme Roussel	Renée	47	cultivatrice	chef	21
+560		Village de la Rigaudelais [?]		4	Roussel	Anne	14		sa fille	21
+561		Village de la Rigaudelais [?]		4	Roussel	Françoise	12		sa fille	21
+562		Village de la Rigaudelais [?]		5	Boutin	Julien	36	laboureur	chef	21
+563		Village de la Rigaudelais [?]		5	Rivet	Anne	38		sa femme	21
+564		Village de la Rigaudelais [?]		6	Hervouin veuve Garnier et Voland	Françoise	44	cultivatrice	chef	21
+565		Village de la Rigaudelais [?]		6	Garnier	Pierre	20	laboureur	son fils	21
+566		Village de la Rigaudelais [?]		6	Voland	Gilette	14		sa fille	21
+567		Village de la Rigaudelais [?]		6	Voland	Louis	13		son fils	21
+568		Village de la Rigaudelais [?]		6	Voland	François	3		son fils	21
+569		Village de la Rigaudelais [?]		7	Brochard	René	34	laboureur	chef	21
+570		Village de la Rigaudelais [?]		7	Cuard	Anne	31		sa femme	21
+571		Village de la Rigaudelais [?]		7	Brochard	Jean	3		leur fils	22
+572		Village de la Rigaudelais [?]		7	Brochard	René	2 mois		leur fils	22
+573		Village de la Rigaudelais [?]		8	Voland	Julien	57	laboureur	chef	22
+574		Village de la Rigaudelais [?]		8	Voland	Louis	30	laboureur	son fils	22
+575		Village de la Rigaudelais [?]		8	Gilais	Marguerite	24	domestique	domestique	22
+576		Village de la Rigaudelais [?]		9	Renaud	Julien	47	laboureur	chef	22
+577		Village de la Rigaudelais [?]		9	Bretagne	Jeanne	50	domestique	domestique	22
+578		Village de la Rigaudelais [?]		9	Guiheux	Julien	17	domestique	domestique	22
+579		Village des Riaux [?]		1	Lemaux	Pierre	59	laboureur	chef	22
+580		Village des Riaux [?]		1	Briand	Marguerite	52		sa femme	22
+581		Village des Riaux [?]		1	Lemaux	Pierre	18	laboureur	leur fils	22
+582		Village des Riaux [?]		1	Lemaux	Julienne	17		sa fille	22
+583		Haut-Trélan		1	Aubry	Jean	33	laboureur	chef	22
+584		Haut-Trélan		1	Aubry	Marguerite	30	propriétaire	sa sœur	22
+585		Haut-Trélan		1	Aubry	Julienne	21	propriétaire	[sa sœur ?]	22
+586		Haut-Trélan		1	Lamier	René	26	domestique	domestique	22
+587		Haut-Trélan		2	Voland	Pierre	29	laboureur	chef	22
+588		Haut-Trélan		2	Bouchard	Anne	29		sa femme	22
+589		Haut-Trélan		2	Voland	Julien-Marie	5		leur fils	22
+590		Haut-Trélan		2	Voland	Françoise	2		leur fille	22
+591		Haut-Trélan		2	Voland	Marie	2 mois		leur fille	22
+592		Haut-Trélan		3	Rageaut [?]	Louis	59	laboureur	chef	22
+593		Bas-Trélan		1	Migot	Julien	50	laboureur	chef	22
+594		Bas-Trélan		1	Lemaux	Marguerite	53		sa femme	22
+595		Bas-Trélan		1	Migot	Pierre	24	laboureur	leur fils	22
+596		Bas-Trélan		1	Migot	Marie	21		leur fille	22
+597		Bas-Trélan		2	Pouault [Fouault ?]	Pierre	40	laboureur	chef	22
+598		Bas-Trélan		2	Robert	Anne	34		sa femme	22
+599		Bas-Trélan		2	Pouault	Anne	8		leur fille	22
+600		Bas-Trélan		3	Robert	François	39	laboureur	chef	22
+601		Bas-Trélan		3	Fouault	Gilette	39		sa femme	23
+602		Bas-Trélan		3	Robert	Anne	13		leur fille	23
+603		Bas-Trélan		3	Robert	Julienne	12		leur fille	23
+604		Bas-Trélan		3	Robert	Jeanne	7		leur fille	23
+605		Bas-Trélan		3	Robert	Perrine	5		leur fille	23
+606		Bas-Trélan		3	Robert	François	9		leur fils	23
+607		Bas-Trélan		3	Robert	Jean	1		leur fils	23
+608		Village du Fé [?]		1	Herrouin	André	60	laboureur	chef de ménage	23
+609		Village du Fé [?]		1	Herrouin veuve Simon	Julienne	31		sa fille	23
+610		Village du Fé [?]		1	Simon	Gilette	9		sa petite-fille	23
+611		Village du Fé [?]		2	Briand	Julien	44	laboureur	chef	23
+612		Village du Fé [?]		2	Coupel	Jeanne	40		sa femme	23
+613		Village du Fé [?]		3	Lefranc	Julien	43	laboureur	chef	23
+614		Village du Fé [?]		3	Thomas	Julienne	37		sa femme	23
+615		Village du Fé [?]		3	Lefranc	Pierre	10		leur fils	23
+616		Village du Fé [?]		4	Pélouas [?]	Françoise	60	cultivatrice	chef	23
+617		Village du Fé [?]		4	Vaudin	Alexis	25	laboureur	son fils	23
+618		Village du Fé [?]		4	Vaudin	Pierre	21	laboureur	son fils	23
+619		Village du Fé [?]		5	Foré	Pierre	39	laboureur	chef	23
+620		Village du Fé [?]		5	Bouchard	Anne	30		sa femme	23
+621		Village du Fé [?]		5	Foré	Marie	5		leur fille	23
+622		Village du Fé [?]		5	Foré	Jeanne	3		leur fille	23
+623		Village du Fé [?]		5	Foré	Françoise	3 mois		leur fille	23
+624		Village du Fé [?]		6	Jolivet	Anne	60	cultivatrice	chef	23
+625		Village du Fé [?]		6	Boulin	Julien	29	laboureur	son fils	23
+626		Village du Fé [?]		7	Briand veuve Bouchard	Julienne	59	cultivatrice	chef de ménage	23
+627		Village du Fé [?]		7	Gaudebœuf	Louis	40	cultivateur	son beau-fils	23
+628		Village du Fé [?]		7	Bouchard	Renée	30		fille du chef de ménage	23
+629		Village du Fé [?]		7	Gaudebœuf	Julien	4		son petit-fils	23
+630		Village du Fé [?]		7	Gaudebœuf	Pierre	10 mois		son petit-fils	23
+631		Village du Plessis [?]		1	Vaillandier	Julien	4? [47 ?]	laboureur	chef	25
+632		Village du Plessis [?]		1	Boulier	Louis	31 [?]	domestique	domestique	25
+633		Village du Plessis [?]		2	Herrouin	André	31 [?]	meunier	chef	25
+634		Village du Plessis [?]		2	Gicquel	Gilette	34		sa femme	25
+635		Village du Plessis [?]		2	Herrouin	Julienne	2		leur fille	25
+636		Village du Plessis [?]		2	Gicquel	Julienne	28	domestique	domestique	25
+637		Village du Plessis [?]		2	Lemaux	Jean-Marie	26	domestique	domestique	25
+638		Village du Plessis [?]		3	Frédel	François	33	laboureur	chef	25
+639		Village du Plessis [?]		3	Gicquel	Perrine	30		sa femme	25
+640		Village du Plessis [?]		3	Frédel	Pierre	5		leur fils	25
+641		Village du Plessis [?]		3	Frédel	Anne-Marie	1 [?]		leur fille	25
+642		Village du Plessis [?]		4	Briand veuve Boulier	Anne	65	cultivatrice	[mère]	25
+643		Village du Plessis [?]		5	Boulier veuve Maby	Anne	31	cultivatrice	chef de ménage	25
+644		Village du Plessis [?]		5	Maby	Julien	9		son fils	25
+645		Village du Plessis [?]		5	Maby	Jean	7		son fils	25
+646		Village du Plessis [?]		5	Boulier	Jeanne	24	[profession illisible]	[sa sœur ?]	25
+647		Village du Plessis [?]		6	Jumel	Joseph	54	laboureur	chef	25
+648		Village du Plessis [?]		6	Herrouin	Anne	49		sa femme	25
+649		Village du Plessis [?]		6	Jumel	François	25		leur fils	25
+650		Village du Plessis [?]		6	Jumel	Joseph	23	maçon	leur fils	25
+651		Village du Plessis [?]		6	Jumel	Jean	10		leur fils	25
+652		Village du Plessis [?]		6	Jumel	Julien	6		leur fils	25
+653		Village du Plessis [?]		6	Jumel	Perrine	12		leur fille	25
+654		Village du Plessis [?]		6	Jumel	Gilette	4		leur fille	25
+655		Village du Plessis [?]		6	Herrouin	Julienne	32	domestique	domestique	25
+656		Village du Plessis [?]		7	Briand	Pierre	29	laboureur	chef	25
+657		Village du Plessis [?]		7	Boulier	André [sic, prénom féminin ?]	26		sa femme	25
+658		Village du Plessis [?]		8	Gicquel	René	41	laboureur	chef	25
+659		Village du Plessis [?]		8	Vaillandier	Anne	42		sa femme	25
+660		Longuinais		1	Rouxel [Roux ?]	Julien	64	laboureur	chef	25
+661		Longuinais		1	Brillant femme Roux	Jeanne	54	cultivatrice	sa femme	26
+662		Longuinais		1	Roux	Abdon	21	laboureur	leur fils	26
+663		Longuinais		1	Roux	Jeanne	14		leur fille	26
+664		Longuinais		2	Langlais	Joseph	38 [48 ?]	charpentier	chef	26
+665		Longuinais		2	Jolivet	Jeanne	36 [?]		sa femme	26
+666		Longuinais		2	Langlais	Joseph	24	charpentier	son fils	26
+667		Longuinais		2	Langlais	Julien	16	laboureur	son fils	26
+668		Longuinais		3	Langlais	Julien	36	laboureur	chef	26
+669		Longuinais		3	Jolivet	Julienne	34		sa femme	26
+670		Longuinais		3	Langlais	Louis	14	laboureur	leur fils	26
+671		Longuinais		4	Jousin [Tausin ?] veuve Lainé	Marguerite	64	propriétaire	chef	26
+672		Longuinais		4	Lainé	Anne	24		sa fille	26
+673		Longuinais		4	Lainé	Pierre	17	laboureur	son fils	26
+674		Longuinais		5	Bertin veuve Thomas	Marie	62	cultivatrice	chef	26
+675		Longuinais		6	Brignon [Brigné ?] veuve Basille	Perrine	49	cultivatrice	chef	26
+676		Longuinais		6	Basille	François	18	laboureur	son fils	26
+677		Longuinais		6	Basille	Jeanne	13		sa fille	26
+678		Village de Morhault [?]		1	Geoffroy [Greffier ?] veuve Lemaux	Jeanne	44 [?]	propriétaire	chef	26
+679		Village de Morhault [?]		1	Lemaux	Pierre	25	laboureur	son fils	26
+680		Village de Morhault [?]		1	Lemaux	Julien	23	laboureur	son fils	26
+681		Village de Morhault [?]		1	Lemaux	Mathieu	16	laboureur	son fils	26
+682		Village de Morhault [?]		1	Lemaux	François	13		son fils	26
+683		Village de Morhault [?]		1	Lemaux	Julienne	30		sa fille	26
+684		Village de Morhault [?]		1	Lemaux	Perrine	27		sa fille	26
+685		Village de Morhault [?]		1	Lemaux	Marie	18		sa fille	26
+686		Village de Morhault [?]		2	Monnier	Louise	34	cultivatrice	chef	26
+687		Village de Morhault [?]		3	Maby	Julien	71 [?]	maréchal	chef	26
+688		Village de Morhault [?]		3	Maby	Julien	43	maréchal	son fils	26
+689		Village de Morhault [?]		3	Herrouin	Anne	49		sa femme	26
+690		Village de Morhault [?]		4	Chayon [?]	Louise	40	cultivatrice	chef	26
+691		Village de Morhault [?]		5	Langlais	Jean	65 [?]	propriétaire	chef	27
+692		Village de Morhault [?]		5	Gicquel	Anne	40		sa femme	27
+693		Village de Morhault [?]		6	Herrouin	Pierre	28	laboureur	chef	27
+694		Village de Morhault [?]		6	Herrouin	Julien	26		son frère	27
+695		Village de Morhault [?]		6	Herrouin	Julienne	30		leur sœur	27
+696		Village de Morhault [?]		6	Renaud	Marie	16	domestique	domestique	27
+697		Village de Morhault [?]		7	Gicquel	André	49	laboureur	chef de ménage	27
+698		Village de Morhault [?]		7	Fouault	Marguerite	32		sa femme	27
+699		Village de Morhault [?]		7	Gicquel	André	18	laboureur	son fils	27
+700		Village de Morhault [?]		7	Gicquel	Pierre	13	laboureur	son fils	27
+701		Village de Morhault [?]		7	Gicquel	Anne	7		sa fille	27
+702		Village de Morhault [?]		7	Gicquel	Marie	4		sa fille	27
+703		Village de Morhault [?]		7	Lodiaux veuve [?]	Marguerite	66		belle-mère du chef de ménage	27
+704		Village de la Romenais [?]		1	Herrouin [Simonneau ?]	Julien	46	laboureur	chef	27
+705		Village de la Romenais [?]		1	Herrouin	Jean	14	laboureur	son fils	27
+706		Village de la Romenais [?]		1	Herrouin	Marie	20		sa fille	27
+707		Village de la Romenais [?]		1	Herrouin	Perrine	12		sa fille	27
+708		Village de la Romenais [?]		1	Herrouin	Julienne	5		sa fille	27
+709		Village de la Romenais [?]		2	Langlais	Louis	49	laboureur	chef	27
+710		Village de la Romenais [?]		2	Langlais	Anne	60	cultivatrice	sa femme	27
+711		Village de la Romenais [?]		2	Langlais	Marie	48	cultivatrice	[leur sœur ?] même profession	27
+712		Village de la Romenais [?]		2	Herrouin	Julien	14	domestique	domestique	27
+713		Village de la Romenais [?]		3	Riallant	Louise	70	cultivatrice	chef	27
+714		Village de la Romenais [?]		3	Lodiaux	Marie	29		sa fille	27
+715		Village de la Romenais [?]		4	Riallant	Pierre	60	charpentier	chef	27
+716		Village de la Romenais [?]		4	Foré	Marie	50		sa femme	27
+717		Village de la Romenais [?]		4	Riallant	Pierre	27	laboureur	leur fils	27
+718		Village de la Romenais [?]		4	Riallant	Marie	20		leur fille	27
+719		Village de la Romenais [?]		4	Riallant	Anne	14		leur fille	27
+720		Village de la Romenais [?]		4	Riallant	André	8		leur fils	27
+721		Village de la Romenais [?]		5	Cloteau	Joseph	43	menuisier	chef	28
+722		Village de la Romenais [?]		5	Giffard	Marguerite	44		sa femme	28
+723		Village de la Romenais [?]		5	Cloteau	Jean	14	laboureur	leur fils	28
+724		Village de la Romenais [?]		5	Cloteau	Anne	10		leur fille	28
+725		Village de la Romenais [?]		5	Cloteau	Jeanne-Marie	3		leur fille	28
+726		Village de la Romenais [?]		5	Cloteau	Joseph	1 mois		leur fils	28
+727		Village de la Romenais [?]		6	Poirier	Julien	36	laboureur	chef	28
+728		Village de la Romenais [?]		6	Guernel [Guérinel ?]	Julienne	34 [?]		sa femme	28
+729		Village de la Romenais [?]		6	Poirier	François	3		leur fils	28
+730		Village de la Romenais [?]		6	Poirier	Philomène	4 mois		leur fille	28
+731		Village de la Brosse-Robert [?]		1	Gicquel	Julien	60	laboureur	chef	28
+732		Village de la Brosse-Robert [?]		1	Langlais	Gilette	55 [?]		sa femme	28
+733		Village de la Brosse-Robert [?]		1	Gicquel	François	22	laboureur	leur fils	28
+734		Village de la Brosse-Robert [?]		1	Gicquel	Jean	17	laboureur	leur fils	28
+735		Village de la Brosse-Robert [?]		1	Gicquel	Françoise	20		leur fille	28
+736		Village de la Brosse-Robert [?]		1	Gicquel	Anne	18		leur fille	28
+737		Village de la Brosse-Robert [?]		2	Daudin	Pierre	50 [60 ?]	laboureur	chef	28
+738		Village de la Brosse-Robert [?]		2	Judais	Gilette	37 [27 ?]		sa femme	28
+739		Village de la Brosse-Robert [?]		2	Daudin	Louis	12		leur fils	28
+740		Village de la Brosse-Robert [?]		2	Daudin	François	3		leur fils	28
+741		Village de la Brosse-Robert [?]		3	Gicquel	Julien	41	laboureur	chef	28
+742		Village de la Brosse-Robert [?]		3	Vaillandier	Françoise	33 [23 ?]		sa femme	28
+743		Village de la Brosse-Robert [?]		3	Gicquel	Marie	12		leur fille	28
+744		Village de la Brosse-Robert [?]		3	Gicquel	Julienne	9		leur fille	28
+745		Village de la Brosse-Robert [?]		4	Monnier	Pierre	24	maçon	chef [?]	28
+746		Village de la Brosse-Robert [?]		4	Bouchard veuve Monnier	Jacquette	61	cultivatrice	sa mère	28
