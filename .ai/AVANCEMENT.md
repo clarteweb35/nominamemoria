@@ -83,3 +83,7 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - `node construire.mjs` réussi ; publié avec l’accord de Julien.
 
 - 08/12/2026 : FAIT (build OK) — recensement 1891 de La Dominelais (11 NUM 35098/12) : `/archives/la-dominelais-recensement-1891/`, 1 590 habitants par hameau et foyer, 58 images ; nouveau type de document `recensement` (construire.mjs, modeles/archives.mjs). Comptes identiques à la récapitulation ; orthographe non relue.
+
+## 08/12/2026 (suite)
+- En ligne : recensements de La Noë-Blanche 1856 (746 personnes, 2 pages manquantes) et 1896 (1 283), mariages 1881 de La Dominelais.
+- Recensement 1851 de Grand-Fougeray NON publié : lecture trop fautive (page témoin), à relire à pleine résolution.

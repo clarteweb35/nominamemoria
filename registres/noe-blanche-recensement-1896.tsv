@@ -1,0 +1,1284 @@
+n	quartier	hameau	maison	menage	nom	prenoms	age	profession	situation	vue
+1		Le Bourg		1	Collet	Clément	55 [?]	recteur	chef de ménage	2
+2		Le Bourg		1	Cocault	Claude	34	vicaire		2
+3		Le Bourg		1	Legobien	Jeanne	76	domestique		2
+4		Le Bourg		1	Péniguel	Anne-Marie	45	[domestique]		2
+5		Le Bourg		1	Péniguel	Marie-Louise	43	[domestique]		2
+6		Le Bourg		2	Amice	Marie	61	tailleuse	chef de ménage	2
+7		Le Bourg		3	Foucault	Pierre	73	laboureur	chef de ménage	2
+8		Le Bourg		4	Frédel	Pierre	4? [48 ?]	laboureur	chef de ménage	2
+9		Le Bourg		4	Boulier	Françoise	26	cultivatrice	sa femme	2
+10		Le Bourg		4	Frédel	Pierre	19	laboureur	leur fils	2
+11		Le Bourg		5	Riallant	André	47	tailleur	chef de ménage	2
+12		Le Bourg		5	Bouquet	Eugénie	36	couturière [?]	sa femme	2
+13		Le Bourg		5	Riallant	Francis	8	sans profession	leur fils aîné	2
+14		Le Bourg		5	Riallant	Pierre	7	sans profession	leur fils jeune	2
+15		Le Bourg		6	Michel	François	4? [45 ?]	tisserand	chef de ménage	2
+16		Le Bourg		6	Houizot	Marie	38	sans profession	sa femme	2
+17		Le Bourg		6	Michel	François	11	sans profession	leur fils	2
+18		Le Bourg		7	Siloret	Jean	47	charpentier	chef de ménage	2
+19		Le Bourg		7	Dubois	Philomène	40	cabaretière	sa femme	2
+20		Le Bourg		7	Siloret	Barthélemy	7	sans profession	leur fils aîné	2
+21		Le Bourg		7	Siloret	Pierre	3	sans profession	leur fils cadet	2
+22		Le Bourg		7	Siloret	Auguste	7 mois	sans profession	leur fils jeune	2
+23		Le Bourg		7	Siloret	Marie-Joséphine	15	sans profession	leur fille aînée	2
+24		Le Bourg		7	Siloret	Augustine	13	sans profession	leur fille jeune	2
+25		Le Bourg		7	Morel	Joseph	23	charpentier	ouvrier	2
+26		Le Bourg		8	Chapin	Julien	52 [?]	charron	chef de ménage	2
+27		Le Bourg		8	Bouchard	Perrine	40	cultivatrice	sa femme	2
+28		Le Bourg		8	Chapin	Joseph	18	laboureur	leur fils aîné	2
+29		Le Bourg		8	Chapin	Julien	8	sans profession	leur fils jeune	2
+30		Le Bourg		8	Chapin	Françoise	13	sans profession	leur fille	2
+31		Le Bourg		9	Caillandier	François	32	laboureur	chef de ménage	3
+32		Le Bourg		9	Caillandier	Marie	34	cultivatrice	sa femme	3
+33		Le Bourg		9	Caillandier	Marie-Joséphine	4	sans profession	leur fille aînée	3
+34		Le Bourg		9	Caillandier	Véronique	6 mois	sans profession	leur fille jeune	3
+35		Le Bourg		9	Derion	Claire	17	domestique	domestique	3
+36		Le Bourg		10	Cornu	Jean	52	laboureur	chef de ménage	3
+37		Le Bourg		10	Caillandier	Philomène	30	cultivatrice	sa femme	3
+38		Le Bourg		10	Cornu	Célestin	7	sans profession	leur fils	3
+39		Le Bourg		10	Cornu	Philomène	9	sans profession	leur fille aînée	3
+40		Le Bourg		10	Cornu	Marie	5	sans profession	leur fille cadette	3
+41		Le Bourg		10	Cornu	Juliette	2	sans profession	leur fille jeune	3
+42		Le Bourg		10	Hoguet	Marie	62	cultivatrice	mère de l'épouse	3
+43		Le Bourg		11	Delagrée	Pierre	36	maréchal	chef de ménage	3
+44		Le Bourg		11	Chevrier	Désirée-Anne-Marie	26	ménagère	sa femme	3
+45		Le Bourg		11	Delagrée	Ambroise	5	sans profession	leur fils	3
+46		Le Bourg		11	Delagrée	Désirée-Anne-Marie	7	sans profession	leur fille	3
+47		Le Bourg		11	Gilbert	Jean	35	maréchal	ouvrier	3
+48		Le Bourg		12	Monnier	Marie	36	épicière	chef de ménage	3
+49		Le Bourg		12	Choblet	Julien	13	sans profession	son fils	3
+50		Le Bourg		12	Choblet	Françoise	17	tailleuse	sa fille aînée	3
+51		Le Bourg		12	Choblet	Marie	10	sans profession	sa fille jeune	3
+52		Le Bourg		12	Saulnier	Jean	30	maçon	ouvrier	3
+53		Le Bourg		13	Maby	Jean	47	laboureur	chef de ménage	3
+54		Le Bourg		13	Gesny	Marie	47	cultivatrice	sa femme	3
+55		Le Bourg		13	Maby	Pierre	21	laboureur	leur fils	3
+56		Le Bourg		13	Maby	Amélie	18	cultivatrice	leur fille	3
+57		Le Bourg		14	Lemaux	René	63	journalier	chef de ménage	3
+58		Le Bourg		14	Roué	Marie	51	journalière	sa femme	3
+59		Le Bourg		15	Dudouet	Jean	79	journalier	chef de ménage	3
+60		Le Bourg		16	Bouchard	Jeanne	64	ménagère	chef de ménage	3
+61		Le Bourg		17	Cohu	Claude	34	carrier	chef de ménage	4
+62		Le Bourg		17	Monnier	Julienne	33	ménagère	sa femme	4
+63		Le Bourg		17	Cohu	Claude	8	sans profession	leur fils aîné	4
+64		Le Bourg		17	Cohu	Francis	1 mois	sans profession	leur fils jeune	4
+65		Le Bourg		17	Cohu	Juliette	4	sans profession	leur fille	4
+66		Le Bourg		18	Hoguet	Philomène	50	épicière	chef de ménage	4
+67		Le Bourg		19	Guillois	Pierre	33	sabotier	chef de ménage	4
+68		Le Bourg		19	Guillois	Marie	37	cabaretière	sa femme	4
+69		Le Bourg		19	Guillois	François	5 mois	sans profession	leur fils aîné	4
+70		Le Bourg		19	Tiger	Pierre	11	sans profession	leur fils jeune du 1er mariage	4
+71		Le Bourg		19	Tiger	Marie	7	sans profession	fille du 1er mariage	4
+72		Le Bourg		20	Guillois	Pierre	83	laboureur	chef de ménage	4
+73		Le Bourg		20	Gaudichon	Marie	16	sans profession	sa petite-fille	4
+74		Le Bourg		21	Dehoux	Joseph	47	sabotier	chef de ménage	4
+75		Le Bourg		21	Gantinet	Victoire	48	ménagère	sa femme	4
+76		Le Bourg		21	Dehoux	Joseph	9	sans profession	leur fils	4
+77		Le Bourg		21	Dehoux	Marie	11	sans profession	leur fille	4
+78		Le Bourg		22	Cardif	Jean	28	laboureur	chef de ménage	4
+79		Le Bourg		22	Migot	Françoise	26	cultivatrice	sa femme	4
+80		Le Bourg		23	Sorais	Jean	48	laboureur	chef de ménage	4
+81		Le Bourg		23	Guiheux	Rose	41	cultivatrice	sa femme	4
+82		Le Bourg		23	Sorais	Jean	9	sans profession	leur fils	4
+83		Le Bourg		23	Sorais	Marie-Rose	21	cultivatrice	leur fille	4
+84		Le Bourg		24	Cauchin	Julien-Amand	31	instituteur	chef de ménage	4
+85		Le Bourg		24	Guyon	Gabrielle	27	institutrice	sa femme	4
+86		Le Bourg		25	Divet	Marie	44	cultivatrice	chef de ménage	4
+87		Le Bourg		25	Monnier	François	9	sans profession	son fils aîné	4
+88		Le Bourg		25	Monnier	Pierre	6	sans profession	son fils jeune	4
+89		Le Bourg		25	Pentecôte	Julien	55	laboureur	domestique	4
+90		Le Bourg		25	Pentecôte	Annette	18	cultivatrice	domestique	4
+91		Le Bourg		26	Monnier	Julien	48	maréchal	chef de ménage	5
+92		Le Bourg		26	Monnier	Julienne	41	cabaretière	sa femme	5
+93		Le Bourg		26	Monnier	Marie	13	sans profession	leur fille	5
+94		Le Bourg		26	Labrier [?]	Pierre	17	maréchal	ouvrier	5
+95		Le Bourg		26	Coché [?]	Joseph	40	[maréchal ?]	[ouvrier ?]	5
+96		Le Bourg		27	Delagrée	Armand	34	laboureur	chef de ménage	5
+97		Le Bourg		27	Aubry	Jeanne-Marie	27	cultivatrice	sa femme	5
+98		Le Bourg		27	Delagrée	Joseph-Marie	6 mois	sans profession	leur fils	5
+99		Le Bourg		27	Gasel [?]	Anne	68	cultivatrice	mère de l'épouse	5
+100		Le Bourg		28	Moineau	Julien	61	journalier	chef de ménage	5
+101		Le Bourg		28	Dubois	Anne	50	[ménagère]	sa femme	5
+102		Le Bourg		28	Moineau	Madeleine	22	tailleuse	leur fille aînée	5
+103		Le Bourg		28	Moineau	Marie	20	[tailleuse]	leur fille jeune	5
+104		Le Bourg		28	Moineau	Francis	7	sans profession	leur fils	5
+105		Le Bourg		29	Philouze	Julien	46	laboureur	chef de ménage	5
+106		Le Bourg		29	Monnier	Perrine	44	épicière	sa femme	5
+107		Le Bourg		29	Philouze	Emmanuel	12	sans profession	leur fils	5
+108		Le Bourg		29	Philouze	Anne-Marie	8	sans profession	leur fille	5
+109		Le Bourg		29	Dehoux	Véronique	14	domestique	domestique	5
+110		Le Bourg		29	Lechêne	Joseph	32	[domestique]	domestique	5
+111		Le Bourg		30	Riaux	Pierre	48	laboureur	chef de ménage	5
+112		Le Bourg		30	Hoguet	Françoise	52	cultivatrice	sa femme	5
+113		Le Bourg		30	Riaux	Pierre	14	sans profession	leur fils aîné	5
+114		Le Bourg		30	Riaux	Joseph	9	sans profession	leur fils jeune	5
+115		Le Bourg		30	Riaux	Marie	22	cultivatrice	leur fille aînée	5
+116		Le Bourg		30	Riaux	Françoise	16	[cultivatrice]	leur fille jeune	5
+117		Le Bourg		31	Guillois	Françoise	38	[sans profession]	chef de ménage	5
+118		Le Bourg		31	Journeau	Marie	9	sans profession	sa fille aînée	5
+119		Le Bourg		31	Journeau	Mélie	4	sans profession	sa fille jeune	5
+120		Le Bourg		32	Boulier	Perrine	70	ménagère	chef de ménage	5
+121		Le Bourg		33	Breger	Marie	66	journalier	chef de ménage	6
+122		Le Bourg		34	Noël	Thérèse	42	institutrice	chef de ménage	6
+123		Le Bourg		34	Giffard	Colombe	20	[institutrice adjointe ?]		6
+124		Le Bourg		34	Balé	Reine	47	cuisinière		6
+125		Le Bourg		34	Rupin	Marie	8	sans profession	[élève pensionnaire]	6
+126		Le Bourg		34	Gendrot	Victoire	11	[sans profession]	[élève pensionnaire]	6
+127		Le Bourg		34	Langlais	Rose	10	[sans profession]	[élève pensionnaire]	6
+128		Le Bourg		34	Pécot	Marie	11	[sans profession]	[élève pensionnaire]	6
+129		Le Bourg		34	Houizot	Marie	10	[sans profession]	[élève pensionnaire]	6
+130		Le Bourg		34	Langlais	Eugénie	11	[sans profession]	[élève pensionnaire]	6
+131		Le Bourg		34	Judais	Françoise	9	[sans profession]	[élève pensionnaire]	6
+132		Le Bourg		34	Cloteau	Léonie	9	[sans profession]	[élève pensionnaire]	6
+133		Le Bourg		34	Cloteau	Anne-Marie	9	[sans profession]	[élève pensionnaire]	6
+134		Le Bourg		34	Philippeau	Victorine	10	[sans profession]	[élève pensionnaire]	6
+135		Le Bourg		34	Boutin	Véronique	6	[sans profession]	[élève pensionnaire]	6
+136		Le Bourg		34	Prié	Nathalie	12	[sans profession]	[élève pensionnaire]	6
+137		Le Bourg		34	Pelé	Françoise	9	[sans profession]	[élève pensionnaire]	6
+138		Le Bourg		34	Odion	Marie	10	[sans profession]	[élève pensionnaire]	6
+139		Le Bourg		34	Pageau	Amélie	9	[sans profession]	[élève pensionnaire]	6
+140		Le Bourg		34	Daudin	Marie	10	[sans profession]	[élève pensionnaire]	6
+141		Le Bourg		34	Cessier	Marie	7	[sans profession]	[élève pensionnaire]	6
+142		Le Bourg		34	Guiheux	Marie	10	[sans profession]	[élève pensionnaire]	6
+143		Le Bourg		34	Marchand	Noélie	10	[sans profession]	[élève pensionnaire]	6
+144		Le Bourg		35	Perrault	Joseph	47	laboureur	chef de ménage	6
+145		Le Bourg		35	Perrault	Joseph	20	laboureur	son fils aîné	6
+146		Le Bourg		35	Perrault	François	18	laboureur	son fils	6
+147		Le Bourg		35	Perrault	Victor	16	laboureur	son fils	6
+148		Le Bourg		35	Perrault	Théophile	12	sans profession	son fils	6
+149		Le Bourg		35	Perrault	Marie	22	cultivatrice	sa fille aînée	6
+150		Le Bourg		35	Perrault	Augustine	14	[cultivatrice]	sa fille jeune	6
+151		Le Bourg		35	Briand	Renée	82	cultivatrice	mère de l'épouse	7
+152		Le Bourg		36	Blanchet	Eugène	35	cordonnier	chef de ménage	7
+153		Le Bourg		36	Urroy [?]	Marie	30	ménagère	sa femme	7
+154		Le Bourg		36	Blanchet	Germaine	8	sans profession	leur fille aînée	7
+155		Le Bourg		36	Blanchet	Amélie	7	sans profession	leur fille jeune	7
+156		Le Bourg		37	Delouche	Marie	49	épicière	chef de ménage	7
+157		Le Bourg		37	Dubé	Théodore	20	sabotier	son fils aîné	7
+158		Le Bourg		37	Dubé	Pierre	18	[sabotier]	son fils cadet	7
+159		Le Bourg		37	Dubé	Francis	9	sans profession	son fils jeune	7
+160		Le Bourg		37	Caba	François	29	sabotier	ouvrier	7
+161		Le Bourg		37	Mandaux	Louis	18	[sabotier]	ouvrier	7
+162		Le Bourg		38	Bruneau	Louis	42	cordonnier	chef de ménage	7
+163		Le Bourg		38	Péniguel	Julienne	42	cabaretière	sa femme	7
+164		Le Bourg		38	Bruneau	Louis	13	sans profession	leur fils aîné	7
+165		Le Bourg		38	Bruneau	Henri	11	sans profession	leur fils cadet	7
+166		Le Bourg		38	Bruneau	Eugène	9	sans profession	leur fils	7
+167		Le Bourg		38	Bruneau	Auguste	2	sans profession	leur fils jeune	7
+168		Le Bourg		39	Chapin	Joseph	49	charpentier	chef de ménage	7
+169		Le Bourg		39	Mérel	Françoise	47	cultivatrice	sa femme	7
+170		Le Bourg		39	Chapin	Francis	18	charpentier	leur fils aîné	7
+171		Le Bourg		39	Chapin	Jean	15	[sans profession]	leur fils jeune	7
+172		Le Bourg		39	Chapin	Marie	23	tailleuse	leur fille aînée	7
+173		Le Bourg		39	Chapin	Véronique	22	cultivatrice	leur fille jeune	7
+174		Le Bourg		40	Bonnier	Jean	36	cantonnier	chef de ménage	7
+175		Le Bourg		40	Choplain	Adélaïde	36	cultivatrice	sa femme	7
+176		Le Bourg		40	Bonnier	Joseph	10 mois	sans profession	leur fils	7
+177		Le Bourg		40	Choplain	Joseph	64	menuisier	père de l'épouse	7
+178		Le Bourg		41	Brochard	Jean	42	charron	chef de ménage	7
+179		Le Bourg		41	Marchand	Julienne	42	ménagère	sa femme	7
+180		Le Bourg		41	Brochard	Jean	8	sans profession	leur fils aîné	7
+181		Le Bourg		41	Brochard	Léon	15 mois	sans profession	leur fils jeune	8
+182		Le Bourg		41	Brochard	Léonie	10	sans profession	leur fille aînée	8
+183		Le Bourg		41	Brochard	Thérèse	6	sans profession	leur fille jeune	8
+184		Le Bourg		41	Douard	Françoise	16	domestique	domestique	8
+185		Le Bourg		41	Poirier	Jean	32	charron	ouvrier	8
+186		Le Bourg		42	Dubé	Pierre	45 [?]	laboureur	chef de ménage	8
+187		Le Bourg		42	Gille	Marie	34	cultivatrice	sa femme	8
+188		Le Bourg		42	Dubé	Pierre	11	sans profession	leur fils aîné	8
+189		Le Bourg		42	Dubé	Louis	4	sans profession	leur fils jeune	8
+190		Le Bourg		42	Dubé	Mélanie	12	sans profession	leur fille	8
+191		Le Bourg		42	Yvon	Françoise	76	cultivatrice	mère de l'épouse	8
+192		Le Bourg		43	Beillot	Benjamin	33	charpentier	chef de ménage	8
+193		Le Bourg		43	Gandebœuf	Perrine	35	ménagère	sa femme	8
+194		Le Bourg		43	Beillot	Pierre	9	sans profession	leur fils aîné	8
+195		Le Bourg		43	Beillot	Jules	18 mois	sans profession	leur fils jeune	8
+196		Le Bourg		43	Beillot	Marie	2	sans profession	leur fille	8
+197		Couëlgrenne [?]		1	Bouchard	Louis	42	laboureur	chef de ménage	8
+198		Couëlgrenne [?]		1	Hamon	Françoise	40	cultivatrice	sa femme	8
+199		Couëlgrenne [?]		1	Bouchard	Jean	14	sans profession	leur fils aîné	8
+200		Couëlgrenne [?]		1	Bouchard	Louis	6	sans profession	leur fils jeune	8
+201		Couëlgrenne [?]		1	Bouchard	Marie-Joseph	13	sans profession	leur fille aînée	8
+202		Couëlgrenne [?]		1	Bouchard	Léonie	11	sans profession	leur fille jeune	8
+203		Couëlgrenne [?]		2	Bouchard	Pierre	31	laboureur	chef de ménage	8
+204		Couëlgrenne [?]		2	Caillandier	Julienne	29	cultivatrice	sa femme	8
+205		Couëlgrenne [?]		2	Bouchard	Pierre	11 mois	sans profession	leur fils	8
+206		Couëlgrenne [?]		2	Bouchard	Marie	3	sans profession	leur fille	8
+207		Couëlgrenne [?]		2	Simon	Mélanie	14	domestique	domestique	8
+208		Couëlgrenne [?]		3	Divet	Gillette	64	journalier	chef de ménage	8
+209		Couëlgrenne [?]		4	Foucault	François	66	laboureur	chef de ménage	8
+210		Couëlgrenne [?]		4	Thieuré [?]	Jeanne	66	cultivatrice	sa femme	8
+211		Couëlgrenne [?]		5	Lodiceau [?]	Perrine	65	cultivatrice	chef de ménage	9
+212		Couëlgrenne [?]		6	Mérel	François	32	laboureur	chef de ménage	9
+213		Couëlgrenne [?]		6	Josse	Perrine	31	cultivatrice	sa femme	9
+214		Couëlgrenne [?]		6	Mérel	François	6	sans profession	leur fils aîné	9
+215		Couëlgrenne [?]		6	Mérel	Jean-Marie	3	sans profession	leur fils jeune	9
+216		La Providence		1	Orain	Pierre	65	laboureur	chef de ménage	9
+217		La Providence		1	Dutertre	Françoise	60	cultivatrice	sa femme	9
+218		La Providence		1	Orain	François	18	laboureur	leur fils	9
+219		La Providence		2	Valin	Julienne	60	journalière	chef de ménage	9
+220		La Providence		2	Philippart	Adèle	40	journalière	sa fille	9
+221		Le Point du Jour		1	Durand	Louis	46	meunier	chef de ménage	9
+222		Le Point du Jour		1	Mérel	Anne	41	tailleuse	sa femme	9
+223		Le Point du Jour		1	Durand	François	18	tailleur	leur fils aîné	9
+224		Le Point du Jour		1	Durand	Jean	12	sans profession	leur fils cadet	9
+225		Le Point du Jour		1	Durand	Louis	11	sans profession	leur fils 3e	9
+226		Le Point du Jour		1	Durand	Mélanie	7	sans profession	leur fille aînée	9
+227		Le Point du Jour		1	Durand	Élie	3	sans profession	leur fille cadette	9
+228		Le Point du Jour		1	Durand	Véronique	1	sans profession	leur fille jeune	9
+229		Belle Vue		1	Heurtel	Anne-Marie	57	cultivatrice	chef de ménage	9
+230		Belle Vue		1	Guerrier	Émile	26	laboureur	son fils aîné	9
+231		Belle Vue		1	Guerrier	Auguste	23	laboureur	son fils jeune	9
+232		Belle Vue		1	Guerrier	Henriette	3	sans profession	sa petite-fille	9
+233		Moulin Chaisel [?]		1	Pauvert	Julien-Martin	50	meunier	chef de ménage	9
+234		Moulin Chaisel [?]		1	Monnier	Jeanne	43	cultivatrice	sa femme	9
+235		Moulin Chaisel [?]		1	Pauvert	Annette	18	[cultivatrice]	leur fille aînée	9
+236		Moulin Chaisel [?]		1	Pauvert	Françoise	16	[cultivatrice]	leur fille jeune	9
+237		Moulin Chaisel [?]		1	Pauvert	Martin	63	domestique	domestique	9
+238		Moulin Chaisel [?]		1	Chamanelle [?]	Francis	27	[domestique]	[domestique]	9
+239		Moulin Chaisel [?]		1	Dubois	Noélie	5	sans profession	leur nièce	9
+240		Sévignac		1	Briand	Pierre	43	laboureur	chef de ménage	9
+241		Sévignac		1	Judais	Marie	46	cultivatrice	sa femme	10
+242		Sévignac		1	Briand	Pierre	20	laboureur	leur fils aîné	10
+243		Sévignac		1	Briand	François	17	[laboureur]	leur fils 2e	10
+244		Sévignac		1	Briand	Jules	15	[laboureur]	leur fils 3e	10
+245		Sévignac		1	Briand	Auguste	11	sans profession	leur fils 4e	10
+246		Sévignac		1	Briand	Joseph	7	sans profession	leur fils 5e	10
+247		Sévignac		1	Briand	Joseph	71	laboureur	père de l'époux	10
+248		Sévignac		2	Herrouin	Jean-Marie	40	[laboureur]	chef de ménage	10
+249		Sévignac		2	Hervault	Perrine	37	cultivatrice	sa femme	10
+250		Sévignac		2	Leray	[prénom non écrit]	13	sans profession	nièce de l'épouse	10
+251		Sévignac		3	Morel [Hoarel ?]	Perrine	48	cultivatrice	chef de ménage	10
+252		Sévignac		3	Pentecôte	Augustine	8	sans profession	sa fille	10
+253		Sévignac		4	Bardoul	Julien	62	laboureur	chef de ménage	10
+254		Sévignac		4	Droudun [?]	Anne	52	cultivatrice	sa femme	10
+255		Sévignac		4	Bardoul	Julien	22	laboureur	leur fils aîné	10
+256		Sévignac		4	Bardoul	François	13	sans profession	leur fils jeune	10
+257		Sévignac		4	Bardoul	Marie	28	cultivatrice	leur fille aînée	10
+258		Sévignac		4	Bardoul	Aimée	19	[cultivatrice]	leur fille jeune	10
+259		Sévignac		5	Fézais	Françoise	62	[cultivatrice]	chef de ménage	10
+260		Sévignac		5	Fézais	Julien	68 [?]	laboureur	frère de l'épouse [père de l'épouse ?]	10
+261		Sévignac		5	Gicquel	André	19	[laboureur]	neveu de l'épouse	10
+262		Sévignac		5	Lasnier	Marie	17	domestique	domestique	10
+263		Sévignac		6	Laurent	François	47	laboureur	chef de ménage	10
+264		Sévignac		6	Roux	Jeanne	41	cultivatrice	sa femme	10
+265		Sévignac		6	Laurent	François	15	laboureur	leur fils	10
+266		Sévignac		6	Laurent	Marie	13	sans profession	leur fille aînée	10
+267		Sévignac		6	Laurent	Léonie	2	sans profession	leur fille jeune	10
+268		Sévignac		7	Poirier	Jacques	65	journalier	chef de ménage	10
+269		Sévignac		7	Breger	Françoise	70	[journalière]	sa femme	10
+270		Sévignac		7	Poirier	Ferdinand	6	sans profession	leur petit-fils	10
+271		Sévignac		8	Jolivel	Eugène	45	menuisier	chef de ménage	11
+272		Sévignac		8	Volner [?]	Amélie	35	ménagère	sa femme	11
+273		Sévignac		9	Poirier	Anne	60	journalière	chef de ménage	11
+274		Sévignac		9	Poirier	Jeanne	30	[journalière]	sa fille	11
+275		Sévignac		10	Boulier	François	38	laboureur	chef de ménage	11
+276		Sévignac		10	Bouchard	Jeanne	35	cultivatrice	sa femme	11
+277		Sévignac		10	Boulier	François	12	sans profession	leur fils aîné	11
+278		Sévignac		10	Boulier	Célestin	3	sans profession	leur fils jeune	11
+279		Sévignac		10	Boulier	Marie	9	sans profession	leur fille	11
+280		Sévignac		11	Roux	Julien	66	laboureur	chef de ménage	11
+281		Sévignac		11	Lefeuvre	Jeanne	75	cultivatrice	sa femme	11
+282		Sévignac		12	Roux	Louis	30	laboureur	chef de ménage	11
+283		Sévignac		12	Beillot	Jeanne-Marie	32	cultivatrice	sa femme	11
+284		Sévignac		13	Monnier	Pierre	43	laboureur	chef de ménage	11
+285		Sévignac		13	Hamon	Julienne	41	cultivatrice	sa femme	11
+286		Sévignac		13	Monnier	Pierre	17	laboureur	leur fils aîné	11
+287		Sévignac		13	Monnier	Eugène	14	sans profession	leur fils cadet	11
+288		Sévignac		13	Monnier	Julien	12	sans profession	leur fils jeune	11
+289		Sévignac		13	Monnier	Jeanne-Marie	18	cultivatrice	leur fille	11
+290		Sévignac		14	Fauchet	Pierre	34	laboureur	chef de ménage	11
+291		Sévignac		14	Souffleux	Julienne	33	cultivatrice	sa femme	11
+292		Sévignac		14	Fauchet	Ferdinand	8	sans profession	leur fils aîné	11
+293		Sévignac		14	Fauchet	Emmanuel	5	sans profession	leur fils jeune	11
+294		Sévignac		14	Fauchet	Marie	3	sans profession	leur fille	11
+295		Sévignac		14	Moisan	Marie	80	cultivatrice	mère de l'épouse	11
+296		Sévignac		15	Primault	Pierre	42	laboureur	chef de ménage	11
+297		Sévignac		15	Judais	Julienne	41	cultivatrice	sa femme	11
+298		Sévignac		15	Primault	François	7	sans profession	leur fils aîné	11
+299		Sévignac		15	Primault	Jean-Marie	4	sans profession	leur fils jeune	11
+300		Sévignac		15	Judais	Jean	73	laboureur	père de l'épouse	11
+301		Sévignac		16	Dubois	François	43	laboureur	chef de ménage	12
+302		Sévignac		16	Primault	Marie	28	cultivatrice	sa femme	12
+303		Sévignac		16	Dubois	Paule	5	sans profession	leur fille	12
+304		Sévignac		16	Dubois	Augustine	2	sans profession	leur fille	12
+305		Sévignac		17	Langlais	Jean	34	laboureur	chef de ménage	12
+306		Sévignac		17	Boulier	Perrine	30	cultivatrice	sa femme	12
+307		Sévignac		17	Langlais	Marie	4	sans profession	leur fille aînée	12
+308		Sévignac		17	Langlais	Augustine	2	sans profession	leur fille jeune	12
+309		Sévignac		17	Poirier	Marie	27	domestique	domestique	12
+310		Sévignac		17	Divet	Marie	70	cultivatrice	mère de l'épouse	12
+311		Sévignac		18	Dubois	Jean	54	laboureur	chef de ménage	12
+312		Sévignac		18	Bardoul	Jean-Baptiste	26	[laboureur]	son gendre	12
+313		Sévignac		18	Dubois	Véronique	20	cultivatrice	sa fille	12
+314		Sévignac		18	Bardoul	Jean-Baptiste	1 mois	sans profession	son petit-fils	12
+315		Sévignac		18	Geffriaud	Anne-Marie	19	domestique	domestique	12
+316		Sévignac		19	Giffard	Julien	66	laboureur	chef de ménage	12
+317		Sévignac		19	Delourme	Constante	55	cultivatrice	sa femme	12
+318		Sévignac		19	Delourme	Jules	16	pâtre	pâtre	12
+319		Sévignac		20	Giffard	André	38	laboureur	chef de ménage	12
+320		Sévignac		20	Giffard	François	17	[laboureur]	son fils	12
+321		Sévignac		20	Giffard	Jeanne	19	cultivatrice	sa fille aînée	12
+322		Sévignac		20	Giffard	Philomène	8	sans profession	sa fille jeune	12
+323		Sévignac		21	Voland	Julienne	71	cultivatrice	chef de ménage	12
+324		Sévignac		21	Hervault	Jean-Marie	55	laboureur	son gendre	12
+325		Sévignac		21	Renault	Françoise	34	cultivatrice	sa fille	12
+326		Sévignac		21	Hervault	Francis	9	sans profession	son petit-fils	12
+327		Sévignac		21	Labourot	Pierre	38	domestique	domestique	12
+328		Sévignac		21	Bertin	Pierre	16	[domestique]	[domestique]	12
+329		Sévignac		22	Videlot	René	36	laboureur	chef de ménage	12
+330		Sévignac		22	Chapin	Jeanne-Marie	34	cultivatrice	sa femme	12
+331		Sévignac		22	Videlot	Pierre	4	sans profession	leur fils aîné	13
+332		Sévignac		22	Videlot	François	2	sans profession	leur fils 2e	13
+333		Sévignac		22	Videlot	René	1	sans profession	leur fils 3e	13
+334		Sévignac		22	Videlot	Joseph	1 mois	sans profession	leur fils 4e	13
+335		Sévignac		23	Thomas	Victoire	46	cultivatrice	chef de ménage	13
+336		Sévignac		24	Herrault	Julien	55	laboureur	chef de ménage	13
+337		Sévignac		24	Herrouin	Marie	55	cultivatrice	sa femme	13
+338		Sévignac		24	Herrault	Joseph	15	laboureur	leur fils aîné	13
+339		Sévignac		24	Herrault	Auguste	9	sans profession	leur fils jeune	13
+340		Sévignac		24	Herrault	Marie	26	cultivatrice	leur fille	13
+341		Sévignac		25	Dubois	Mathieu	46	laboureur	chef de ménage	13
+342		Sévignac		25	Boulier	Julienne	46	cultivatrice	sa femme	13
+343		Sévignac		25	Dubois	Jean	15	laboureur	leur fils aîné	13
+344		Sévignac		25	Dubois	Francis	9	sans profession	leur fils jeune	13
+345		Sévignac		25	Dubois	Virginie	18	cultivatrice	leur fille	13
+346		Sévignac		26	Judais	François	50	laboureur	chef de ménage	13
+347		Sévignac		26	Herrault	Anne	54	cultivatrice	sa femme	13
+348		Sévignac		26	Judais	François	16	laboureur	leur fils	13
+349		Sévignac		26	Judais	Marie	19	cultivatrice	leur fille	13
+350		Sévignac		26	Videlot	Marie	16	sans profession	fille de Videlot René	13
+351		Sévignac		27	Cruchand	Jean	63	laboureur	chef de ménage	13
+352		Sévignac		27	Cruchand	François	38	domestique	neveu de l'époux [de l'épouse ?]	13
+353		Sévignac		27	Cruchand	François	8	sans profession	petit-neveu de l'époux	13
+354		Sévignac		27	Decoucon	Marie	19	domestique	domestique	13
+355		Sévignac		28	Cornu	Pierre	49	laboureur	chef de ménage	13
+356		Sévignac		28	Garçon	Jeanne	44	cultivatrice	sa femme	13
+357		Sévignac		28	Cornu	Joseph	14	sans profession	leur fils	13
+358		Sévignac		28	Labourot	Julien	38	domestique	domestique	13
+359		Sévignac		29	Judais	René	64	laboureur	chef de ménage	13
+360		Sévignac		29	Langlais	Marguerite	64	cultivatrice	sa femme	13
+361		Sévignac		29	Judais	Pierre	33	laboureur	leur fils (suite du ménage Judais René)	14
+362		Sévignac		29	Rolais [?]	Valentine	30	cultivatrice	sa femme	14
+363		Sévignac		30	Mahé	Léon	28	laboureur	chef de ménage	14
+364		Sévignac		30	Hervé	Victoire	28	cultivatrice	sa femme	14
+365		Sévignac		30	Mahé	Léontine	6	sans profession	leur fille aînée	14
+366		Sévignac		30	Mahé	Marcelline	4	sans profession	leur fille cadette	14
+367		Sévignac		30	Mahé	Virginie	1	sans profession	leur fille jeune	14
+368		Sévignac		31	Langlais	Julien	38	laboureur	chef de ménage	14
+369		Sévignac		31	Giffard	Françoise	30	cultivatrice	sa femme	14
+370		Sévignac		31	Langlais	Julien	12	sans profession	leur fils aîné	14
+371		Sévignac		31	Langlais	Eugène	2	sans profession	leur fils cadet	14
+372		Sévignac		31	Langlais	Francis	6 mois	sans profession	leur fils jeune	14
+373		Sévignac		31	Langlais	Marie	8	sans profession	leur fille aînée	14
+374		Sévignac		31	Langlais	Léonie	6	sans profession	leur fille cadette	14
+375		Sévignac		31	Langlais	Armentine	2	sans profession	leur fille jeune	14
+376		Sévignac		31	Greffier	Mathieu	24	domestique	domestique	14
+377		Sévignac		32	Souffleux	Baptiste	35	laboureur	chef de ménage	14
+378		Sévignac		32	Jarret	Louise	26	cultivatrice	sa femme	14
+379		Sévignac		32	Souffleux	Alphonse	9	sans profession	leur fils	14
+380		Sévignac		32	Souffleux	Anne-Marie	3	sans profession	leur fille	14
+381		Sévignac		32	Renault	François	17	domestique	domestique	14
+382		Sévignac		33	Hamon	Jean	40	laboureur	chef de ménage	14
+383		Sévignac		33	Langlais	Anne-Marie	36	cultivatrice	sa femme	14
+384		Sévignac		33	Hamon	Julien-Marie	7	sans profession	leur fils aîné	14
+385		Sévignac		33	Hamon	Eugène	5	sans profession	leur fils jeune	14
+386		Sévignac		33	Hamon	Marie	2	sans profession	leur fille	14
+387		Sévignac		34	Ferré	François	50	laboureur	chef de ménage	14
+388		Sévignac		34	Ferré	Marie	14	sans profession	sa fille	14
+389		Sévignac		34	Duval	Jeanne	75	cultivatrice	mère de l'épouse	14
+390		Sévignac		35	Hamon	François	40	ouvrier [?]	chef de ménage	14
+391		Sévignac		35	Dubois	Anne	30	cultivatrice	sa femme	15
+392		Sévignac		35	Hamon	Jean	9	sans profession	leur fils aîné	15
+393		Sévignac		35	Hamon	Toussaint	7	sans profession	leur fils cadet	15
+394		Sévignac		35	Hamon	Pierre	2	sans profession	leur fils jeune	15
+395		Sévignac		35	Hamon	Marie	9 [?]	sans profession	leur fille	15
+396		Sévignac		35	Boulier	Anne	70	cultivatrice	mère de l'épouse	15
+397		Sévignac		36	Chéré [?]	Jean	65	cantonnier	chef de ménage	15
+398		Sévignac		36	Dubois	Perrine	45	cultivatrice	sa femme	15
+399		Sévignac		37	Dubois	Victor	38	laboureur	chef de ménage	15
+400		Sévignac		37	Chardronnet	Perrine	48	cultivatrice	sa femme	15
+401		Sévignac		37	Dubois	François	5	sans profession	leur fils	15
+402		Sévignac		38	Dubois	Auguste	38	meunier	chef de ménage	15
+403		Sévignac		38	Geffriaud	Anne	38	cultivatrice	sa femme	15
+404		Sévignac		38	Dubois	Auguste	7	sans profession	leur fils aîné	15
+405		Sévignac		38	Dubois	Agnès	4	sans profession	leur fille jeune [fils jeune ?]	15
+406		Sévignac		38	Dubois	Anne	9	sans profession	leur fille aînée	15
+407		Sévignac		38	Dubois	Félicité	6 mois	sans profession	leur fille jeune	15
+408		Sévignac		39	Bouchard	Anne	65	journalière	chef de ménage	15
+409		Sévignac		39	Bouvet	Jeanne	24	[journalière]	sa fille	15
+410		Sévignac		39	Bouvet	Eugène	1	sans profession	son petit-fils	15
+411		Sévignac		40	Chauvin	René	36	journalier	chef de ménage	15
+412		Sévignac		40	Primault	Anne	48	[journalière]	sa femme	15
+413		Sévignac		40	Chauvin	François	10	sans profession	leur fils aîné	15
+414		Sévignac		40	Chauvin	Pierre-Marie	4	sans profession	leur fils jeune	15
+415		Sévignac		40	Chauvin	Marie	7	sans profession	leur fille aînée	15
+416		Sévignac		40	Chauvin	Armentine	6 mois	sans profession	leur fille jeune	15
+417		Sévignac		41	Chauvin	Louis	59	journalier	chef de ménage	15
+418		Sévignac		41	Chauvin	Véronique	22	[journalière]	sa fille	15
+419		Sévignac		42	Chauvin	Alexis	62	[journalier]	chef de ménage	15
+420		Sévignac		42	Guerrier	Pierre	27	[?]	[?]	15
+421		Sévignac		43	Mallier	Jean	53	laboureur	chef de ménage	16
+422		Sévignac		43	Herrouin	Jeanne	53	cultivatrice	sa femme	16
+423		Sévignac		43	Mallier	Auguste	18	laboureur	leur fils aîné	16
+424		Sévignac		43	Mallier	Joseph	16	[laboureur]	leur fils jeune	16
+425		Sévignac		43	Mallier	Marie	11	sans profession	leur fille aînée	16
+426		Sévignac		43	Mallier	Eugénie	8	sans profession	leur fille jeune	16
+427		Sévignac		44	Ribot	Anne	38	cultivatrice	chef de ménage	16
+428		Sévignac		44	Colin	Émile	10	sans profession	son fils aîné	16
+429		Sévignac		44	Colin	François	9	sans profession	son fils jeune	16
+430		Sévignac		44	Colin	Marie	7	sans profession	sa fille	16
+431		Sévignac		44	Ribot	Anne	70	cultivatrice	mère de l'épouse	16
+432		Sévignac		45	Briand	Julien	38	laboureur	chef de ménage	16
+433		Sévignac		45	Monnier	Julienne	36	cultivatrice	sa femme	16
+434		Sévignac		45	Briand	Pierre	13	sans profession	leur fils	16
+435		Sévignac		45	Briand	Anne	14	sans profession	leur fille aînée	16
+436		Sévignac		45	Briand	Marie	11	sans profession	leur fille cadette	16
+437		Sévignac		45	Briand	Léonie	6	sans profession	leur fille jeune	16
+438		Sévignac		46	Migot	Jean	62	laboureur	chef de ménage	16
+439		Sévignac		46	Dubois	Perrine	51	cultivatrice	sa femme	16
+440		Sévignac		46	Migot	Jean	27	laboureur	leur fils aîné	16
+441		Sévignac		46	Migot	Julien	24	[laboureur]	leur fils cadet	16
+442		Sévignac		46	Migot	Auguste	16	[laboureur]	leur fils jeune	16
+443		Sévignac		46	Migot	Victorine	11	sans profession	leur fille aînée	16
+444		Sévignac		46	Migot	Eulalie	8	sans profession	leur fille jeune	16
+445		Le Petit Bonheur		1	Mérel	Pierre	73	laboureur	chef de ménage	16
+446		Le Petit Bonheur		1	Mercier	Jeanne	72	cultivatrice	sa femme	16
+447		Le Petit Bonheur		1	Mérel	Clémence	26	[cultivatrice]	leur fille	16
+448		Le Petit Bonheur		1	Durand	Anastasie	9	sans profession	leur petite-fille	16
+449		Le Petit Bonheur		1	Orain	Célestin	4	sans profession	leur petit-fils	16
+450		La Bergerie		1	Chalmel	Pierre	31	laboureur	chef de ménage	16
+451		La Bergerie		1	Lelièvre	Perrine	25	cultivatrice	sa femme	17
+452		La Bergerie		1	Chalmel	Anne-Marie	2	sans profession	leur fille	17
+453		La Bergerie		1	Chalmel	Pierre	3	sans profession	leur fils	17
+454		La Bergerie		1	Fraudt [?]	Marie	21	domestique	domestique	17
+455		Longerais [?]		1	Lezot	Jean	60	laboureur	chef de ménage	17
+456		Longerais [?]		1	Lezot	Pierre	14	[sans profession]	son fils aîné	17
+457		Longerais [?]		1	Lezot	Jean	11	sans profession	son fils jeune	17
+458		Longerais [?]		1	Lezot	Jeanne	20	cultivatrice	sa fille aînée	17
+459		Longerais [?]		1	Lezot	Marie	19	[cultivatrice]	sa fille jeune	17
+460		Longerais [?]		2	Jolivel	Françoise	58	[cultivatrice]	chef de ménage	17
+461		Longerais [?]		2	Fézais	François	31	laboureur	son fils	17
+462		Longerais [?]		2	Renault	Anne-Marie	56	domestique	domestique	17
+463		Longerais [?]		3	Moineau	Françoise	65 [?]	cultivatrice	chef de ménage	17
+464		Longerais [?]		3	Lodiceau	Marie	14	domestique	domestique	17
+465		Longerais [?]		4	Langlais	Julien	76	laboureur	chef de ménage	17
+466		Longerais [?]		4	Hervault	Anne	73	cultivatrice	sa femme	17
+467		Longerais [?]		4	Besnard	Charles	32	laboureur	leur gendre	17
+468		Longerais [?]		4	Langlais	Jeanne	32	cultivatrice	sa femme	17
+469		Longerais [?]		5	Chalmel	Pierre	58	laboureur	chef de ménage	17
+470		Longerais [?]		5	Bosse	Julienne	66	cultivatrice	sa femme	17
+471		Longerais [?]		5	Bosse	Anne	87	[sans profession]	sœur de l'épouse	17
+472		Longerais [?]		5	Chalmel	François	36	laboureur	leur fils	17
+473		Longerais [?]		5	Chauvas [?]	Anne-Marie	32	cultivatrice	sa femme	17
+474		Longerais [?]		5	Chalmel	Jean-Marie	3	sans profession	leur fils aîné	17
+475		Longerais [?]		5	Chalmel	Pierre	1	sans profession	leur fils jeune	17
+476		Longerais [?]		6	Roux	Jean	30	laboureur	chef de ménage	17
+477		Longerais [?]		6	Fézais	Julienne	29	cultivatrice	sa femme	17
+478		Longerais [?]		7	Riot	François	49	laboureur	chef de ménage	17
+479		Longerais [?]		7	Lesage	Jeanne-Marie	50	cultivatrice	sa femme	17
+480		Longerais [?]		7	Riot	Pierre	14	sans profession	leur fils	17
+481		Longerais [?]		7	Riot	Mélanie	9	sans profession	leur fille aînée	18
+482		Longerais [?]		7	Riot	Anne-Marie	8	sans profession	leur fille jeune	18
+483		Longerais [?]		8	Chalmel	André	61	laboureur	chef de ménage	18
+484		Longerais [?]		8	Chalmel	André	14	sans profession	son fils	18
+485		Longerais [?]		8	Chalmel	Philomène	17	sans profession	sa fille	18
+486		La Haute-Ville		1	Letournel	Pierre	36	[laboureur]	chef de ménage	18
+487		La Haute-Ville		1	Fratel	Marie	35	cultivatrice	sa femme	18
+488		La Haute-Ville		1	Letournel	Alexandre	9	sans profession	leur fils aîné	18
+489		La Haute-Ville		1	Letournel	Pierre	4	sans profession	leur fils cadet	18
+490		La Haute-Ville		1	Letournel	Jean-Baptiste	2	sans profession	leur fils jeune	18
+491		La Haute-Ville		1	Letournel	Marie	8	sans profession	leur fille	18
+492		La Haute-Ville		2	Letournel	Pierre	68	laboureur	chef de ménage	18
+493		La Haute-Ville		2	Letournel	Marie	20	cultivatrice	sa fille	18
+494		La Haute-Ville		3	Peltier	Jules	26	laboureur	chef de ménage	18
+495		La Haute-Ville		3	Vivien	Julienne	39	cultivatrice	sa femme	18
+496		La Haute-Ville		3	Vivien	Jeanne	54	[cultivatrice]	sœur de l'épouse	18
+497		La Haute-Ville		4	Cessier	Jean	45	laboureur	chef de ménage	18
+498		La Haute-Ville		4	Boyas	Annette	42	cultivatrice	sa femme	18
+499		La Haute-Ville		4	Cessier	Marie	17	[cultivatrice]	leur fille	18
+500		La Haute-Ville		4	Mallier	Jean	23	domestique	domestique	18
+501		La Haute-Ville		4	Lemaux	René	20	[domestique]	[domestique]	18
+502		La Haute-Ville		4	Gilbert	Louise	18	[domestique]	[domestique]	18
+503		La Haute-Ville		4	Boyas	Ernest	14	[domestique]	[domestique ?]	18
+504		La Haute-Ville		4	Boyas	Eulalie	10	[domestique ?]	[domestique ?]	18
+505		La Haute-Ville		5	Athimon	Pierre	42	laboureur	chef de ménage	18
+506		La Haute-Ville		5	Briand	Anne	43	cultivatrice	sa femme	18
+507		La Haute-Ville		5	Athimon	Pierre	20	laboureur	leur fils aîné	18
+508		La Haute-Ville		5	Athimon	Louis	18	[laboureur]	leur fils 2e	18
+509		La Haute-Ville		5	Athimon	Henri	18 [?]	[laboureur]	leur fils 3e	18
+510		La Haute-Ville		5	Athimon	François	2 mois	sans profession	leur fils 4e	18
+511		La Haute-Ville		5	Athimon	Anne-Marie	13	sans profession	leur fille	19
+512		La Haute-Ville		5	Briand	René	78 [?]	laboureur	père de l'épouse	19
+513		Bas-Braseux		1	Philippot	Jeanne	62	cultivatrice	chef de ménage	19
+514		Bas-Braseux		1	Chauvel	Jean	22	domestique	domestique	19
+515		Bas-Braseux		2	Moineau	René	64	laboureur	chef de ménage	19
+516		Bas-Braseux		2	Thomas	Gabrielle	55	cultivatrice	sa femme	19
+517		Bas-Braseux		3	Chrétien	Julien	55	laboureur	chef de ménage	19
+518		Bas-Braseux		3	Moineau	Anne	58	cultivatrice	sa femme	19
+519		Bas-Braseux		3	Chrétien	Julien	28	laboureur	leur fils	19
+520		Bas-Braseux		4	Cruchand	Jean	29	[laboureur]	chef de ménage	19
+521		Bas-Braseux		4	Cruchand	Rose	36	cultivatrice	sa sœur	19
+522		Bas-Braseux		4	Cruchand	Pierre	12	sans profession	leur neveu	19
+523		Bas-Braseux		4	Cruchand	Joseph	3	[sans profession]	[leur neveu]	19
+524		Bas-Braseux		5	Gicquel	François	62	laboureur	chef de ménage	19
+525		Bas-Braseux		5	Gicquel	François	30	[laboureur]	son fils aîné	19
+526		Bas-Braseux		5	Gicquel	Pierre	29	[laboureur]	son fils jeune	19
+527		Bas-Braseux		5	Cual [?]	Marie	38	domestique	domestique	19
+528		Bas-Braseux		5	Richomme	Louis	14	[domestique]	[domestique]	19
+529		Bas-Braseux		6	Marchand	Jean	46	laboureur	chef de ménage	19
+530		Bas-Braseux		6	Boulier	Marie	34	cultivatrice	sa femme	19
+531		Bas-Braseux		7	Philippot	Jacques	54	laboureur	chef de ménage	19
+532		Bas-Braseux		7	Marchand	Jeanne	53	cultivatrice	sa femme	19
+533		Bas-Braseux		7	Philippot	Jeanne	20	[cultivatrice]	leur fille aînée	19
+534		Bas-Braseux		7	Philippot	Françoise	17	[cultivatrice]	leur fille cadette	19
+535		Bas-Braseux		7	Philippot	Marie	13	sans profession	leur fille jeune	19
+536		Bas-Braseux		7	Foucault	Julien	19	domestique	domestique	19
+537		Haut-Braseux		1	Provost	Pierre	48	laboureur	chef de ménage	19
+538		Haut-Braseux		1	Provost	Pierre	18	[laboureur]	son fils aîné	19
+539		Haut-Braseux		1	Provost	Joseph	7	sans profession	son fils cadet	19
+540		Haut-Braseux		1	Provost	Jean	3	sans profession	son fils jeune	19
+541		Haut-Braseux		2	Dubois	Perrine	37	cultivatrice	chef de ménage	20
+542		Haut-Braseux		3	Pelherbe	Louis	63	laboureur	chef de ménage	20
+543		Haut-Braseux		3	Fournie	Jeanne	58	cultivatrice	sa femme	20
+544		Haut-Braseux		3	Pelherbe	Jean-Baptiste	26	laboureur	leur fils	20
+545		Haut-Braseux		4	Douard	Pierre	58	[laboureur]	chef de ménage	20
+546		Haut-Braseux		4	Duport	Jeanne	55	cultivatrice	sa femme	20
+547		Haut-Braseux		5	Choquet	Pierre-Marie	36	laboureur	chef de ménage	20
+548		Haut-Braseux		5	Pellerin	Marie	32	cultivatrice	sa femme	20
+549		Haut-Braseux		5	Choquet	Édouard	3	sans profession	leur fils aîné	20
+550		Haut-Braseux		5	Choquet	Pierre-Marie	16 mois	sans profession	leur fils jeune	20
+551		Haut-Braseux		5	Choquet	Rosalie	4	sans profession	leur fille aînée	20
+552		Haut-Braseux		5	Choquet	Marie-Françoise	8 jours	sans profession	leur fille jeune	20
+553		Haut-Braseux		5	Godeard	Mélanie	21	domestique	domestique	20
+554		Haut-Braseux		6	Migot	Pierre	39	laboureur	chef de ménage	20
+555		Haut-Braseux		6	Gicquel	Jeanne-Marie	27	cultivatrice	sa femme	20
+556		Haut-Braseux		6	Migot	Pierre	2	sans profession	leur fils	20
+557		Haut-Braseux		6	Migot	Jeanne-Marie	3	sans profession	leur fille	20
+558		Haut-Braseux		6	Duport	Marie	61	cultivatrice	mère de l'épouse	20
+559		Haut-Braseux		7	Langlais	Julien	31	laboureur	chef de ménage	20
+560		Haut-Braseux		7	Bretagne	Julien	17	domestique	domestique	20
+561		Haut-Braseux		7	Péniguel	Françoise	41	[domestique]	[domestique]	20
+562		Bonneheux		1	Philouze	Pierre	53	laboureur	chef de ménage	20
+563		Bonneheux		1	Debray	Françoise	50	cultivatrice	sa femme	20
+564		Bonneheux		1	Philouze	Pierre	20	laboureur	leur fils aîné	20
+565		Bonneheux		1	Philouze	Louis	14	[laboureur]	leur fils cadet	20
+566		Bonneheux		1	Philouze	Julien	12	sans profession	leur fils jeune	20
+567		Bonneheux		1	Philouze	Françoise	24	cultivatrice	leur fille aînée	20
+568		Bonneheux		1	Philouze	Marie-Joseph	9	sans profession	leur fille cadette	20
+569		Bonneheux		1	Philouze	Augustine	6	sans profession	leur fille jeune	20
+570		Bonneheux		2	Hamon	Pierre	68	laboureur	chef de ménage	20
+571		Bonneheux		2	Rochette	Marie	68	cultivatrice	sa femme	21
+572		Bonneheux		2	Hamon	Mathieu	31	couvreur	leur fils	21
+573		Bonneheux		3	Lefeuvre	François	36	laboureur	chef de ménage	21
+574		Bonneheux		3	Hamon	Anne	33	cultivatrice	sa femme	21
+575		Bonneheux		3	Lefeuvre	Marie	3	sans profession	leur fille aînée	21
+576		Bonneheux		3	Lefeuvre	Anne-Marie	18 mois	sans profession	leur fille jeune	21
+577		Bonneheux		3	Fournel	François	17	domestique	domestique	21
+578		Bonneheux		4	Régnier	Anne	60	cultivatrice	chef de ménage	21
+579		Bonneheux		4	Bagdiette [?]	Léontine	17	[cultivatrice]	sa fille	21
+580		Bonneheux		5	Journeau	Joseph	68	menuisier	chef de ménage	21
+581		Bonneheux		5	Gislais	Jeanne	75	cultivatrice	sa femme	21
+582		Bonneheux		5	Journeau	Pierre	30	laboureur	leur fils	21
+583		Bonneheux		5	Journeau	Françoise	31	cultivatrice	leur fille	21
+584		Bonneheux		5	Chapin	Joseph	13	domestique	domestique	21
+585		La Bédenais [?]		1	Dubois	Julien	52	laboureur	chef de ménage	21
+586		La Bédenais [?]		1	Guiheux	Anne	42	cultivatrice	sa femme	21
+587		La Bédenais [?]		1	Dubois	Julien	17	laboureur	leur fils	21
+588		La Bédenais [?]		1	Dubois	Anne-Marie	19	cultivatrice	leur fille	21
+589		La Bédenais [?]		2	Guillois	Joseph	34	laboureur	chef de ménage	21
+590		La Bédenais [?]		2	Roux	Jeanne	31	cultivatrice	sa femme	21
+591		La Bédenais [?]		2	Guillois	Pierre	9	sans profession	leur fils aîné	21
+592		La Bédenais [?]		2	Guillois	Joseph	5	sans profession	leur fils jeune	21
+593		La Bédenais [?]		3	Langlais	François	31	laboureur	chef de ménage	21
+594		La Bédenais [?]		3	Guiheux	Marie	32	cultivatrice	sa femme	21
+595		La Bédenais [?]		3	Langlais	François	2	sans profession	leur fils	21
+596		La Bédenais [?]		3	Langlais	Anne-Marie	3 mois	sans profession	leur fille	21
+597		La Bédenais [?]		3	Dubois	François	17	domestique	domestique	21
+598		La Bédenais [?]		4	Guiheux	Jean	29	laboureur	chef de ménage	21
+599		La Bédenais [?]		4	Gobin	Julienne	24	cultivatrice	sa femme	21
+600		La Bédenais [?]		4	Guiheux	Jean	2 mois	sans profession	leur fils	21
+601		La Bédenais [?]		4	Hamon	Anne	16	domestique	domestique	22
+602		La Bédenais [?]		5	Chéré	Françoise	68	cultivatrice	chef de ménage	22
+603		La Bédenais [?]		6	Cessier	Jeanne	79	journalière	chef de ménage	22
+604		La Bédenais [?]		7	Roux	Pierre	44	laboureur	chef de ménage	22
+605		La Bédenais [?]		7	Dubois	Perrine	42	cultivatrice	sa femme	22
+606		La Bédenais [?]		7	Roux	Pierre	10	sans profession	leur fils du 1er mariage de l'époux	22
+607		La Bédenais [?]		7	Roux	Désiré	8	sans profession	[leur fils]	22
+608		La Bédenais [?]		7	Roux	Marie	4	sans profession	fille du 1er mariage de l'époux	22
+609		La Bédenais [?]		7	Dubois	Auguste	12	sans profession	fils du 1er mariage de l'épouse	22
+610		La Bédenais [?]		7	Dubois	Joseph	9	sans profession	[fils du 1er mariage de l'épouse]	22
+611		Bas-Aulnay [?]		1	Simon	Marie	45	cultivatrice	chef de ménage	22
+612		Bas-Aulnay [?]		1	Boulier	Marie-Joséphine	8	sans profession	sa fille aînée	22
+613		Bas-Aulnay [?]		1	Boulier	Augustine	7	sans profession	sa fille jeune	22
+614		Bas-Aulnay [?]		2	Philippot	Joseph	63	laboureur	chef de ménage	22
+615		Bas-Aulnay [?]		2	Boulier	Marie	48	cultivatrice	sa femme	22
+616		Grand-Aulnay [?]		1	Guiheux	Jean	42	laboureur	chef de ménage	22
+617		Grand-Aulnay [?]		1	Dutemple	Philomène	37	cultivatrice	sa femme	22
+618		Grand-Aulnay [?]		1	Guiheux	Marie-Joséphine	10	sans profession	leur fille aînée	22
+619		Grand-Aulnay [?]		1	Guiheux	Philomène	3	sans profession	leur fille jeune	22
+620		Grand-Aulnay [?]		2	Boulier	Julien	41	laboureur	chef de ménage	22
+621		Grand-Aulnay [?]		2	Foucault	Perrine	38	cultivatrice	sa femme	22
+622		Grand-Aulnay [?]		2	Boulier	François	10	sans profession	leur fils aîné	22
+623		Grand-Aulnay [?]		2	Boulier	Julien	10 mois	sans profession	leur fils jeune	22
+624		Grand-Aulnay [?]		2	Boulier	Marie	12	sans profession	leur fille aînée	22
+625		Grand-Aulnay [?]		2	Boulier	Annette	8	sans profession	leur fille 2e	22
+626		Grand-Aulnay [?]		2	Boulier	Léonie	5	sans profession	leur fille 3e	22
+627		Grand-Aulnay [?]		2	Boulier	Françoise	3	sans profession	leur fille 4e	22
+628		Grand-Aulnay [?]		3	Gaulé	François	44	laboureur	chef de ménage	22
+629		Grand-Aulnay [?]		3	Boulier	Anne-Marie	36	cultivatrice	sa femme	22
+630		Grand-Aulnay [?]		3	Gaulé	François	12	sans profession	leur fils aîné	22
+631		Grand-Aulnay [?]		3	Gaulé	François	9	sans profession	leur fils jeune	23
+632		Grand-Aulnay [?]		3	Gaulé	Marie	14	sans profession	leur fille aînée	23
+633		Grand-Aulnay [?]		3	Gaulé	Anne-Marie	10	sans profession	leur fille jeune	23
+634		Grand-Aulnay [?]		4	Hamon	François	33	laboureur	chef de ménage	23
+635		Grand-Aulnay [?]		4	Hamon	Marie	39	cultivatrice	sa femme	23
+636		Grand-Aulnay [?]		4	Hamon	Joseph	2	sans profession	leur fils	23
+637		Grand-Aulnay [?]		4	Hamon	Marie	6	sans profession	leur fille	23
+638		Grand-Aulnay [?]		5	Decouacon	François	57	laboureur	chef de ménage	23
+639		Grand-Aulnay [?]		5	Guiheux	Jeanne	36	cultivatrice	sa femme	23
+640		Grand-Aulnay [?]		5	Decouacon	François	2	sans profession	leur fils	23
+641		Grand-Aulnay [?]		5	Daudin	Jeanne-Marie	6	sans profession	nièce de l'épouse	23
+642		Grand-Aulnay [?]		6	David	Pierre	27	laboureur	chef de ménage	23
+643		Grand-Aulnay [?]		6	Houizot	Françoise	17	cultivatrice	sa femme	23
+644		Grand-Aulnay [?]		7	Guiheux	Pierre	42	laboureur	chef de ménage	23
+645		Grand-Aulnay [?]		7	Chalmel	Jeanne-Marie	39	cultivatrice	sa femme	23
+646		Grand-Aulnay [?]		7	Guiheux	Pierre	9	sans profession	leur fils aîné	23
+647		Grand-Aulnay [?]		7	Guiheux	François	18 mois	sans profession	leur fils jeune	23
+648		Grand-Aulnay [?]		7	Couchais [?]	Julienne	58	domestique	domestique	23
+649		Grand-Aulnay [?]		8	Decouacon	François	54	laboureur	chef de ménage	23
+650		Grand-Aulnay [?]		8	Dubois	Véronique	43	cultivatrice	sa femme	23
+651		Grand-Aulnay [?]		8	Decouacon	Pierre	12	sans profession	leur fils aîné	23
+652		Grand-Aulnay [?]		8	Decouacon	Jean-Marie	5	sans profession	leur fils cadet	23
+653		Grand-Aulnay [?]		8	Decouacon	Julien-Marie	2	sans profession	leur fils jeune	23
+654		Grand-Aulnay [?]		8	Decouacon	Véronique	18	sans profession	leur fille aînée	23
+655		Grand-Aulnay [?]		8	Decouacon	Mélie	9	sans profession	leur fille jeune	23
+656		Grand-Aulnay [?]		9	Lemaux	Perrine	66	cultivatrice	chef de ménage	23
+657		Grand-Aulnay [?]		9	Houizot	Jean-Marie	26	laboureur	son fils	23
+658		Grand-Aulnay [?]		10	Decouacon	Perrine	68	cultivatrice	chef de ménage	23
+659		Grand-Aulnay [?]		10	Briand	Louise	28	[cultivatrice]	sa fille	23
+660		Grand-Aulnay [?]		10	Horel	François	27	domestique	domestique	23
+661		Grand-Aulnay [?]		11	Létort	Louise	48	journalière	chef de ménage	24
+662		Grand-Aulnay [?]		12	Hoguet	Julienne	63	cultivatrice	chef de ménage	24
+663		Grand-Aulnay [?]		12	Langlais	François	25	laboureur	son fils	24
+664		Grand-Aulnay [?]		12	Langlais	Claire	21	cultivatrice	sa fille	24
+665		Grand-Aulnay [?]		13	Lefeuvre	Louis	50	laboureur	chef de ménage	24
+666		Grand-Aulnay [?]		13	Gadesaude [?]	Julienne	38	cultivatrice	sa femme	24
+667		Grand-Aulnay [?]		13	Lefeuvre	Louis	13	sans profession	leur fils aîné	24
+668		Grand-Aulnay [?]		13	Lefeuvre	Joseph	9	sans profession	leur fils cadet	24
+669		Grand-Aulnay [?]		13	Lefeuvre	Pierre	4	sans profession	leur fils jeune	24
+670		La Canetais		1	Leray	Julien	47	laboureur	chef de ménage	24
+671		La Canetais		1	Migot	Anne	38	cultivatrice	sa femme	24
+672		La Canetais		1	Leray	Françoise	18	[cultivatrice]	leur fille	24
+673		La Canetais		1	Decouacon	François	20	domestique	domestique	24
+674		La Canetais		2	Dubois	Pierre	49	laboureur	chef de ménage	24
+675		La Canetais		2	Leray	Jeanne-Marie	46	cultivatrice	sa femme	24
+676		La Canetais		2	Dubois	Pierre	19	laboureur	leur fils	24
+677		La Canetais		2	Dubois	Anne-Marie	16	cultivatrice	leur fille aînée	24
+678		La Canetais		2	Dubois	Véronique	6	sans profession	leur fille jeune	24
+679		La Canetais		3	Lasnier	Pierre	50	laboureur	chef de ménage	24
+680		La Canetais		3	Lucas	Marie	30	cultivatrice	sa femme	24
+681		La Canetais		3	Lasnier	Pierre	4	sans profession	leur fils aîné	24
+682		La Canetais		3	Lasnier	Joseph	2 mois	sans profession	leur fils jeune	24
+683		La Canetais		3	Lasnier	Marie-Joseph	2	sans profession	leur fille	24
+684		La Canetais		4	Roux	Julien	68	laboureur	chef de ménage	24
+685		La Canetais		4	Houssin	Gillette	68	cultivatrice	sa femme	24
+686		La Canetais		4	Roux	Alphonse	32	menuisier	leur fils	24
+687		La Canetais		5	Lasnier	André	63	laboureur	chef de ménage	24
+688		La Canetais		5	Besnard	Perrine	63	cultivatrice	sa femme	24
+689		La Canetais		5	Lasnier	Jules	27	maçon	leur fils aîné	24
+690		La Canetais		5	Lasnier	Joseph	2? [25 ?]	couvreur	leur fils	24
+691		La Canetais		6	Aubry	Joseph	27	domestique	chef de ménage	25
+692		La Canetais		6	Lasnier	Marie	29	cultivatrice	sa femme	25
+693		La Canetais		6	Aubry	Marie	1	sans profession	leur fille	25
+694		La Canetais		7	Leray	Jean	39	laboureur	chef de ménage	25
+695		La Canetais		7	Judais	Françoise	35	cultivatrice	sa femme	25
+696		La Canetais		7	Leray	Jean	8	sans profession	leur fils	25
+697		La Canetais		7	Leray	Françoise	3	sans profession	leur fille	25
+698		La Canetais		7	Aubry	Françoise	24	domestique	domestique	25
+699		La Canetais		8	Roux	Jean	30	laboureur	chef de ménage	25
+700		La Canetais		8	Rouault	Astire	24	cultivatrice	sa femme	25
+701		La Canetais		8	Roux	Prosper	3	sans profession	leur fils	25
+702		La Canetais		8	Perrault	Jean	19	domestique	domestique	25
+703		La Canetais		9	Guiheux	Pierre	41	laboureur	chef de ménage	25
+704		La Canetais		9	Guiheux	Perrine	40	cultivatrice	sa femme	25
+705		La Canetais		9	Guiheux	Jean	15	laboureur	leur fils aîné	25
+706		La Canetais		9	Guiheux	François	8	sans profession	leur fils cadet	25
+707		La Canetais		9	Guiheux	Joseph	3 semaines	sans profession	leur fils jeune	25
+708		La Canetais		9	Guiheux	Jeanne	11	sans profession	leur fille aînée	25
+709		La Canetais		9	Guiheux	Anne-Marie	10	sans profession	leur fille 2e	25
+710		La Canetais		9	Guiheux	Philomène	6	sans profession	leur fille 3e	25
+711		La Canetais		9	Guiheux	Françoise	3	sans profession	leur fille 4e	25
+712		La Canetais		10	Giffard	Pierre	58	laboureur	chef de ménage	25
+713		La Canetais		10	Piriot	Marie	48	cultivatrice	sa femme	25
+714		La Canetais		10	Giffard	François	18	laboureur	leur fils aîné	25
+715		La Canetais		10	Giffard	Jean	16	[laboureur]	leur fils jeune	25
+716		La Canetais		10	Giffard	Anne	13	sans profession	leur fille	25
+717		La Canetais		11	Lemoine	Pierre	63	laboureur	chef de ménage	25
+718		La Canetais		11	Lemoine	Pierre	28	[laboureur]	son fils aîné	25
+719		La Canetais		11	Lemoine	Jean	18	[laboureur]	son fils jeune	25
+720		La Canetais		11	Lemoine	Marie	27	cultivatrice	sa fille aînée	25
+721		La Canetais		11	Lemoine	Perrine	22	cultivatrice	sa fille 2e	26
+722		La Canetais		11	Lemoine	Julienne	20	[cultivatrice]	sa fille 3e	26
+723		La Canetais		11	Lemoine	Françoise	18	[cultivatrice]	sa fille 4e	26
+724		La Canetais		11	Lemoine	Marguerite	17	[cultivatrice]	sa fille 5e	26
+725		La Canetais		11	Lemoine	Anne	60	[cultivatrice]	sœur de l'époux	26
+726		La Canetais		12	Migot	Jean	41	laboureur	chef de ménage	26
+727		La Canetais		12	Lemaux	Perrine	28	cultivatrice	sa femme	26
+728		La Canetais		12	Migot	Jean	6	sans profession	leur fils aîné	26
+729		La Canetais		12	Migot	Eugène	4	sans profession	leur fils jeune	26
+730		La Canetais		12	Migot	Marie	8	sans profession	leur fille	26
+731		La Canetais		13	Roux	Louis	70	laboureur	chef de ménage	26
+732		La Canetais		13	Roux	Pierre	30	[laboureur]	son fils	26
+733		La Canetais		13	David	Joséphine	22	domestique	domestique	26
+734		La Canetais		14	Decouacon	Marguerite	75	cultivatrice	chef de ménage	26
+735		La Canetais		15	Martin	Julien	40	laboureur	chef de ménage	26
+736		La Canetais		15	Guiheux	Jeanne	42	cultivatrice	sa femme	26
+737		La Canetais		15	Martin	Joseph	4	sans profession	leur fils	26
+738		Les Monts		1	Marchand	Jeanne	74	cultivatrice	chef de ménage	26
+739		Les Monts		2	Jan	François	67	laboureur	chef de ménage	26
+740		Les Monts		2	Jan	François	31	[laboureur]	son fils aîné	26
+741		Les Monts		2	Jan	Julien	28	[laboureur]	son fils jeune	26
+742		Les Monts		2	Jan	Françoise	30	cultivatrice	sa fille aînée	26
+743		Les Monts		2	Jan	Anne-Marie	21	[cultivatrice]	sa fille cadette	26
+744		Les Monts		2	Jan	Pauline	18	[cultivatrice]	sa fille jeune	26
+745		Les Monts		3	Divet	François	63	laboureur	chef de ménage	26
+746		Les Monts		3	Divet	Jean	29	[laboureur]	son fils aîné	26
+747		Les Monts		3	Bouvet	Anne-Marie	30	domestique	domestique	26
+748		Les Monts		4	Mousset	Jean	29	laboureur	chef de ménage	26
+749		Les Monts		4	Averty	Victoire	24	cultivatrice	sa femme	26
+750		Les Monts		5	Bouchard	Pierre	68	laboureur	chef de ménage	26
+751		Les Monts		5	Duval	Marguerite	73	cultivatrice	sa femme	27
+752		Les Monts		6	Herrouin	Anne	58	[cultivatrice]	chef de ménage	27
+753		Les Monts		6	Labourot	Jean	19	laboureur	son fils	27
+754		Les Monts		7	Migot	François	45	[laboureur]	chef de ménage	27
+755		Les Monts		7	Létort	Marie	32	cultivatrice	sa femme	27
+756		Les Monts		7	Migot	Françoise	8	sans profession	leur fille	27
+757		Les Monts		8	Garçon	Françoise	44	cultivatrice	chef de ménage	27
+758		Les Monts		8	Garçon	Jeanne-Marie	8	sans profession	sa fille 2e	27
+759		Les Monts		8	Garçon	Léonie	6	sans profession	sa fille 3e	27
+760		Les Monts		8	Garçon	Anne	3	sans profession	sa fille 4e	27
+761		Les Monts		8	Divet	Perrine	36	cultivatrice	leur [mère ?]	27
+762		Les Monts		9	Judais	Pierre	38	laboureur	chef de ménage	27
+763		Les Monts		9	Divet	Françoise	30	cultivatrice	sa femme	27
+764		Les Monts		9	Judais	François	3 mois	sans profession	leur fils	27
+765		Les Monts		9	Judais	Anne	6	sans profession	leur fille	27
+766		Les Monts		9	Voland	François	21	domestique	domestique	27
+767		Les Monts		9	Lezot	Philomène	18	[domestique]	[domestique]	27
+768		Les Monts		9	Divet	Anne	66	cultivatrice	tante de l'épouse	27
+769		Les Monts		10	Averty	Marie	41	[cultivatrice]	chef de ménage	27
+770		Les Monts		10	Batard	Armand	3	sans profession	son fils	27
+771		Les Monts		11	Guillois	Jean	42	laboureur	chef de ménage	27
+772		Les Monts		11	Crauvé [?]	Jeanne	38	cultivatrice	sa femme	27
+773		Les Monts		11	Guillois	Jean	6	sans profession	leur fils aîné	27
+774		Les Monts		11	Guillois	Joseph	1	sans profession	leur fils jeune	27
+775		Les Monts		11	Guillois	Marie	4	sans profession	leur fille	27
+776		Les Monts		12	Voland	Pierre	55	laboureur	chef de ménage	27
+777		Les Monts		12	Foucault	Perrine	54	cultivatrice	sa femme	27
+778		Les Monts		12	Voland	Pierre	19	laboureur	leur fils	27
+779		Les Monts		12	Voland	Anne-Marie	21	cultivatrice	leur fille	27
+780		Les Monts		13	Labourot	Jean	65	laboureur	chef de ménage	27
+781		Les Monts		13	Péniguel	Julienne	63	cultivatrice	sa femme [de Labourot Jean]	28
+782		Les Monts		13	Migot	Jean	36	laboureur	leur gendre	28
+783		Les Monts		13	Labourot	Jeanne-Marie	28	cultivatrice	sa femme	28
+784		Les Monts		13	Migot	Marie	4	sans profession	leur fille aînée	28
+785		Les Monts		13	Migot	Léonie	2	sans profession	leur fille jeune	28
+786		Les Monts		14	Merhand [Merchand ?]	Baptiste	44	laboureur	chef de ménage	28
+787		Les Monts		14	Crouvé	Philomène	38	cultivatrice	sa femme	28
+788		Les Monts		14	Merhand	Baptiste	13	sans profession	leur fils aîné	28
+789		Les Monts		14	Merhand	Auguste	3	sans profession	leur fils jeune	28
+790		Les Monts		14	Merhand	Anne-Marie	7	sans profession	leur fille	28
+791		Saint-Joseph		1	Poulain	Sébastien	45	laboureur	chef de ménage	28
+792		Saint-Joseph		1	Chauvel	Émilie	38	cultivatrice	sa femme	28
+793		Saint-Joseph		1	Poulain	Pierre	14	sans profession	leur fils aîné	28
+794		Saint-Joseph		1	Poulain	Émile	10	sans profession	leur fils 2e	28
+795		Saint-Joseph		1	Poulain	Joseph	6	sans profession	leur fils 3e	28
+796		Saint-Joseph		1	Poulain	Édouard	3	sans profession	leur fils 4e	28
+797		Saint-Joseph		1	Poulain	Jean-Baptiste	2	sans profession	leur fils 5e	28
+798		Saint-Joseph		1	Poulain	Jeanne	8	sans profession	leur fille aînée	28
+799		Saint-Joseph		1	Poulain	Marie	6	sans profession	leur fille 2e	28
+800		Saint-Joseph		1	Poulain	Marie-Thérèse	3 mois	sans profession	leur fille jeune	28
+801		Saint-Joseph		1	Hervand [?]	Baptiste	30	domestique	domestique	28
+802		Saint-Joseph		1	Cornu	Jeanne	22	domestique	domestique	28
+803		Haut-Royal [?]		1	Richomme	Maurice	68	laboureur	chef de ménage	28
+804		Haut-Royal [?]		1	Monnier	Marie	68	cultivatrice	sa femme	28
+805		Haut-Royal [?]		2	Dutemple	Julien	60	laboureur	chef de ménage	28
+806		Haut-Royal [?]		2	Leray	Perrine	51	cultivatrice	sa femme	28
+807		Haut-Royal [?]		2	Durand	Virginie	14	domestique	domestique	28
+808		Haut-Royal [?]		3	Richomme	Jean	38	laboureur	chef de ménage	28
+809		Haut-Royal [?]		3	Allin	Anne-Marie	37	cultivatrice	sa femme	28
+810		Haut-Royal [?]		3	Richomme	Jean-Marie	1	sans profession	leur fils	28
+811		Haut-Royal [?]		4	Pennecune [?]	Pierre	39	laboureur	chef de ménage	29
+812		Haut-Royal [?]		5	Aubry	Jean	62	[laboureur]	chef de ménage	29
+813		Haut-Royal [?]		5	Légault	Louise	45	cultivatrice	sa femme	29
+814		Haut-Royal [?]		5	Aubry	François	18	laboureur	leur fils aîné	29
+815		Haut-Royal [?]		5	Aubry	Jean	9	sans profession	leur fils jeune	29
+816		Haut-Royal [?]		5	Aubry	Philomène	14	sans profession	leur fille aînée	29
+817		Haut-Royal [?]		5	Aubry	Augustine	10	sans profession	leur fille jeune	29
+818		La Mortais [?]		1	Légard	Pierre	35	laboureur	chef de ménage	29
+819		La Mortais [?]		1	Légard	Jean-Baptiste	24	[laboureur]	son frère	29
+820		La Mortais [?]		1	Légard	Jeanne-Marie	20	cultivatrice	sa sœur	29
+821		La Mortais [?]		1	Richomme	Victor	9	domestique	domestique	29
+822		La Mortais [?]		2	Langlais	Julien	52	laboureur	chef de ménage	29
+823		La Mortais [?]		2	Langlais	François	21	[laboureur]	son fils aîné	29
+824		La Mortais [?]		2	Langlais	Pierre	15	[laboureur]	son fils jeune	29
+825		La Mortais [?]		2	Langlais	Jeanne-Marie	19	cultivatrice	sa fille	29
+826		La Mortais [?]		3	Jolivet	François	63	laboureur	chef de ménage	29
+827		La Mortais [?]		4	Douard	Jean	49	[laboureur]	chef de ménage	29
+828		La Mortais [?]		4	Langlais	Victoire	47	cultivatrice	sa femme	29
+829		La Mortais [?]		4	Douard	Auguste	5	sans profession	leur fils	29
+830		La Mortais [?]		4	Douard	Claire	14	sans profession	leur fille	29
+831		La Mortais [?]		5	Laurent	Jeanne	64	cultivatrice	chef de ménage	29
+832		La Mortais [?]		5	Lebeau	Julien	34	laboureur	son fils	29
+833		La Mortais [?]		6	Lebeau	Victor	30	[laboureur]	chef de ménage	29
+834		La Mortais [?]		6	Labourot	Julienne	28	cultivatrice	sa femme	29
+835		La Mortais [?]		6	Lebeau	Victorine	2	sans profession	leur fille	29
+836		La Mortais [?]		7	Renault	Jean	36	laboureur	chef de ménage	29
+837		La Mortais [?]		7	Migot	Marie	40	cultivatrice	sa femme	29
+838		La Mortais [?]		7	Renault	Philomène	17	[cultivatrice]	leur fille aînée	29
+839		La Mortais [?]		7	Renault	Rose	7	sans profession	leur fille jeune	29
+840		La Mortais [?]		8	Dubois	Julien	46	laboureur	chef de ménage	29
+841		La Mortais [?]		8	Renault	Marie	45	cultivatrice	sa femme	30
+842		La Mortais [?]		8	Dubois	Virginie	17	cultivatrice	leur fille aînée	30
+843		La Mortais [?]		8	Dubois	Mélanie	12	sans profession	leur fille jeune	30
+844		Le Peul		1	Migot	François	57	laboureur	chef de ménage	30
+845		Le Peul		2	Deniel	René	30	[laboureur]	chef de ménage	30
+846		Le Peul		2	Poirier	Julienne	56	cultivatrice	sa femme [?]	30
+847		Le Peul		2	Deniel	Marie-Joseph	4	sans profession	petite-fille de l'épouse	30
+848		Le Peul		3	Odion	Jean	40	laboureur	chef de ménage	30
+849		Le Peul		3	Guiheux	Marie	44	cultivatrice	sa femme	30
+850		Le Peul		3	Odion	François	19	laboureur	leur fils aîné	30
+851		Le Peul		3	Odion	Pierre	16	[laboureur]	leur fils cadet	30
+852		Le Peul		3	Odion	Jean	14	[laboureur]	leur fils jeune	30
+853		Le Peul		4	Leray	Pierre	46	[laboureur]	chef de ménage	30
+854		Le Peul		4	Herrouin	Julienne	42	cultivatrice	sa femme	30
+855		Le Peul		4	Leray	Marie	21	[cultivatrice]	leur fille	30
+856		Le Peul		4	Leray	Pierre	9	sans profession	leur fils	30
+857		Le Peul		5	Rouault	Jean-Marie	52	laboureur	chef de ménage	30
+858		Le Peul		5	Poussin	Françoise	56	cultivatrice	sa femme	30
+859		Le Peul		5	Rouault	Prosper	27	laboureur	leur fils	30
+860		Le Peul		5	Rouault	Philomène	22	cultivatrice	leur fille aînée	30
+861		Le Peul		5	Rouault	Clémentine	18	[cultivatrice]	leur fille jeune	30
+862		Le Peul		5	Pirot	Julien	17	domestique	domestique	30
+863		Le Peul		6	Migot	François	38	laboureur	chef de ménage	30
+864		Le Peul		7	Migot	Jean	31	[laboureur]	chef de ménage	30
+865		Le Peul		7	Marchand	Marie	31	cultivatrice	sa femme	30
+866		Le Peul		7	Dennebeu [?]	Mélanie	14	domestique	domestique	30
+867		Le Peul		8	Jasnier	Jean	51	laboureur	chef de ménage	30
+868		Le Peul		8	Robert	Julienne	51	cultivatrice	sa femme	30
+869		Le Peul		8	Jasnier	François	9	sans profession	leur fils	30
+870		Le Peul		8	Rouault	Marie	20	cultivatrice	[leur nièce ?]	30
+871		Le Peul		8	Jasnier	Françoise	18	cultivatrice	leur fille aînée	31
+872		Le Peul		8	Jasnier	Philomène	12	sans profession	leur fille jeune	31
+873		Le Peul		9	Langlais	Pierre	55	laboureur	chef de ménage	31
+874		Le Peul		9	Leray	Anne	46	cultivatrice	sa femme	31
+875		Le Peul		9	Langlais	Pierre	21	laboureur	leur fils aîné	31
+876		Le Peul		9	Langlais	François	19	[laboureur]	leur fils cadet	31
+877		Le Peul		9	Langlais	Jean	16	[laboureur]	leur fils jeune	31
+878		Le Peul		9	Langlais	Victor	2	sans profession	leur fils 4e	31
+879		Le Peul		9	Langlais	Virginie	10	sans profession	leur fille	31
+880		Le Peul		10	Dutemple	François	48	laboureur	chef de ménage	31
+881		Le Peul		10	Leroux	Marie	42	cultivatrice	sa femme	31
+882		Le Peul		10	Dutemple	Jean-Marie	14	sans profession	leur fils aîné	31
+883		Le Peul		10	Dutemple	François	1	sans profession	leur fils jeune	31
+884		Le Peul		10	Dutemple	Léonie	5	sans profession	leur fille	31
+885		Le Peul		10	Aubry	Désiré	13	domestique	domestique	31
+886		Le Peul		11	Greffier	Julien	32	laboureur	chef de ménage	31
+887		Le Peul		11	Herrault	Julienne	27	cultivatrice	sa femme	31
+888		Le Peul		11	Greffier	Clémentine	5	sans profession	leur fille aînée	31
+889		Le Peul		11	Greffier	Pauline	2	sans profession	leur fille jeune	31
+890		Le Peul		12	Létort	Pierre	67	laboureur	chef de ménage	31
+891		Le Peul		12	Divet	Perrine	67	cultivatrice	sa femme	31
+892		Le Peul		12	Fauchet	Mélie	11	domestique	domestique	31
+893		Créel [?]		1	Voland	Julien	47	laboureur	chef de ménage	31
+894		Créel [?]		1	Foucault	Perrine	39	cultivatrice	sa femme	31
+895		Créel [?]		1	Voland	Pierre	13	sans profession	leur fils aîné	31
+896		Créel [?]		1	Voland	Julien	5	sans profession	leur fils jeune	31
+897		Créel [?]		1	Voland	Anne	18	cultivatrice	leur fille aînée	31
+898		Créel [?]		1	Voland	Jeanne	11	sans profession	leur fille cadette	31
+899		Créel [?]		1	Voland	Françoise	7	sans profession	leur fille jeune	31
+900		Créel [?]		2	Chaplais	Henri	36	laboureur	chef de ménage	31
+901		Créel [?]		2	Bossard	Jeanne-Marie	31	cultivatrice	sa femme [de Chaplais Henri]	32
+902		Créel [?]		2	Chaplais	Jean-Marie	7	sans profession	leur fils aîné	32
+903		Créel [?]		2	Chaplais	Aimé-Henri	6	sans profession	leur fils cadet	32
+904		Créel [?]		2	Chaplais	Louis	3	sans profession	leur fils 3e	32
+905		Créel [?]		2	Chaplais	François-Marie	1 mois	sans profession	leur fils 4e	32
+906		Créel [?]		2	Bossard	Jean	62	laboureur	père de l'épouse	32
+907		Créel [?]		2	Breger	Jeanne	69	cultivatrice	mère de l'épouse	32
+908		Créel [?]		2	Briand	Pierre	15	domestique	domestique	32
+909		Créel [?]		3	Lasnier	René	69	laboureur	chef de ménage	32
+910		Créel [?]		3	Briand	Louise	62	cultivatrice	sa femme	32
+911		Créel [?]		3	Lasnier	Pierre	21	laboureur	leur fils	32
+912		Créel [?]		3	David	Fine	19	domestique	domestique	32
+913		Créel [?]		4	Péniguel	Jeanne-Marie	53	cultivatrice	chef de ménage	32
+914		Créel [?]		4	Péniguel	Pierre	17	laboureur	son fils	32
+915		Créel [?]		4	Péniguel	Jeanne-Marie	22	cultivatrice	sa fille aînée	32
+916		Créel [?]		4	Péniguel	Françoise	19	[cultivatrice]	sa fille jeune	32
+917		Créel [?]		4	Péniguel	Marie-Rose	15	[cultivatrice]	sa fille 3e	32
+918		Créel [?]		4	Lelièvre	Louis	20	domestique	domestique	32
+919		Créel [?]		5	Péniguel	Marguerite	56	cultivatrice	chef de ménage	32
+920		Créel [?]		6	Migot	Jean	49	laboureur	chef de ménage	32
+921		Créel [?]		6	Lasnier	Françoise	42	cultivatrice	sa femme	32
+922		Créel [?]		6	Migot	François	13	sans profession	leur fils	32
+923		Créel [?]		6	Migot	Françoise	8	sans profession	leur fille	32
+924		Créel [?]		7	Migot	François	58	laboureur	chef de ménage	32
+925		Créel [?]		7	Migot	Marie	50	cultivatrice	sa femme	32
+926		Créel [?]		8	Divet	Pierre	59	laboureur	chef de ménage	32
+927		Créel [?]		8	Jolivet	Julienne	62	cultivatrice	sa femme	32
+928		Créel [?]		8	Divet	Pierre	24	laboureur	leur fils	32
+929		Créel [?]		8	Divet	Anne	29	cultivatrice	leur fille	32
+930		Créel [?]		8	Divet	Pierre	36	laboureur	leur gendre	32
+931		Créel [?]		8	Divet	Jeanne	31	cultivatrice	sa femme	33
+932		Créel [?]		8	Divet	Anne-Marie	1	sans profession	leur fille	33
+933		Créel [?]		9	Jumel	Julien	45	laboureur	chef de ménage	33
+934		Créel [?]		9	Roger	Jeanne	44	cultivatrice	sa femme	33
+935		Créel [?]		9	Jumel	Jean-Marie	16	laboureur	leur fils	33
+936		Créel [?]		10	Chaplais	Louis	30	[laboureur]	chef de ménage	33
+937		Créel [?]		10	Péniguel	Marie	28	cultivatrice	sa femme	33
+938		Créel [?]		10	Chaplais	Marie	6	sans profession	leur fille aînée	33
+939		Créel [?]		10	Chaplais	Véronique	2	sans profession	leur fille jeune	33
+940		Créel [?]		10	Deniel	Françoise	18	domestique	domestique	33
+941		Créel [?]		11	Decouacon	Julien	69	laboureur	chef de ménage	33
+942		Créel [?]		11	Voland	Perrine	61	cultivatrice	sa femme	33
+943		Créel [?]		11	Decouacon	Julien	20	laboureur	leur fils	33
+944		Créel [?]		11	Decouacon	Anne-Marie	22	cultivatrice	leur fille	33
+945		Créel [?]		11	Guérard	Victor	17	domestique	domestique	33
+946		Créel [?]		12	Mallier	Anne-Marie	57	cultivatrice	chef de ménage	33
+947		Créel [?]		12	Migault	François	20	laboureur	son fils aîné	33
+948		Créel [?]		12	Migault	Alexandre	14	[laboureur]	son fils jeune	33
+949		Créel [?]		12	Migault	Joseph	11	sans profession	son fils 3e	33
+950		Créel [?]		13	Boutin	Julien	39	laboureur	chef de ménage	33
+951		Créel [?]		13	Judais	Jeanne-Marie	30	cultivatrice	sa femme	33
+952		Créel [?]		13	Boutin	François	4	sans profession	leur fils	33
+953		Créel [?]		13	Boutin	Léonie	7	sans profession	leur fille aînée	33
+954		Créel [?]		13	Boutin	Marie-Joséphine	14 mois	sans profession	leur fille jeune	33
+955		Créel [?]		13	Briand	Louis	20	domestique	domestique	33
+956		Créel [?]		13	Aubry	Françoise	77	cultivatrice	mère de l'épouse	33
+957		Créel [?]		13	Fauchet	Augustine	14	domestique	domestique	33
+958		Créel [?]		14	Aubry	Jean	76	laboureur	chef de ménage	33
+959		Créel [?]		14	Aubry	Julien	35	[laboureur]	son fils aîné	33
+960		Créel [?]		14	Aubry	François	32	[laboureur]	son fils jeune	33
+961		Créel [?]		14	Aubry	Marie	30	cultivatrice	sa fille aînée	34
+962		Créel [?]		14	Aubry	Françoise	28	[cultivatrice]	sa fille jeune	34
+963		Créel [?]		14	Jardin	Eulalie	13	domestique	domestique	34
+964		La Rigaudelais [?]		1	Lemaux	Félix	68	laboureur	chef de ménage	34
+965		La Rigaudelais [?]		1	Lemaux	Pierre	30	[laboureur]	son fils	34
+966		La Rigaudelais [?]		2	Jasnier	Jean	64	[laboureur]	chef de ménage	34
+967		La Rigaudelais [?]		2	Foucault	Perrine	64	cultivatrice	sa femme	34
+968		La Rigaudelais [?]		2	Chaplais	Jean	31	laboureur	leur gendre	34
+969		La Rigaudelais [?]		2	Jumel	Anne	28	cultivatrice	sa femme	34
+970		La Rigaudelais [?]		2	Chaplais	Léonie	3	sans profession	leur fille	34
+971		La Rigaudelais [?]		3	Brochard	Pierre	64	laboureur	chef de ménage	34
+972		La Rigaudelais [?]		3	Roussel	Anne	54	cultivatrice	sa femme	34
+973		La Rigaudelais [?]		3	Levêque	Jean	32	laboureur	leur gendre	34
+974		La Rigaudelais [?]		3	Brochard	Françoise	28	cultivatrice	sa femme	34
+975		La Rigaudelais [?]		3	Levêque	Léonie	4	sans profession	leur fille aînée	34
+976		La Rigaudelais [?]		3	Levêque	Henri	3	sans profession	leur fils	34
+977		La Rigaudelais [?]		3	Brochard	Jeanne-Marie	16	cultivatrice	sœur de l'épouse	34
+978		La Rigaudelais [?]		4	Migot	Jean	35	laboureur	chef de ménage	34
+979		La Rigaudelais [?]		4	Migot	Julienne	39	cultivatrice	sa femme	34
+980		La Rigaudelais [?]		4	Migot	François	13 [18 ?]	sans profession	leur fils aîné	34
+981		La Rigaudelais [?]		4	Migot	Jean	9	sans profession	leur fils cadet	34
+982		La Rigaudelais [?]		4	Migot	Alexandre	5	sans profession	leur fils jeune	34
+983		La Rigaudelais [?]		4	Migot	François	64 [?]	laboureur	frère de l'époux	34
+984		La Rigaudelais [?]		4	Migot	Pierre	49	[laboureur]	frère de l'époux	34
+985		La Rigaudelais [?]		5	Rabu	François	40	[laboureur]	chef de ménage	34
+986		La Rigaudelais [?]		5	Jourdeau [Journeau ?]	Jeanne	36	cultivatrice	sa femme	34
+987		La Rigaudelais [?]		5	Rabu	Marie	8	sans profession	leur fille	34
+988		La Rigaudelais [?]		5	Houizot	François	12	domestique	domestique	34
+989		La Rigaudelais [?]		6	Roussel	Julienne	33	cultivatrice	chef de ménage	34
+990		La Rigaudelais [?]		6	Lemaux	Jean	8	sans profession	son fils aîné	34
+991		La Rigaudelais [?]		6	Lemaux	François	7	sans profession	son fils jeune	35
+992		La Rigaudelais [?]		6	Hougron [?]	Jean	13	domestique	domestique	35
+993		La Rigaudelais [?]		6	Bouchard	Victorine	14	domestique	domestique	35
+994		La Rigaudelais [?]		7	Boulier	Julien	44	laboureur	chef de ménage	35
+995		La Rigaudelais [?]		7	Roussel	Perrine	40	cultivatrice	sa femme	35
+996		La Rigaudelais [?]		7	Boulier	Julien	17	laboureur	leur fils aîné	35
+997		La Rigaudelais [?]		7	Boulier	François	8	sans profession	leur fils jeune	35
+998		La Rigaudelais [?]		7	Boulier	Marie-Joséphine	9	sans profession	leur fille	35
+999		La Rigaudelais [?]		8	Chambily	Jean-Marie	40	laboureur	chef de ménage	35
+1000		La Rigaudelais [?]		8	Marriette	Marie	38	cultivatrice	sa femme	35
+1001		La Rigaudelais [?]		8	Chambily	Pierre	8	sans profession	leur fils aîné	35
+1002		La Rigaudelais [?]		8	Chambily	Anne-Marie	7	sans profession	leur fille	35
+1003		La Rigaudelais [?]		8	Chambily	Victor	17 mois	sans profession	leur fils jeune	35
+1004		La Rigaudelais [?]		9	Péniguel	René	31	laboureur	chef de ménage	35
+1005		La Rigaudelais [?]		9	Marchand	Perrine	34	cultivatrice	sa femme	35
+1006		La Rigaudelais [?]		9	Crochu [?]	Anne-Marie	60	[cultivatrice]	mère de l'épouse	35
+1007		La Rigaudelais [?]		9	Lemaux	François	15	domestique	domestique	35
+1008		La Rigaudelais [?]		10	Hautbois	Jean	30	tisserand	chef de ménage	35
+1009		La Rigaudelais [?]		10	Lemaux	Anne-Marie	28	cultivatrice	sa femme	35
+1010		La Rigaudelais [?]		11	Gislais	Marguerite	68	cultivatrice	chef de ménage	35
+1011		La Rigaudelais [?]		11	Voland	Julien	36	laboureur	son fils aîné	35
+1012		La Rigaudelais [?]		11	Voland	Pierre	34	[laboureur]	son fils jeune	35
+1013		La Rigaudelais [?]		12	Guerrier	Pierre	61	[laboureur]	chef de ménage	35
+1014		La Rigaudelais [?]		12	Poirier	Julienne	29	cultivatrice	sa femme	35
+1015		La Rigaudelais [?]		12	Guerrier	Marie	9	sans profession	leur fille aînée	35
+1016		La Rigaudelais [?]		12	Guerrier	Joséphine	7	sans profession	leur fille cadette	35
+1017		La Rigaudelais [?]		12	Guerrier	Augustine	4	sans profession	leur fille jeune	35
+1018		Village de Roiail [?]		1	Dubé	Louis	37	laboureur	chef de ménage	35
+1019		Village de Roiail [?]		1	Briand	Anne	30	cultivatrice	sa femme	35
+1020		Village de Roiail [?]		1	Dubé	Marie-Joséphine	3	sans profession	leur fille	35
+1021		Village de Roiail [?]		1	Dubé	Joseph	46	laboureur	père de l'époux	36
+1022		Village de Roiail [?]		2	Dubé	Jean	40	laboureur	chef de ménage	36
+1023		Village de Roiail [?]		2	Josse	Jeanne	32	cultivatrice	sa femme	36
+1024		Village de Roiail [?]		2	Dubé	Jean	6	sans profession	leur fils	36
+1025		Village de Roiail [?]		3	Dubois	Pierre	48	laboureur	chef de ménage	36
+1026		Village de Roiail [?]		3	Lemaux	Louise	56 [?]	cultivatrice	sa femme	36
+1027		Village de Roiail [?]		3	Dubois	Victoire	18	[cultivatrice]	leur fille	36
+1028		Village de Roiail [?]		3	Lefeuvre	Marie-Rose	8	sans profession	petite-fille de l'époux	36
+1029		Village de Roiail [?]		3	Lefeuvre	Eugénie	5	sans profession	petite-fille de l'époux	36
+1030		Village de Roiail [?]		4	Lemaux	Pierre	58	laboureur	chef de ménage	36
+1031		Village de Cordelan [?]		1	Hoquet	Anne	65	cultivatrice	chef de ménage	36
+1032		Village de Cordelan [?]		1	Harrault	Jean-Marie	17	laboureur	son fils	36
+1033		Village de Cordelan [?]		1	Harrault	Françoise	21	cultivatrice	sa fille	36
+1034		Village de Cordelan [?]		1	Mereu [?]	Julien	26	laboureur	son gendre	36
+1035		Village de Cordelan [?]		1	Mereu	Marie-Joséphine	6 mois	sans profession	leur fille	36
+1036		Village de Cordelan [?]		2	Migot	Pierre	65	laboureur	chef de ménage	36
+1037		Village de Cordelan [?]		2	Poligné [?]	Anne	57	cultivatrice	sa femme	36
+1038		Village de Cordelan [?]		2	Migot	Jeanne-Marie	22	[cultivatrice]	leur fille	36
+1039		Village de Cordelan [?]		2	Migot	François	30	laboureur	leur gendre	36
+1040		Village de Cordelan [?]		3	Robert	Pierre	39	laboureur	chef de ménage	36
+1041		Village de Cordelan [?]		3	Jumel	Marie-Joséphine	29	cultivatrice	sa femme	36
+1042		Village de Cordelan [?]		3	Robert	Modeste	4	sans profession	leur fille	36
+1043		Village de Cordelan [?]		4	Crouvé	Julien	42	laboureur	chef de ménage	36
+1044		Village de Cordelan [?]		4	Robert	Perrine	45	cultivatrice	sa femme	36
+1045		Village de Cordelan [?]		4	Crouvé	Joséphine	3	sans profession	leur fille	36
+1046		Village de Cordelan [?]		4	Richomme	Jeanne-Marie	10	sans profession	fille du 1er mariage de l'épouse	36
+1047		Village de Cordelan [?]		5	Robert	François	49	laboureur	chef de ménage	36
+1048		Village de Cordelan [?]		5	Migot	Perrine	41	cultivatrice	sa femme	36
+1049		Village de Cordelan [?]		5	Robert	Marie-Joséphine	5	sans profession	leur fille	36
+1050		Village de Cordelan [?]		6	Cloteau	Jean-Marie	33	laboureur	chef de ménage	36
+1051		Village de Cordelan [?]		6	Gicquel	Anne-Marie	47	cultivatrice	sa femme	37
+1052		Village de Cordelan [?]		6	Cloteau	Léonie	9	sans profession	leur fille	37
+1053		Village de Cordelan [?]		6	Cloteau	Joseph	19	laboureur	leur fils	37
+1054		Village de Cordelan [?]		7	Hougron	Jean	58	journalier	chef de ménage	37
+1055		Village de Cordelan [?]		7	Hougron	Jeanne-Marie	18	journalière	sa fille	37
+1056		Village de Cordelan [?]		7	Hougron	François	5	sans profession	son fils	37
+1057		Village de Cordelan [?]		8	Roux	Julien	40	journalier	chef de ménage	37
+1058		Village de Cordelan [?]		8	Péniguel	Marie	31	journalière	sa femme	37
+1059		Village de Cordelan [?]		8	Roux	François	6	sans profession	leur fils	37
+1060		Village de Cordelan [?]		9	Houizot	Julien	40	laboureur	chef de ménage	37
+1061		Village de Cordelan [?]		9	Caillandier	Françoise	36	cultivatrice	sa femme	37
+1062		Village de Cordelan [?]		9	Houizot	Julien	8	sans profession	leur fils aîné	37
+1063		Village de Cordelan [?]		9	Houizot	Joseph	7	sans profession	leur fils jeune	37
+1064		Village de Cordelan [?]		9	Houizot	Marie	10	sans profession	leur fille aînée	37
+1065		Village de Cordelan [?]		9	Houizot	Véronique	6	sans profession	leur fille 2e	37
+1066		Village de Cordelan [?]		9	Houizot	Jeanne-Marie	8 [5 ?]	sans profession	leur fille 3e	37
+1067		Village de Cordelan [?]		9	Houizot	Rose	4	sans profession	leur fille jeune	37
+1068		Village du Fé [?]		1	Bouchard	Renée	70	cultivatrice	chef de ménage	37
+1069		Village du Fé [?]		2	Delalande	Pierre	56	meunier	chef de ménage	37
+1070		Village du Fé [?]		2	Guiheux	Julienne	52	cultivatrice	sa femme	37
+1071		Village du Fé [?]		2	Renault	Jean	16	menuisier	fils du 1er mariage de l'épouse	37
+1072		Village du Fé [?]		3	Lefranc	Pierre	56	laboureur	chef de ménage	37
+1073		Village du Fé [?]		3	Lefranc	Baptiste	17	[laboureur]	son fils	37
+1074		Village du Fé [?]		3	Choquet	Anne-Marie	25	domestique	domestique	37
+1075		Village du Fé [?]		4	Boulier	Pierre	35	laboureur	chef de ménage	37
+1076		Village du Fé [?]		4	Bouchard	Anne	33	cultivatrice	sa femme	37
+1077		Village du Fé [?]		4	Boulier	Pierre	8	sans profession	leur fils aîné	37
+1078		Village du Fé [?]		4	Boulier	François	6 [?]	sans profession	leur fils jeune	37
+1079		Village du Fé [?]		4	Boulier	Anne-Marie	3	sans profession	leur fille aînée	37
+1080		Village du Fé [?]		4	Boulier	Augustine	1	sans profession	leur fille jeune	37
+1081		Village du Fé [?]		4	Giffard	Jeanne	21	domestique	domestique	38
+1082		Village du Fé [?]		5	Ferré	Pierre	35	laboureur	chef de ménage	38
+1083		Village du Fé [?]		5	Orain	Françoise	33	cultivatrice	sa femme	38
+1084		Village du Fé [?]		5	Ferré	Pierre	7	sans profession	leur fils	38
+1085		Village du Fé [?]		6	Bouchard	Louise	38	cultivatrice	chef de ménage	38
+1086		Village du Fé [?]		6	Brochard	Jean	11	sans profession	son fils	38
+1087		Village du Fé [?]		6	Brochard	Anne-Marie	13	sans profession	sa fille	38
+1088		Village du Fé [?]		7	Lasnier	Julien	48	laboureur	chef de ménage	38
+1089		Village du Fé [?]		7	Simon	Gillette	49	cultivatrice	sa femme	38
+1090		Village du Fé [?]		8	Ferré	Jean	32	charpentier	chef de ménage	38
+1091		Village du Fé [?]		9	Ribet	Joseph	60	laboureur	chef de ménage	38
+1092		Village du Fé [?]		10	David	Renée	41	cultivatrice	chef de ménage	38
+1093		Village du Fé [?]		10	Guiheux	Julien	17	laboureur	son fils	38
+1094		Village du Fé [?]		10	Guiheux	Françoise	19	cultivatrice	sa fille	38
+1095		Village du Fé [?]		10	Guiheux	Armentine	6 mois	sans profession	sa petite-fille	38
+1096		Village du Fé [?]		11	Boulier	Jean	36	laboureur	chef de ménage	38
+1097		Village du Fé [?]		11	Boulier	Anne	34	cultivatrice	sa femme	38
+1098		Village du Fé [?]		11	Boulier	Auguste	6	sans profession	leur fils aîné	38
+1099		Village du Fé [?]		11	Boulier	Armand	18 mois	sans profession	leur fils jeune	38
+1100		Village du Fé [?]		12	Peltier	Françoise	58	cultivatrice	chef de ménage	38
+1101		Village du Fé [?]		13	Bossard	Louis	38	laboureur	chef de ménage	38
+1102		Village du Fé [?]		13	Voland	Anne	34	cultivatrice	sa femme	38
+1103		Village du Fé [?]		13	Bossard	Anne-Marie	8	sans profession	leur fille	38
+1104		Village du Fé [?]		14	Roux	Louis	41	laboureur	chef de ménage	38
+1105		Village du Fé [?]		14	Voland	Louise	38	cultivatrice	sa femme	38
+1106		Village du Fé [?]		14	Roux	Pierre	13	sans profession	leur fils aîné	38
+1107		Village du Fé [?]		14	Roux	Jules	6 mois	sans profession	leur fils jeune	38
+1108		Village du Fé [?]		14	Roux	Marie	11	sans profession	leur fille aînée	38
+1109		Village du Fé [?]		14	Roux	Eugénie	1	sans profession	leur fille jeune	38
+1110		Village du Fé [?]		14	Lasnier	François	11	domestique	domestique	38
+1111		Village du Plessis		1	Saudrais	Charles	67	laboureur	chef de ménage	39
+1112		Village du Plessis		1	Saudrais	Anne-Marie	30	cultivatrice	sa fille	39
+1113		Village du Plessis		1	Baurais	Julienne	58	[cultivatrice]	belle-sœur de l'époux	39
+1114		Village du Plessis		1	Baurais	Jeanne	56	[cultivatrice]	belle-sœur de l'époux	39
+1115		Village du Plessis		2	Bertin	Louis	62	laboureur	chef de ménage	39
+1116		Village du Plessis		2	Lefranc	Perrine	56	cultivatrice	sa femme	39
+1117		Village du Plessis		2	Bertin	Julien	18	laboureur	leur fils	39
+1118		Village du Plessis		2	Bertin	Marie-Ange	27	cultivatrice	leur fille	39
+1119		Village du Plessis		3	Gicquel	André	38	laboureur	chef de ménage	39
+1120		Village du Plessis		3	Jan	Françoise	30	cultivatrice	sa femme	39
+1121		Village du Plessis		3	Gicquel	François	10	sans profession	leur fils aîné	39
+1122		Village du Plessis		3	Gicquel	Pierre	7	sans profession	leur fils 2e	39
+1123		Village du Plessis		3	Gicquel	Victor	16 mois	sans profession	leur fils 3e	39
+1124		Village du Plessis		3	Gicquel	Henri	16 mois [?]	sans profession	leur fils 4e	39
+1125		Village du Plessis		3	Souffleux	Marie	19	domestique	domestique	39
+1126		Village du Plessis		4	Judais	Perrine	40	cultivatrice	chef de ménage	39
+1127		Village du Plessis		4	Briand	Pierre	21	laboureur	son fils aîné	39
+1128		Village du Plessis		4	Briand	Julien	18	[laboureur]	son fils jeune	39
+1129		Village du Plessis		4	Briand	Marie	15	cultivatrice	sa fille	39
+1130		Village du Plessis		5	Boulier	Pierre	48	laboureur	chef de ménage	39
+1131		Village du Plessis		5	Aubry	Julienne	50	cultivatrice	sa femme	39
+1132		Village du Plessis		5	Boulier	Marie	18	[cultivatrice]	leur fille	39
+1133		Village du Plessis		6	Guiheux	Ambroise	27	laboureur	chef de ménage	39
+1134		Village du Plessis		6	Morice	Julienne	25	cultivatrice	sa femme	39
+1135		Village du Plessis		6	Guiheux	Ambroise	1	sans profession	leur fils	39
+1136		Village du Plessis		6	Leanoé [?]	Marie	17	domestique	domestique	39
+1137		Village du Plessis		7	Briand	Julien	70	laboureur	chef de ménage	39
+1138		Village du Plessis		7	Boulier	Jeanne	68	cultivatrice	sa femme	39
+1139		Village du Plessis		8	Bouchard	Marguerite	40	[cultivatrice]	chef de ménage	39
+1140		Village du Plessis		8	Foucault	Jean	5	sans profession	son fils	39
+1141		Village du Plessis		9	Briand	Pierre	70	laboureur	chef de ménage	40
+1142		Village du Plessis		10	Boulier	Anne-Marie	69	cultivatrice	chef de ménage	40
+1143		Village du Plessis		11	Merhand	Julien	39	laboureur	chef de ménage	40
+1144		Village du Plessis		11	Briand	Perrine	36	cultivatrice	sa femme	40
+1145		Village du Plessis		12	Beillot	Julien	37	laboureur	chef de ménage	40
+1146		Village du Plessis		12	Choquet	Marie	37	cultivatrice	sa femme	40
+1147		Village du Plessis		12	Beillot	Julien	9	sans profession	leur fils	40
+1148		Village du Plessis		12	Beillot	Anne-Marie	11	sans profession	leur fille aînée	40
+1149		Village du Plessis		12	Beillot	Augustine	7	sans profession	leur fille 2e	40
+1150		Village du Plessis		12	Beillot	Estelle	4	sans profession	leur fille 3e	40
+1151		Village du Plessis		12	Beillot	Léontine	16 mois	sans profession	leur fille 4e	40
+1152		Village du Plessis		13	Briand	Pierre	39	laboureur	chef de ménage	40
+1153		Village du Plessis		13	Peltier	Marie	29	cultivatrice	sa femme	40
+1154		Village du Plessis		13	Briand	Pierre	8	sans profession	leur fils	40
+1155		Village du Plessis		13	Briand	Philomène	10	sans profession	leur fille	40
+1156		Village du Plessis		13	Dubourg	Jean	14	domestique	domestique	40
+1157		Village du Plessis		13	Briand	Anne	66	cultivatrice	mère de l'épouse [époux ?]	40
+1158		Village du Plessis		14	Langlais	Louise	67	[cultivatrice]	chef de ménage	40
+1159		Village du Plessis		15	Brizé	Louis	40	laboureur	chef de ménage	40
+1160		Village du Plessis		15	Ferré	Julienne	37	cultivatrice	sa femme	40
+1161		Village du Plessis		15	Brizé	Pierre	11	sans profession	leur fils aîné	40
+1162		Village du Plessis		15	Brizé	François	9	sans profession	leur fils 2e	40
+1163		Village du Plessis		15	Brizé	Jean	7	sans profession	leur fils 3e	40
+1164		Village du Plessis		15	Brizé	Marie	5	sans profession	leur fille	40
+1165		Village du Plessis		16	Roussière	Jean	50	journalier	chef de ménage	40
+1166		Village du Plessis		16	Roussière	Marie	26	[journalière]	sa fille	40
+1167		Village du Plessis		17	Riallant	Pierre	60	laboureur	chef de ménage	40
+1168		Village du Plessis		18	Chailleux	Jeanne	80	journalière	chef de ménage	40
+1169		Village du Plessis		19	Gicquel	René	80 [?]	laboureur	chef de ménage	40
+1170		Village du Plessis		19	Brizé	Rose	70 [?]	cultivatrice	sa femme	40
+1171		Village du Plessis		20	Voland	Julien	45	laboureur	chef de ménage	41
+1172		Village du Plessis		20	Voland	Pierre	6	sans profession	son fils aîné	41
+1173		Village du Plessis		20	Voland	François	4	sans profession	son fils cadet	41
+1174		Village du Plessis		20	Voland	Auguste	10 mois	sans profession	son fils jeune	41
+1175		Village du Plessis		20	Jumel	Perrine	62	cultivatrice	belle-sœur de l'époux	41
+1176		Village du Plessis		20	Horel	Pierre	24	domestique	domestique	41
+1177		Village du Plessis		20	Delagrée	Jeanne	32	domestique	domestique	41
+1178		Village du Plessis		21	Péniguel	Julien	46	laboureur	chef de ménage	41
+1179		Village du Plessis		21	Boulier	Anne	42	cultivatrice	sa femme	41
+1180		Village du Plessis		21	Péniguel	Véronique	9	sans profession	leur fille	41
+1181		Longuinais		1	Péniguel	Anne-Marie	64	cultivatrice	chef de ménage	41
+1182		Longuinais		1	Pelé	Pierre	24	laboureur	son fils	41
+1183		Longuinais		2	Herrouin	Julien	34	[laboureur]	chef de ménage	41
+1184		Longuinais		2	Boulier	Perrine	33	cultivatrice	sa femme	41
+1185		Longuinais		2	Herrouin	Philomène	3	sans profession	leur fille	41
+1186		Longuinais		3	Caillandier	Julien	26	meunier	chef de ménage	41
+1187		Longuinais		3	Herrouin	Anne-Marie	25	cultivatrice	sa femme	41
+1188		Longuinais		3	Caillandier	Toussaint	17 mois	sans profession	leur fils	41
+1189		Longuinais		3	Alliot	François	40	domestique	domestique	41
+1190		Longuinais		3	Lainé	Louise	55	cultivatrice	mère de l'épouse	41
+1191		Longuinais		4	Jolivel	Anne	63	[cultivatrice]	chef de ménage	41
+1192		Longuinais		4	Foucault	Julien	34	laboureur	son fils aîné	41
+1193		Longuinais		4	Foucault	François	33	[laboureur]	son fils jeune	41
+1194		Longuinais		4	Foucault	Anne	30	cultivatrice	sa fille	41
+1195		Longuinais		5	Roux	Abdon	49	laboureur	chef de ménage	41
+1196		Longuinais		5	Hochet	Françoise	47	cultivatrice	sa femme	41
+1197		Longuinais		5	Roux	Jean	17	laboureur	leur fils	41
+1198		Longuinais		6	Briand	Pierre	40	[laboureur]	chef de ménage	41
+1199		Longuinais		6	Gendrot	Anne-Marie	29	cultivatrice	sa femme	41
+1200		Longuinais		6	Briand	Pierre-Marie	10	sans profession	leur fils aîné	41
+1201		Longuinais		6	Briand	Julien-Marie	7	sans profession	son fils jeune	42
+1202		Longuinais		6	Paitel	Françoise	62	cultivatrice	mère de l'épouse	42
+1203		Village de Morhault		1	Riallant	Jean-Marie	54	laboureur	chef de ménage	42
+1204		Village de Morhault		1	Gicquel	Jeanne-Marie	42	cultivatrice	sa femme	42
+1205		Village de Morhault		1	Riallant	François	13	sans profession	leur fils	42
+1206		Village de Morhault		1	Riallant	Jeanne-Marie	20	cultivatrice	leur fille aînée	42
+1207		Village de Morhault		1	Riallant	Victoire	17	[cultivatrice]	leur fille jeune	42
+1208		Village de Morhault		1	Foucault	Marguerite	71	[cultivatrice]	mère de l'épouse	42
+1209		Village de Morhault		2	Herrouin	Pierre	67	laboureur	chef de ménage	42
+1210		Village de Morhault		2	Gicquel	Françoise	69	cultivatrice	sa femme	42
+1211		Village de Morhault		3	Divet	Julien	37	laboureur	chef de ménage	42
+1212		Village de Morhault		3	Herrouin	Anne-Marie	33	cultivatrice	sa femme	42
+1213		Village de Morhault		3	Divet	Marie	8	sans profession	leur fille aînée	42
+1214		Village de Morhault		3	Divet	Anne-Marie	6	sans profession	leur fille jeune	42
+1215		Village de Morhault		4	Gicquel	André	57	laboureur	chef de ménage	42
+1216		Village de Morhault		4	Fézais	Julienne	54	cultivatrice	sa femme	42
+1217		Village de Morhault		4	Gicquel	Anne-Marie	18	[cultivatrice]	leur fille	42
+1218		Village de Morhault		5	Gicquel	Pierre	54	laboureur	chef de ménage	42
+1219		Village de Morhault		6	Lemaux	Julien	63	[laboureur]	chef de ménage	42
+1220		Village de Morhault		6	Lemaux	François	55	[laboureur]	son frère	42
+1221		Village de Morhault		6	Lemaux	Julienne	72	cultivatrice	sa sœur	42
+1222		Village de Morhault		6	Richomme	Louis	33	domestique	domestique	42
+1223		Village de Morhault		6	Pelé	André	16	[domestique]	[domestique]	42
+1224		Village de Morhault		6	Souffleux	Jeanne-Marie	21	[domestique]	[domestique]	42
+1225		Village de Morhault		6	Gauduchon	Philomène	13	[domestique]	[domestique]	42
+1226		Village de Morhault		7	Jolivel	Pierre	44	laboureur	chef de ménage	42
+1227		Village de Morhault		7	Herrouin	Anne-Marie	38	cultivatrice	sa femme	42
+1228		Village de Morhault		7	Jolivel	Jean-Marie	11	sans profession	leur fils	42
+1229		Village de Morhault		7	Jolivel	Anne-Marie	14	cultivatrice	leur fille aînée	42
+1230		Village de Morhault		7	Jolivel	Marie-Joséphine	8	sans profession	leur fille jeune	42
+1231		Village de Morhault		7	Monnier	Louise	76	cultivatrice	mère de l'épouse	43
+1232		Village de la Brosse-Robert		1	Gicquel	Julien	64	laboureur	chef de ménage	43
+1233		Village de la Brosse-Robert		1	Hervault	Julienne	59	cultivatrice	sa femme	43
+1234		Village de la Brosse-Robert		1	Gicquel	Julien	34	laboureur	leur fils aîné	43
+1235		Village de la Brosse-Robert		1	Gicquel	Jean	19	[laboureur]	leur fils jeune	43
+1236		Village de la Brosse-Robert		1	Gicquel	Marie	28	cultivatrice	leur fille	43
+1237		Village de la Brosse-Robert		2	Briand	Julien	55	laboureur	chef de ménage	43
+1238		Village de la Brosse-Robert		2	Gicquel	Marie	52	cultivatrice	sa femme	43
+1239		Village de la Brosse-Robert		2	Briand	Julien	25	laboureur	leur fils	43
+1240		Village de la Brosse-Robert		2	Briand	Véronique	22	cultivatrice	leur fille	43
+1241		Village de la Brosse-Robert		3	Pelé	Jeanne-Marie	66	[cultivatrice]	chef de ménage	43
+1242		Village de la Brosse-Robert		3	Orain	Perrine	34	[cultivatrice]	sa fille	43
+1243		Village de la Brosse-Robert		3	Orain	Jean-Marie	12	sans profession	son petit-fils	43
+1244		Village de la Brosse-Robert		4	Cloteau	Joseph	39	laboureur	chef de ménage	43
+1245		Village de la Brosse-Robert		4	Hervault	Françoise	31	cultivatrice	sa femme	43
+1246		Village de la Brosse-Robert		4	Cloteau	Anne-Marie	7	sans profession	leur fille	43
+1247		Village de la Brosse-Robert		4	Cloteau	Joseph	3	sans profession	leur fils	43
+1248		Village de la Brosse-Robert		4	Gicquel	Anne	60	cultivatrice	mère de l'épouse	43
+1249		Village de la Brosse-Robert		5	Jolivel	Baptiste	38	laboureur	chef de ménage	43
+1250		Village de la Brosse-Robert		5	Herrouin	Louise	36	cultivatrice	sa femme	43
+1251		Village de la Brosse-Robert		5	Jolivel	Pierre	11	sans profession	leur fils aîné	43
+1252		Village de la Brosse-Robert		5	Jolivel	Jean-Marie	10	sans profession	leur fils 2e	43
+1253		Village de la Brosse-Robert		5	Jolivel	François	8	sans profession	leur fils 3e	43
+1254		Village de la Brosse-Robert		5	Jolivel	Célestin	2	sans profession	leur fils 4e	43
+1255		Village de la Brosse-Robert		5	Jolivel	Marie	6	sans profession	leur fille aînée	43
+1256		Village de la Brosse-Robert		5	Jolivel	Augustine	4	sans profession	leur fille jeune	43
+1257		La Normais [?]		1	Cloteau	Joseph	82	laboureur	chef de ménage	43
+1258		La Normais [?]		1	Riallant	Jeanne-Marie	19	cultivatrice	sa petite-fille	43
+1259		La Normais [?]		2	Macaire	Julien	58	laboureur	chef de ménage	43
+1260		La Normais [?]		2	Langlais	Marie	59	cultivatrice	sa femme	43
+1261		La Normais [?]		2	Delouche	Véronique	11	domestique	domestique	44
+1262		La Normais [?]		3	Besnard	René	5? [58 ?]	tisserand	chef de ménage	44
+1263		La Normais [?]		3	Herrouin	Marie	48	cultivatrice	sa femme	44
+1264		La Normais [?]		3	Besnard	Pierre	7	sans profession	leur fils	44
+1265		La Normais [?]		4	Giffard	Louis	24	laboureur	chef de ménage	44
+1266		La Normais [?]		5	Lodeau	Julien	6?	[laboureur]	chef de ménage	44
+1267		La Normais [?]		5	Léchelard [?]	Françoise	64	cultivatrice	sa femme	44
+1268		La Normais [?]		6	Vallin	Alexis	64	journalier	chef de ménage	44
+1269		La Normais [?]		6	Lodeau	Gillette	62	[journalière]	sa femme	44
+1270		La Normais [?]		7	Herrouin	Jean-Marie	29	laboureur	chef de ménage	44
+1271		La Normais [?]		7	Roux	Jeanne-Marie	23	cultivatrice	sa femme	44
+1272		La Normais [?]		7	Herrouin	Pierre	3	sans profession	leur fils	44
+1273		La Normais [?]		7	Moulin	Julien	17	domestique	domestique	44
+1274		La Normais [?]		7	Herrouin	Marie	80	cultivatrice	mère de l'épouse	44
+1275		La Normais [?]		8	Péniguel	Joseph	62	laboureur	chef de ménage	44
+1276		La Normais [?]		8	Pentecôte	Marie	63	cultivatrice	sa femme	44
+1277		La Normais [?]		8	Péniguel	Joseph	32	laboureur	leur fils aîné	44
+1278		La Normais [?]		8	Péniguel	Julien	29	[laboureur]	leur fils 2e	44
+1279		La Normais [?]		8	Péniguel	Pierre	26	[laboureur]	leur fils 3e	44
+1280		La Normais [?]		8	Péniguel	François	24	[laboureur]	leur fils 4e	44
+1281		La Normais [?]		8	Péniguel	Julienne	26	cultivatrice	leur fille	44
+1282		La Normais [?]		8	Cloteau	Jeanne-Marie	22	[cultivatrice]	leur bru	44
+1283		La Normais [?]		8	Péniguel	François	11 mois	sans profession	leur petit-fils	44
