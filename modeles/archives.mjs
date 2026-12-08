@@ -199,7 +199,7 @@ function pageRecensement(r, villages, o, dateMaj) {
   const personne = (p) => `<strong>${echappe(p.nom)}</strong> ${echappe(p.prenoms)}<span lang="fr">${[age(p.age), p.profession, p.situation].filter(Boolean).map((x) => `, ${echappe(x)}`).join('')}</span>`;
   const cherche = (personnes) => sansAccent(personnes.map((p) => `${p.nom} ${p.prenoms} ${p.nom} ${p.profession} ${p.hameau}`).join(' | '));
   const foyer = (f) => `
-          <li data-fiche="${attr(cherche(f))}"><small>${t({ fr: 'Maison', en: 'House' })} ${f[0].maison}, ${t({ fr: 'ménage', en: 'household' })} ${f[0].menage} · ${lienVue(f[0].vue, `image ${f[0].vue}`)}</small><br>${f.map(personne).join('<br>')}</li>`;
+          <li data-fiche="${attr(cherche(f))}"><small>${f[0].maison ? `${t({ fr: 'Maison', en: 'House' })} ${f[0].maison}, ${t({ fr: 'ménage', en: 'household' })}` : t({ fr: 'Ménage', en: 'Household' })} ${f[0].menage} · ${lienVue(f[0].vue, `image ${f[0].vue}`)}</small><br>${f.map(personne).join('<br>')}</li>`;
   const hameaux = grouper(r.actes, (p) => `${p.quartier}|${p.hameau}`);
   const contenu = `
     <div class="etroit">
@@ -218,7 +218,7 @@ ${blocAnalyse(r, o)}
     <h2 class="titre-familles">${t({ fr: `Les ${r.actes.length} habitants, par hameau et par foyer`, en: `The ${r.actes.length} inhabitants, by hamlet and household` })}</h2>
     <div class="liste-actes">${hameaux.map((h) => `
       <article class="acte" data-fiche="${attr(cherche(h))}">
-        <h3>${echappe(h[0].hameau)} <small>· ${t({ fr: 'quartier', en: 'district' })} ${echappe(h[0].quartier)} · ${h.length} ${t({ fr: 'habitants', en: 'inhabitants' })}</small></h3>
+        <h3>${echappe(h[0].hameau)} <small>· ${h[0].quartier ? `${t({ fr: 'quartier', en: 'district' })} ${echappe(h[0].quartier)} · ` : ''}${h.length} ${t({ fr: 'habitants', en: 'inhabitants' })}</small></h3>
         <ul class="liste-naissances">${grouper(h, (p) => p.menage).map(foyer).join('')}
         </ul>
       </article>`).join('')}
@@ -271,7 +271,7 @@ function pageTable(r, villages, o, dateMaj) {
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
-      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t(type.objet)} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
+      <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t(r.nature ?? { fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t(type.objet)} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       ${liensCommune(r, o)}
       ${bloc('p', {
         fr: 'Cette lecture a été faite avec l’aide de l’intelligence artificielle et n’est <strong>pas encore relue</strong>. Les noms peuvent être faux : vérifiez toujours sur l’image.',
@@ -283,7 +283,7 @@ ${blocAnalyse(r, o)}
     <h2 class="titre-familles">${t(type.liste)}</h2>
     <ul class="liste-naissances">${r.actes.map(ligne).join('')}
     </ul>
-    <h2 class="titre-familles">${t(type.images(r.nbImages))}</h2>
+    <h2 class="titre-familles">${t(r.titreImages ?? type.images(r.nbImages))}</h2>
     <p class="noms-registre">${Array.from({ length: r.nbImages }, (_, i) => lienVue(i + premiere, i + premiere)).join(' · ')}</p>`;
   return pageDocument(r, villages, o, dateMaj, racine, contenu);
 }
