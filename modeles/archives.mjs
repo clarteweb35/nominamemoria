@@ -117,6 +117,7 @@ export function pageRegistre(r, villages, o, dateMaj) {
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
+      ${bloc('p', r.presentation)}
       ${r.illustration ? illustration(r, o, dossier) : ''}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
       <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'état civil de', en: 'civil registration of' })} ${r.commune}, ${t({ fr: 'mariages', en: 'marriages' })} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
@@ -167,6 +168,7 @@ function pageSoldats(r, villages, o, dateMaj) {
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
+      ${bloc('p', r.presentation)}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
       <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'registre matricule du recrutement', en: 'military recruitment register' })}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       <p><a href="${r.fiches}" target="_blank" rel="noopener"><strong>${t({ fr: 'Les fiches complètes (services, campagnes) sur a3pc.fr', en: 'Full files (service, campaigns) on a3pc.fr, in French' })} ↗</strong></a></p>
@@ -205,6 +207,7 @@ function pageRecensement(r, villages, o, dateMaj) {
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
+      ${bloc('p', r.presentation)}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
       <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t({ fr: 'liste nominative du recensement de', en: 'census list of' })} ${r.commune}, ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       ${liensCommune(r, o)}
@@ -270,6 +273,7 @@ function pageTable(r, villages, o, dateMaj) {
     <div class="etroit">
       <span class="surtitre"><a href="../">Archives</a> · ${r.commune} · ${r.annee}</span>
       ${bloc('h1', r.titre)}
+      ${bloc('p', r.presentation)}
       ${r.intro.map((p) => bloc('p', p, 'intro')).join('\n      ')}
       <p><strong>${t({ fr: 'Source :', en: 'Source:' })}</strong> ${r.archives}, ${t(r.nature ?? { fr: 'table décennale de', en: 'ten-year index of' })} ${r.commune}, ${t(type.objet)} ${r.annee}, ${r.cote}. <a href="${r.lien}" target="_blank" rel="noopener">${t({ fr: 'Le registre sur le site des Archives', en: 'The register on the Archives website' })} ↗</a></p>
       ${liensCommune(r, o)}
@@ -296,7 +300,20 @@ const liensCommune = (r, { t }) => {
 
 // En-tete commun aux pages d'un document.
 function pageDocument(r, villages, o, dateMaj, racine, contenu) {
-  const { lang, t, page } = o;
+  const { lang, t, bloc, lien, page } = o;
+  const p = PROGRAMME.porteur;
+  // Regle de reutilisation et invitation a adherer : l'acces reste libre.
+  const reutilisation = `
+    <div class="etroit">
+      ${bloc('p', {
+        fr: `Cette transcription est en accès libre. Vous pouvez la réutiliser en citant l’${p.nom}, hors usage commercial (<a href="${lien(racine)}mentions-legales/#reutilisation">conditions</a>).`,
+        en: `This transcription is free to read. You may reuse it if you credit ${p.nom}, for non-commercial purposes (<a href="${lien(racine)}mentions-legales/#reutilisation">terms</a>).`,
+      })}
+      ${bloc('p', {
+        fr: `Elle vous a été utile ? <a href="${p.site}adhesion/" target="_blank" rel="noopener">Adhérez à l’${p.nom}</a> pour soutenir ce travail.`,
+        en: `Was it useful? <a href="${p.site}adhesion/" target="_blank" rel="noopener">Join ${p.nom}</a> (page in French) to support this work.`,
+      })}
+    </div>`;
   return page({
     titre: t(r.seo.titre),
     description: t(r.seo.description),
@@ -308,7 +325,7 @@ function pageDocument(r, villages, o, dateMaj, racine, contenu) {
     imagePartage: `images/${r.slug}/partage.jpg`,
     imageAlt: t(r.titre),
     donnees: [{ '@type': 'ArchiveComponent', name: t(r.titre), inLanguage: lang, temporalCoverage: `${r.annee}`, spatialCoverage: r.commune, isBasedOn: r.lien }],
-    contenu: cadre(villages, o, racine, contenu),
+    contenu: cadre(villages, o, racine, contenu + reutilisation),
     ...commun(villages, o, racine),
   });
 }

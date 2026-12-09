@@ -49,6 +49,20 @@ export function pageMentions(villages, o, dateMaj) {
       ],
     },
     {
+      id: 'reutilisation',
+      titre: { fr: 'Réutiliser nos transcriptions', en: 'Reusing our transcriptions' },
+      textes: [
+        {
+          fr: `Les transcriptions des archives sont en accès libre. L’${p.nom} les partage sous licence <a href="${PROGRAMME.licence}" target="_blank" rel="noopener license">Creative Commons BY-NC-SA 4.0</a> : vous pouvez les copier et les réutiliser gratuitement en citant « Transcription ${p.nom} (nominamemoria.org) » et la cote du document ; pas d’usage commercial sans notre accord écrit ; si vous les corrigez ou les complétez, partagez le résultat aux mêmes conditions.`,
+          en: `Our transcriptions are free to read. ${p.nom} shares them under the <a href="${PROGRAMME.licence}" target="_blank" rel="noopener license">Creative Commons BY-NC-SA 4.0</a> licence: you may copy and reuse them free of charge if you credit “Transcription ${p.nom} (nominamemoria.org)” and give the archive reference; no commercial use without our written permission; if you correct or extend them, share the result on the same terms.`,
+        },
+        {
+          fr: 'Cette licence ne porte pas sur les documents originaux ni sur leurs images, qui suivent les conditions des Archives départementales qui les conservent.',
+          en: 'The licence does not cover the original documents or their images, which remain subject to the terms of the departmental archives that hold them.',
+        },
+      ],
+    },
+    {
       id: 'donnees',
       titre: { fr: 'Données personnelles et cookies', en: 'Personal data and cookies' },
       textes: [

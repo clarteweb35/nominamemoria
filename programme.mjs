@@ -13,6 +13,8 @@ export const PROGRAMME = {
   // Google Tag Manager : charge UNIQUEMENT apres l'accord du visiteur dans le bandeau de cookies (RGPD).
   idGoogleTagManager: 'GTM-P55LC6PV',
   // Qui porte le programme pour l'instant (editeur du site, repris des mentions legales de a3pc.fr).
+  // Licence des transcriptions publiees.
+  licence: 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
   porteur: {
     nom: 'A3PC',
     nomComplet: 'Association pour la Promotion du Pays de Chaumeré',

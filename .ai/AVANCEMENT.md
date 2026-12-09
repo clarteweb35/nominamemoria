@@ -87,3 +87,7 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 ## 08/12/2026 (suite)
 - En ligne : recensements de La Noë-Blanche 1856 (746 personnes, 2 pages manquantes) et 1896 (1 283), mariages 1881 de La Dominelais.
 - Recensement 1851 de Grand-Fougeray NON publié : lecture trop fautive (page témoin), à relire à pleine résolution.
+
+## 10/12/2026
+
+- Présentation de chaque commune en haut de ses pages d’archives (`communes.mjs`), règle de réutilisation CC BY-NC-SA (mentions légales, `#reutilisation`) et invitation à adhérer à l’A3PC en bas de chaque page d’archive.

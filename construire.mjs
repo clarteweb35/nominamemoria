@@ -15,6 +15,7 @@ import { pageAPropos } from './modeles/apropos.mjs';
 import { pageIntrouvable } from './modeles/introuvable.mjs';
 import { pageGuide } from './modeles/guide.mjs';
 import { pageFamilles } from './modeles/familles.mjs';
+import { COMMUNES } from './communes.mjs';
 import { pageListeArchives, pageRegistre, imagesActe } from './modeles/archives.mjs';
 import { GUIDE } from './guide.mjs';
 import { ecrireReferencement } from './referencement.mjs';
@@ -205,6 +206,8 @@ for (const fichier of (await readdir('registres')).filter((f) => f.endsWith('.mj
   for (const f of ['partage.jpg', ...Array.from({ length: r.nbImages }, (_, i) => `image-${String(i + 1).padStart(2, '0')}.webp`)]) {
     if (!(await existe(`images/${r.slug}/${f}`))) erreurs.push(`${r.slug} : l'image images/${r.slug}/${f} est introuvable.`);
   }
+  if (!COMMUNES[r.commune]) erreurs.push(`${fichier} : la commune « ${r.commune} » n’a pas de présentation dans communes.mjs.`);
+  r.presentation = COMMUNES[r.commune];
   verifierLangues(r, 'registre', r.slug);
   for (const lang of CODES_LANGUES) if (r.seo.description[lang].length > LONGUEUR_MAX_DESCRIPTION) erreurs.push(`${r.slug} : la description (${lang}) dépasse ${LONGUEUR_MAX_DESCRIPTION} caractères.`);
   registres.push({ ...r, actes, fichier: `registres/${fichier}` });
@@ -235,7 +238,7 @@ const PAGES = [
   ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
   ...villages.filter((v) => v.familles).map((v) => ({ chemin: `${v.slug}/familles/`, rendu: (o, d) => pageFamilles(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/familles.mjs', v.fichier], images: [] })),
   { chemin: 'archives/', rendu: (o, d) => pageListeArchives(registres, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'registres'], images: [] },
-  ...registres.map((r) => ({ chemin: `archives/${r.slug}/`, rendu: (o, d) => pageRegistre(r, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', r.fichier, `registres/${r.slug}.tsv`, `images/${r.slug}`], images: [`images/${r.slug}/partage.jpg`] })),
+  ...registres.map((r) => ({ chemin: `archives/${r.slug}/`, rendu: (o, d) => pageRegistre(r, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'communes.mjs', r.fichier, `registres/${r.slug}.tsv`, `images/${r.slug}`], images: [`images/${r.slug}/partage.jpg`] })),
 ];
 for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
 const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
