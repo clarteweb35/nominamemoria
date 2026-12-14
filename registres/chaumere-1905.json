@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/381",
+ "annee": 1905,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1905",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1905-01-27",
+   "type": "décès (état civil)",
+   "personne": "Marguerite Monay [Mauray ?], 69 ans",
+   "famille": "fille de François Monay [?] et de [Chauchard ?] Marguerite, tous deux décédés à Domagné ; épouse d'Olivier Poulain",
+   "lieu": "le bourg, commune de Chaumeré (décédée le 26 janvier 1905 à dix heures du matin) ; née à Domagné en 1835",
+   "presents": "déclarants : Jean Baptiste Taillebois, maréchal, 49 ans, et François Edelin, charron, 37 ans, tous deux demeurant au bourg, non parents",
+   "signatures": "Edelin ; Taillebois ; le maire (Renault)",
+   "texte": "L'an mil neuf cent cinq, le vingt sept janvier à midi, heure légale, devant nous Jean Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, est comparu Taillebois Jean Baptiste maréchal âgé de quarante neuf ans, et Edelin François charron âgé de trente sept ans, [tous deux demeurant au bourg de cette commune, tous deux non parents], lesquels nous ont déclaré que le vingt six janvier à dix heures du matin Monay Marguerite âgée de soixante neuf ans née à Domagné le [?] mil huit cent trente cinq fille de Monay François et de [Chauchard ?] Marguerite tous deux décédés à Domagné, épouse de Poulain Olivier est décédée au bourg de cette commune ainsi que nous nous en sommes assuré [...]",
+   "confiance": "moyenne",
+   "notes": "L'acte commence au bas de l'image 1 et finit en haut de l'image 2. Marge : « Monay [?] Marguerite décédée le vingt six janvier 1905 ». Au recensement de [1901](/archives/recensement-1901/), Olivier Poulain (70 ans) est chef de ménage au bourg (maison 5) avec sa femme « Mauray [?] Marguerite » (66 ans) : le nom de la défunte est donc probablement Mauray ou Monay. En 1906, Olivier Poulain (75 ans) vit toujours au bourg avec son fils Joseph.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1905-04-30",
+   "type": "décès (état civil)",
+   "personne": "François Louis Jean, enfant de dix mois",
+   "famille": "fils de François Jean et de [Rosalie Hinry ?] ",
+   "lieu": "la Haute Bellière, chez ses parents, commune de Chaumeré (décédé le 29 avril 1905 à deux heures du soir) ; né à Chaumeré le 22 juin 1904",
+   "presents": "déclarants : Joseph [Létayer ?], cultivateur, 23 ans, demeurant au [presbytère ?] de cette commune, et Jean Baptiste Taillebois, maréchal, 50 ans, demeurant au bourg, non parents",
+   "signatures": "Jean Taillebois ; le maire (Renault)",
+   "texte": "L'an mil neuf cent cinq le trente avril à deux heures du soir, heure légale, devant nous Jean Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, est comparu [Létayer ?] Joseph cultivateur âgé de vingt trois ans demeurant au [presbytère ?] en cette commune non parent, et Taillebois Baptiste maréchal âgé de cinquante ans demeurant au bourg de cette commune non parents, lesquels nous ont déclaré que le vingt neuf avril à deux heures du soir Jean François Louis âgé de dix mois né à Chaumeré le vingt deux juin mil neuf cent quatre fils de Jean François et de [Hérytonne ?] est décédé chez ses parents à la Haute Bellière en Chaumeré, ainsi que nous nous en sommes assuré, les déclarants ont signé avec nous le présent acte après qu'il leur en a été donné lecture.",
+   "confiance": "moyenne",
+   "notes": "Marge : « Jean François Louis décédé le vingt neuf avril 1905 » ; la table de l'image 2 note « Jean François Louis, 22 [29 ?] avril ». Les parents sont reconnus par le recensement de [1901](/archives/recensement-1901/) : François Jean (32 ans) et Rosalie Hinry (23 ans) à la Haute Bellière (maison 30), avec une fille Rosalie (1 an). Au recensement de [1906](/archives/recensement-1906/), leur fille Alexandrine, 4 mois, est notée à la Haute Bellière : l'enfant mort en avril 1905 n'y figure plus. Nom de famille « Jean » : père François Jean. Naissance : registre des naissances de [1904](/archives/registre-naissances-1904/) (22 juin 1904).",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "3",
+   "date": "1905-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des décès de 1905 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire (Renault) ; cachet de la mairie",
+   "texte": "Le présent registre contenant deux actes a été clos et arrêté par nous le trente et un décembre mil neuf cent cinq. [Table] n° 1 (acte 2) : Jean François Louis, 22 [29 ?] avril ; n° 2 (acte 1) : Monay Marguerite, 26 janvier. Le présent table certifiée conforme au présent registre, le trente et un décembre mil neuf cent cinq.",
+   "confiance": "haute",
+   "notes": "Deux décès à Chaumeré en 1905 : une femme de 69 ans et un bébé de dix mois. Le recensement du 1er avril [1906](/archives/recensement-1906/), trois mois plus tard, compte 172 habitants.",
+   "marge": ""
+  }
+ ]
+}

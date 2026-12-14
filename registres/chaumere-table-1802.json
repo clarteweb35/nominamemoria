@@ -1,0 +1,1922 @@
+{
+ "cote": "10 NUM 35074/212",
+ "lignes": [
+  {
+   "type": "mariage",
+   "personne": "Ainault [?] René",
+   "conjoint": "Bachelot Jeanne",
+   "date": "14 brumaire an 13",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Mariage de l'an XIII : registre non téléchargé."
+  },
+  {
+   "type": "mariage",
+   "personne": "Allain Michel",
+   "conjoint": "Bussard Michelle",
+   "date": "21 juin 1808",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Voir les [mariages de 1808](/archives/registre-mariages-1808/) (jour lu « vingt » dans l'acte)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Batais Pierre",
+   "conjoint": "Desille Marie Perrine",
+   "date": "27 vendémiaire an 11",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Confirme le jour de l'acte des [mariages de l'an XI](/archives/registre-mariages-1803/)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Bruel Jean",
+   "conjoint": "Bonnie Jeanne",
+   "date": "10 avril 1806",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Écrit « Brunel »."
+  },
+  {
+   "type": "mariage",
+   "personne": "Bachelot Michel François",
+   "conjoint": "Maigret Marie",
+   "date": "19 novembre 1806",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Banctel [?] François Louis",
+   "conjoint": "Batais Anne",
+   "date": "14 août 1811",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Écrit « Bannetel » : l'époux de la fille du maire s'appelle sans doute Banctel (lu « Bauel » dans les [mariages de 1811](/archives/registre-mariages-1811/))."
+  },
+  {
+   "type": "mariage",
+   "personne": "Bachelot Pierre Marie",
+   "conjoint": "Legrand Perrine",
+   "date": "12 octobre 1811",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Le nom de l'époux, lu « Barbelot [?] » dans l'acte de [1811](/archives/registre-mariages-1811/), est Bachelot : il est le fils de François Bachelot, de la Claye."
+  },
+  {
+   "type": "mariage",
+   "personne": "Cherel René Marie",
+   "conjoint": "Belin Perrinne",
+   "date": "6 août 1811",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Drouet René Marie",
+   "conjoint": "Passais Marie",
+   "date": "14 brumaire an 12",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "de Broise Jean",
+   "conjoint": "Rochet Perrine",
+   "date": "18 nivôse an 13",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Mariage de l'an XIII (registre non téléchargé) : Jean de Broise, du Champ Gautier, veuf de Rose Le Baudrier, épouse Perrine Rochet. Mois mal lu."
+  },
+  {
+   "type": "mariage",
+   "personne": "de Broise René",
+   "conjoint": "Fourdrille Jeanne",
+   "date": "26 janvier 1808",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Denos Marie François",
+   "conjoint": "Levêque Jeanne Marie",
+   "date": "10 janvier 1809",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Écrit « Demo ». Le prénom de l'époux est Marie François (lu « Mathurin [?] François » dans l'acte de [1809](/archives/registre-mariages-1809/))."
+  },
+  {
+   "type": "mariage",
+   "personne": "Denos Pierre",
+   "conjoint": "Viel [?] Françoise",
+   "date": "22 juin 1810",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Mariage de 1810 : registre non téléchargé. Jour mal lu."
+  },
+  {
+   "type": "mariage",
+   "personne": "de Broise Jean",
+   "conjoint": "Croyal Anne",
+   "date": "19 février 1811",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Guillen [?] Jean",
+   "conjoint": "Louin Perrinne",
+   "date": "25 thermidor an 12",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Garnier Michel",
+   "conjoint": "Gaudiche Jeanne",
+   "date": "9 mai 1812",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Mariage de 1812 : registre non téléchargé."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lucas Joseph",
+   "conjoint": "Voisin Jeanne Renée",
+   "date": "11 floréal an 12",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Lucas Mathurin",
+   "conjoint": "Tampion Perrinne",
+   "date": "10 messidor an 12",
+   "vue": "3",
+   "lecture": "haute",
+   "note": "Écrit « Templon »."
+  },
+  {
+   "type": "mariage",
+   "personne": "Le Prêtre Jacques",
+   "conjoint": "Bussard Julienne",
+   "date": "3 thermidor an 13",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Mariage de l'an XIII (registre non téléchargé)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Le Sage Julien",
+   "conjoint": "Métayer Jeanne",
+   "date": "25 brumaire an 14",
+   "vue": "3",
+   "lecture": "haute",
+   "note": "Le nom de la première femme de Julien Le Sage est Métayer (lu « Méteyé », « Méter », « Metteje » dans les actes)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Le Sage André",
+   "conjoint": "Tessier Françoise",
+   "date": "24 avril 1808",
+   "vue": "3",
+   "lecture": "haute",
+   "note": "Confirme le mois (avril) de l'acte de [1808](/archives/registre-mariages-1808/)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Le Sage Julien",
+   "conjoint": "Roulier Françoise",
+   "date": "7 juillet 1808",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Bonnemelard [?] Jean",
+   "conjoint": "Louin Renée Julienne",
+   "date": "12 juillet 1810",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Mariage de 1810 (registre non téléchargé)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lerasle [?] François",
+   "conjoint": "Desille Jeanne Marie",
+   "date": "15 septembre 1810",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Mariage de 1810 (registre non téléchargé)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Mallécot Jean François",
+   "conjoint": "Gaudon Perrine Jeanne",
+   "date": "11 pluviôse an 11",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Martin René",
+   "conjoint": "Roullaux [?] Jeanne Marie",
+   "date": "30 janvier 1809",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Confirme le 30 janvier."
+  },
+  {
+   "type": "mariage",
+   "personne": "Sourdain Jacques",
+   "conjoint": "Batais Marie",
+   "date": "27 pluviôse an 11",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Donne la date du mariage, illisible dans l'acte des [mariages de l'an XI](/archives/registre-mariages-1803/) (16 février 1803)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Turpin René",
+   "conjoint": "Desille Julienne",
+   "date": "20 octobre 1811",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Ysembart Pierre",
+   "conjoint": "Bruel Jeanne",
+   "date": "28 thermidor an 11",
+   "vue": "3",
+   "lecture": "haute",
+   "note": "Écrit « Brunel ». Total des mariages : 29."
+  },
+  {
+   "type": "naissance",
+   "personne": "Allain Jeanne",
+   "conjoint": "",
+   "date": "30 avril 1810",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bougard Pierre Jean",
+   "conjoint": "",
+   "date": "21 brumaire an 11",
+   "vue": "3",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron François Pierre",
+   "conjoint": "",
+   "date": "6 prairial an 11",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Béreux François Marie",
+   "conjoint": "",
+   "date": "15 nivôse an 12",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Écrit « Bereux »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bonjours Anne Françoise",
+   "conjoint": "",
+   "date": "23 germinal an 12",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Écrit « Bonjaux »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Brissier Jacques Georges Jean",
+   "conjoint": "",
+   "date": "24 floréal an 12",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bauthel Anne Jeanne",
+   "conjoint": "",
+   "date": "24 prairial an 12",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "L'acte est daté du 29-30 prairial."
+  },
+  {
+   "type": "naissance",
+   "personne": "Batais Jacques Jean",
+   "conjoint": "",
+   "date": "14 messidor an 12",
+   "vue": "3",
+   "lecture": "haute",
+   "note": "Fils du maire."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bonjours Pierre",
+   "conjoint": "",
+   "date": "29 fructidor an 13",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Registre de l'an XIII non téléchargé ; c'est le « Pierre Marie Bonjours (3 mois) » mort en l'an XIV."
+  },
+  {
+   "type": "naissance",
+   "personne": "Béreux Perrinne",
+   "conjoint": "",
+   "date": "15 janvier 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Amélie",
+   "conjoint": "",
+   "date": "16 mai 1806",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Brissier Georges",
+   "conjoint": "",
+   "date": "19 novembre 1806",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Donne le prénom et la date de l'acte de novembre 1806 (lu « Jacques Julien »)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bussard [Le Prêtre] Julienne",
+   "conjoint": "",
+   "date": "27 juillet 1807",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "C'est Julienne Le Prêtre, fille de Julienne Bussard : la table l'a classée sous le nom de sa mère."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bautel Pierre",
+   "conjoint": "",
+   "date": "30 octobre 1807",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bonjours Marie",
+   "conjoint": "",
+   "date": "27 février 1807",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Joseph",
+   "conjoint": "",
+   "date": "4 mai 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": "Jumeau."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Jean",
+   "conjoint": "",
+   "date": "4 mai 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": "Jumeau."
+  },
+  {
+   "type": "naissance",
+   "personne": "Béreux Julienne",
+   "conjoint": "",
+   "date": "10 septembre 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Batais Pierre François Marie",
+   "conjoint": "",
+   "date": "6 octobre 1809",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bautelle Jeanne Marie",
+   "conjoint": "",
+   "date": "16 novembre 1809",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "L'acte est du 6 novembre."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baluel Sainte Françoise",
+   "conjoint": "",
+   "date": "23 janvier 1811",
+   "vue": "4",
+   "lecture": "haute",
+   "note": "Donne le premier prénom, illisible dans l'acte : Sainte."
+  },
+  {
+   "type": "naissance",
+   "personne": "Batais Jacquine Marie Vincente",
+   "conjoint": "",
+   "date": "29 mai 1811",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Prénoms différents de la lecture de l'acte (« Jeanne Marie Perrine [?] ») : la table est sans doute juste."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bordais Perrinne Julienne",
+   "conjoint": "",
+   "date": "26 février 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Naissance de 1812 (registre non téléchargé) ; jumelle de Julienne Joséphine."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bordais Julienne Joséphine",
+   "conjoint": "",
+   "date": "26 février 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Banctel [?] Joseph Pierre Mathurin",
+   "conjoint": "",
+   "date": "12 mai 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Écrit « Bannetel »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chapon Françoise Julienne",
+   "conjoint": "",
+   "date": "7 pluviôse an 12",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Perrinne Mathurinne",
+   "conjoint": "",
+   "date": "6 mai 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Pierre",
+   "conjoint": "",
+   "date": "2 mai 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Michel Amand",
+   "conjoint": "",
+   "date": "29 février 1810",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "La table reprend la date impossible de l'acte (29 février 1810)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Amand Pierre Julien",
+   "conjoint": "",
+   "date": "25 août 1811",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Depaigne Joseph Joachim Marie",
+   "conjoint": "",
+   "date": "11 nivôse an 11",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Le second prénom, lu « Gervais [?] », est Joachim."
+  },
+  {
+   "type": "naissance",
+   "personne": "Drouet René",
+   "conjoint": "",
+   "date": "6 brumaire an 13",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise François",
+   "conjoint": "",
+   "date": "14 nivôse an 13",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Jacques Pierre",
+   "conjoint": "",
+   "date": "10 messidor an 13",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Jumeau de Jean François."
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Jean François",
+   "conjoint": "",
+   "date": "10 messidor an 13",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Jumeau."
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise René",
+   "conjoint": "",
+   "date": "29 mars 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Pierre",
+   "conjoint": "",
+   "date": "3 juillet 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Louis",
+   "conjoint": "",
+   "date": "7 juin 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise René Marie",
+   "conjoint": "",
+   "date": "18 février 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Jumeau de Jean Pierre ?"
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Jean Pierre",
+   "conjoint": "",
+   "date": "18 février 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Frin André René François",
+   "conjoint": "",
+   "date": "16 frimaire an 11",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Frin Colas Marie",
+   "conjoint": "",
+   "date": "20 frimaire an 14",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Pierre Gabriel",
+   "conjoint": "",
+   "date": "8 vendémiaire an 11",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Grivel Françoise Perrinne",
+   "conjoint": "",
+   "date": "30 pluviôse an 12",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gaudon [?] Perrinne Louise Marguerite",
+   "conjoint": "",
+   "date": "15 floréal an 13",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gilles Pierre Jean Marie",
+   "conjoint": "",
+   "date": "22 février 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guicheux Perrinne",
+   "conjoint": "",
+   "date": "27 décembre 1806",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Marguerite",
+   "conjoint": "",
+   "date": "29 juin 1807",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guérin Louis Jacques François",
+   "conjoint": "",
+   "date": "26 janvier 1808",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guilleux Pierre",
+   "conjoint": "",
+   "date": "25 juillet 1808",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "C'est un garçon, Pierre : l'acte de [1808](/archives/registre-naissances-1808/) (prénom déchiré) est à corriger. Guilleux ou Guicheux : voir 1810."
+  },
+  {
+   "type": "naissance",
+   "personne": "Guicheux Julienne Jeanne",
+   "conjoint": "",
+   "date": "27 mars 1810",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guérin Renée",
+   "conjoint": "",
+   "date": "28 mars 1810",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Marie Rose",
+   "conjoint": "",
+   "date": "14 juin 1810",
+   "vue": "4",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guérin Modeste Julienne Marie",
+   "conjoint": "",
+   "date": "20 janvier 1812",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Hairault Jeanne Renée Perrinne",
+   "conjoint": "",
+   "date": "22 avril 1811",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Hunault [?] Pierre René Marie",
+   "conjoint": "",
+   "date": "1er février 1812",
+   "vue": "5",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Jamme Julienne",
+   "conjoint": "",
+   "date": "18 ventôse an 11",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Jouin Marie",
+   "conjoint": "",
+   "date": "26 messidor an 11",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Joulant [?] André",
+   "conjoint": "",
+   "date": "7 ventôse an 13",
+   "vue": "5",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Pierre Marie",
+   "conjoint": "",
+   "date": "30 nivôse an 12",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre François Joseph",
+   "conjoint": "",
+   "date": "17 prairial an 13",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucas Perrinne",
+   "conjoint": "",
+   "date": "10 vendémiaire an 14",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": "L'acte se lit « dix brumaire » : vendémiaire (2 octobre 1805) ou brumaire (1er novembre) ?"
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Jacques",
+   "conjoint": "",
+   "date": "24 avril 1806",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Joseph",
+   "conjoint": "",
+   "date": "2 janvier 1807",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Perrinne",
+   "conjoint": "",
+   "date": "30 janvier 1807",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Julien",
+   "conjoint": "",
+   "date": "23 mai 1808",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucas Françoise Jeanne Marie",
+   "conjoint": "",
+   "date": "9 février 1809",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Françoise Andrée Perrinne",
+   "conjoint": "",
+   "date": "22 février 1809",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Augustin Marie",
+   "conjoint": "",
+   "date": "21 avril 1809",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": "L'acte est du 20 avril."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jean François Julien",
+   "conjoint": "",
+   "date": "9 septembre 1809",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Marguerite",
+   "conjoint": "",
+   "date": "28 janvier 1810",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Michel",
+   "conjoint": "",
+   "date": "2 mars 1810",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Julien",
+   "conjoint": "",
+   "date": "2 mars 1810",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jeanne Marie",
+   "conjoint": "",
+   "date": "25 février 1811",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucas Jeanne Marie",
+   "conjoint": "",
+   "date": "8 mai 1811",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Pierre Julien",
+   "conjoint": "",
+   "date": "7 octobre 1811",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Pierre Michel",
+   "conjoint": "",
+   "date": "29 janvier 1812",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jacques Pierre André",
+   "conjoint": "",
+   "date": "31 mars 1812",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jeanne Marie",
+   "conjoint": "",
+   "date": "1er messidor an 11",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Sainte Françoise",
+   "conjoint": "",
+   "date": "27 nivôse an 13",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mallécot François",
+   "conjoint": "",
+   "date": "26 thermidor an 13",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mallécot Marie",
+   "conjoint": "",
+   "date": "4 septembre 1806",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Perrinne",
+   "conjoint": "",
+   "date": "10 juillet 1808",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mauvais [?] Adélaïde Julienne Jeanne",
+   "conjoint": "",
+   "date": "14 juin 1809",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jeanne Marie Perrinne",
+   "conjoint": "",
+   "date": "14 décembre 1809",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin (fille, prénom non écrit)",
+   "conjoint": "",
+   "date": "12 novembre 1810",
+   "vue": "5",
+   "lecture": "haute",
+   "note": "La table note « acte informe » : l'acte de [1810](/archives/registre-naissances-1810/) ne donne pas de prénom."
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jean Pierre",
+   "conjoint": "",
+   "date": "4 avril 1811",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mauvais [?] Jeanne Marie Françoise",
+   "conjoint": "",
+   "date": "17 février 1811",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jean Marie Pierre",
+   "conjoint": "",
+   "date": "28 janvier 1812",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mauvais [?] François Pierre",
+   "conjoint": "",
+   "date": "12 mai 1812",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perel Jacques Pierre René",
+   "conjoint": "",
+   "date": "17 brumaire an 12",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perel François",
+   "conjoint": "",
+   "date": "12 mai 1806",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Pourcel Anne Marie",
+   "conjoint": "",
+   "date": "19 décembre 1807",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perel Pierre",
+   "conjoint": "",
+   "date": "29 septembre 1808",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Padagnié [?] Marguerite",
+   "conjoint": "",
+   "date": "11 mai 1809",
+   "vue": "5",
+   "lecture": "basse",
+   "note": "Écrit « Padaunier » : nom toujours incertain."
+  },
+  {
+   "type": "naissance",
+   "personne": "Padagnié [?] Toussaint Jean Baptiste",
+   "conjoint": "",
+   "date": "16 juin 1811",
+   "vue": "5",
+   "lecture": "basse",
+   "note": "Écrit « Pradenier » [?]."
+  },
+  {
+   "type": "naissance",
+   "personne": "Rosier [?] Jeanne Perrinne",
+   "conjoint": "",
+   "date": "21 février 1812",
+   "vue": "5",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Tortaux Julien",
+   "conjoint": "",
+   "date": "20 brumaire an 14",
+   "vue": "5",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Tortaux Marguerite",
+   "conjoint": "",
+   "date": "25 avril 1807",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Tortaux Perrinne",
+   "conjoint": "",
+   "date": "27 août 1808",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Tortaux Françoise",
+   "conjoint": "",
+   "date": "5 avril 1810",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Voisin Jean François",
+   "conjoint": "",
+   "date": "22 ventôse an 12",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Voisin Justine Perrinne",
+   "conjoint": "",
+   "date": "26 mars 1806",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Ysembart François",
+   "conjoint": "",
+   "date": "19 nivôse an 13",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Ysembart Renée Françoise",
+   "conjoint": "",
+   "date": "14 février 1806",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "L'acte se lit « douze février »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Ysembart Jeanne Marie",
+   "conjoint": "",
+   "date": "9 septembre 1807",
+   "vue": "6",
+   "lecture": "haute",
+   "note": "Total des naissances : 106 (signé Desille)."
+  },
+  {
+   "type": "décès",
+   "personne": "Allain Renée",
+   "conjoint": "",
+   "date": "25 avril 1808",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Ainaux [?] Pierre",
+   "conjoint": "",
+   "date": "11 janvier 1810",
+   "vue": "6",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bonnier Olivier",
+   "conjoint": "",
+   "date": "18 nivôse an 12",
+   "vue": "6",
+   "lecture": "haute",
+   "note": "Écrit « Bonnier » ; « Bonnie » dans les actes."
+  },
+  {
+   "type": "décès",
+   "personne": "Bougard Jeanne",
+   "conjoint": "",
+   "date": "4 pluviôse an 12",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bussard Jean",
+   "conjoint": "",
+   "date": "19 pluviôse an 12",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batais Olive [?]",
+   "conjoint": "",
+   "date": "15 pluviôse an 13",
+   "vue": "6",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bonjours Pierre",
+   "conjoint": "",
+   "date": "8 nivôse an 14",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bonjours Annette Françoise",
+   "conjoint": "",
+   "date": "6 mars 1806",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Botterel Jeanne",
+   "conjoint": "",
+   "date": "12 mars 1806",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Béreux Julien",
+   "conjoint": "",
+   "date": "24 mars 1807",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Baron Joseph",
+   "conjoint": "",
+   "date": "19 mai 1808",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Brissier Georges",
+   "conjoint": "",
+   "date": "29 novembre 1809",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Décès de 1809 : registre lu ([1809](/archives/registre-1809/))."
+  },
+  {
+   "type": "décès",
+   "personne": "Bordais Joseph",
+   "conjoint": "",
+   "date": "16 octobre 1811",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bordais Perrinne Julienne",
+   "conjoint": "",
+   "date": "6 mars 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batais Jacquine",
+   "conjoint": "",
+   "date": "18 mars 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Sans doute Jacquine Marie Vincente, née en mai 1811."
+  },
+  {
+   "type": "décès",
+   "personne": "Batais François",
+   "conjoint": "",
+   "date": "2 mai 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Banctel [?] Joseph Pierre Mathurin",
+   "conjoint": "",
+   "date": "15 mai 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Mort trois jours après sa naissance."
+  },
+  {
+   "type": "décès",
+   "personne": "Bouillaux [?] Jeanne Marie",
+   "conjoint": "",
+   "date": "1er novembre 1812",
+   "vue": "6",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Croyal Marie Françoise",
+   "conjoint": "",
+   "date": "24 vendémiaire an 11",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Lue « Marie François Zéral [?] » dans le registre des décès de l'[an XI](/archives/registre-1802/) : le nom est Croyal."
+  },
+  {
+   "type": "décès",
+   "personne": "Chapon Jean François Pierre",
+   "conjoint": "",
+   "date": "10 pluviôse an 11",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Chapon Pierre",
+   "conjoint": "",
+   "date": "10 ventôse an 11",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Colliot Rose",
+   "conjoint": "",
+   "date": "18 nivôse an 12",
+   "vue": "6",
+   "lecture": "basse",
+   "note": "Absente du registre de l'an XII tel qu'il est lu : date à vérifier."
+  },
+  {
+   "type": "décès",
+   "personne": "Cordelier Perrinne",
+   "conjoint": "",
+   "date": "15 janvier 1806",
+   "vue": "6",
+   "lecture": "haute",
+   "note": "« Perrine Cordelie » dans les décès de 1806."
+  },
+  {
+   "type": "décès",
+   "personne": "Chopin Amand",
+   "conjoint": "",
+   "date": "12 juin 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Dauleux Perrinne",
+   "conjoint": "",
+   "date": "8 vendémiaire an 11",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise François",
+   "conjoint": "",
+   "date": "29 germinal an 11",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Drouet René",
+   "conjoint": "",
+   "date": "14 brumaire an 13",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Né le 6 brumaire an XIII."
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise Françoise",
+   "conjoint": "",
+   "date": "4 pluviôse an 13",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise Pierre",
+   "conjoint": "",
+   "date": "24 mai 1806",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Dufils Julien",
+   "conjoint": "",
+   "date": "4 mars 1808",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Depatène [?] René Julien",
+   "conjoint": "",
+   "date": "28 mai 1810",
+   "vue": "6",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise Jean Pierre",
+   "conjoint": "",
+   "date": "28 juin 1812",
+   "vue": "6",
+   "lecture": "moyenne",
+   "note": "Né en février 1812."
+  },
+  {
+   "type": "décès",
+   "personne": "Frin André",
+   "conjoint": "",
+   "date": "6 germinal an 12",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Frin Colas",
+   "conjoint": "",
+   "date": "18 avril 1807",
+   "vue": "6",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Guéraud Marie",
+   "conjoint": "",
+   "date": "25 frimaire an 11",
+   "vue": "6",
+   "lecture": "basse",
+   "note": "Mois mal lu."
+  },
+  {
+   "type": "décès",
+   "personne": "Gaudiche Perrinne",
+   "conjoint": "",
+   "date": "5 nivôse an 12",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gaudon [?] Perrinne",
+   "conjoint": "",
+   "date": "7 vendémiaire an 14",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "C'est la « Perrine Guéries [?] » du registre des décès de l'[an XIV](/archives/registre-1806/) ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Guilleux Julienne Jeanne",
+   "conjoint": "",
+   "date": "7 mars 1812",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Sans doute Julienne Jeanne Guicheux, née en 1810."
+  },
+  {
+   "type": "décès",
+   "personne": "Guérin Julienne Modeste",
+   "conjoint": "",
+   "date": "22 septembre 1812",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Jamier Jeanne Marie",
+   "conjoint": "",
+   "date": "13 août 1807",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "La table écrit « id » (1812) mais l'acte est de 1807 ([décès de 1807](/archives/registre-1807/))."
+  },
+  {
+   "type": "décès",
+   "personne": "Louin François",
+   "conjoint": "",
+   "date": "27 germinal an 11",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Louvel Anne",
+   "conjoint": "",
+   "date": "7 fructidor an 11",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Louapre Joseph Marie",
+   "conjoint": "",
+   "date": "2 pluviôse an 12",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Le Baudrier Rosalie Jeanne Jacquette",
+   "conjoint": "",
+   "date": "12 pluviôse an 12",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Liet Jeanne",
+   "conjoint": "",
+   "date": "3 mai 1806",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage Perrinne",
+   "conjoint": "",
+   "date": "8 février 1807",
+   "vue": "7",
+   "lecture": "haute",
+   "note": "Confirme que l'enfant morte en février 1807 est Perrine (lue « Jeanne »), née le 29 janvier."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage René",
+   "conjoint": "",
+   "date": "12 novembre 1807",
+   "vue": "7",
+   "lecture": "haute",
+   "note": "Confirme qu'il s'agit de René Le Sage, père d'André et de Julien (lu « Renée » dans les décès de 1807)."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Prêtre Jacques",
+   "conjoint": "",
+   "date": "18 février 1808",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage Françoise",
+   "conjoint": "",
+   "date": "27 février 1809",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Sans doute Françoise Andrée Perrine, née le 21 février 1809."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Prêtre Augustin",
+   "conjoint": "",
+   "date": "28 avril 1809",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Né le 20 avril 1809."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage Marguerite",
+   "conjoint": "",
+   "date": "28 janvier 1810",
+   "vue": "7",
+   "lecture": "basse",
+   "note": "Même date que la naissance : erreur de la table ou décès le jour même ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage André",
+   "conjoint": "",
+   "date": "26 novembre 1812",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jeanne Marie",
+   "conjoint": "",
+   "date": "3 messidor an 11",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Mallécot François",
+   "conjoint": "",
+   "date": "26 thermidor an 13",
+   "vue": "7",
+   "lecture": "basse",
+   "note": "Même date que sa naissance dans la table."
+  },
+  {
+   "type": "décès",
+   "personne": "Moulin Jean",
+   "conjoint": "",
+   "date": "21 avril 1806",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Métayer Jeanne",
+   "conjoint": "",
+   "date": "15 juillet 1807",
+   "vue": "7",
+   "lecture": "haute",
+   "note": "Première femme de Julien Le Sage."
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Sainte",
+   "conjoint": "",
+   "date": "16 février 1809",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Sans doute Sainte Françoise, née en l'an XIII."
+  },
+  {
+   "type": "décès",
+   "personne": "Michelais François",
+   "conjoint": "",
+   "date": "9 octobre 1810",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin (fille, prénom non écrit)",
+   "conjoint": "",
+   "date": "12 novembre 1810",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Morte le jour de sa naissance ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Maudière [?] Jeanne",
+   "conjoint": "",
+   "date": "15 mars 1811",
+   "vue": "7",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Mauvais [?] Jeanne Marie Françoise",
+   "conjoint": "",
+   "date": "11 juin 1811",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Née le 17 février 1811."
+  },
+  {
+   "type": "décès",
+   "personne": "Muril [?] Julienne",
+   "conjoint": "",
+   "date": "6 mai 1812",
+   "vue": "7",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Pirot Marie",
+   "conjoint": "",
+   "date": "12 fructidor an 11",
+   "vue": "7",
+   "lecture": "haute",
+   "note": "Lue « Marie Piros [?] » dans les décès de l'[an XI](/archives/registre-1802/) et « Marie Brutz [?] » (mère de Julienne Desille) dans les [mariages de 1811](/archives/registre-mariages-1811/) : le nom est Pirot."
+  },
+  {
+   "type": "décès",
+   "personne": "Perrin Marguerite",
+   "conjoint": "",
+   "date": "13 frimaire an 12",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Passais [?] Marie",
+   "conjoint": "",
+   "date": "13 brumaire an 12",
+   "vue": "7",
+   "lecture": "basse",
+   "note": "La veille du mariage Drouet-Passais ? À vérifier."
+  },
+  {
+   "type": "décès",
+   "personne": "Pourcel Jacques",
+   "conjoint": "",
+   "date": "7 janvier 1810",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Rosier [?] Perrinne",
+   "conjoint": "",
+   "date": "4 novembre 1811",
+   "vue": "7",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Thébault Joseph",
+   "conjoint": "",
+   "date": "9 brumaire an 14",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Thébault Cœurdor",
+   "conjoint": "",
+   "date": "20 juin 1806",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Tortaux Françoise",
+   "conjoint": "",
+   "date": "12 septembre 1806",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Tortaux Marguerite",
+   "conjoint": "",
+   "date": "16 juin 1807",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Turpin Guillaume",
+   "conjoint": "",
+   "date": "14 juin 1810",
+   "vue": "7",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Tortaux François",
+   "conjoint": "",
+   "date": "5 avril 1810",
+   "vue": "7",
+   "lecture": "basse",
+   "note": "Même date que la naissance de Françoise Tortaux : erreur de la table ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Turpin Jean",
+   "conjoint": "",
+   "date": "3 juillet 1810",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Tortaux (enfant)",
+   "conjoint": "",
+   "date": "29 septembre 1811",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Ysembart Françoise",
+   "conjoint": "",
+   "date": "17 nivôse an 13",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Ysembart Renée",
+   "conjoint": "",
+   "date": "13 février 1806",
+   "vue": "7",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Ysembart Pierre",
+   "conjoint": "",
+   "date": "14 octobre 1810",
+   "vue": "7",
+   "lecture": "moyenne",
+   "note": "Total des décès : 78. Certification du greffier (L. Antignac [?], Vitré, 1818 ?) : 29 mariages, 106 naissances, 78 décès, total 213 actes."
+  }
+ ]
+}

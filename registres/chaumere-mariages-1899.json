@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/159",
+ "annee": 1899,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1899",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1899-01-01",
+   "type": "note",
+   "personne": "Première page du registre des mariages de 1899 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "p. le président du tribunal (signature illisible)",
+   "texte": "Le présent registre contenant deux feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de mariages qui auront lieu dans la commune, pendant l'année mil huit cent quatre-vingt-dix-neuf. A Vitré, le trente et un décembre mil huit cent quatre-vingt-dix-huit.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de deux feuillets. Maire : Jean Marie Renault.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1899-07-31",
+   "type": "mariage (état civil)",
+   "personne": "Lucien Eugène Marie Maurice [Morice ?], domestique, 32 ans, et Philomène Marie Herpin, tailleuse, 23 ans",
+   "famille": "Époux : fils majeur de feu Eugène Marie Maurice (décédé à Janzé le 6 mai 1885) et de feue Marie Joséphine [?] (décédée à Janzé le 22 mai 1896). Épouse : fille majeure de Pierre Herpin et de feue Louise Marie Rose, demeurant à Nouvillon [?], présent et consentant",
+   "lieu": "maison commune de Chaumeré ; l'époux demeure à la Saudraie en Piré, né à Janzé le 15 juillet 1867 ; l'épouse demeure à la Bellière en cette commune, née à Amanlis le 25 juin 1876",
+   "presents": "témoins : François Edelin, charron, 32 ans, au Bourg ; Jean Baptiste Taillebois, maréchal, 43 [?] ans, au Bourg ; Olivier Poulain, cultivateur, 70 ans, au Bourg ; [Guillo ?], commissionnaire au bourg de Piré, 34 ans",
+   "signatures": "Guillo [?] ; Henri [?] ; Edelin ; Taillebois ; Poulain ; Morice ; Lucien ; Herpin ; le maire Renault (le père et la mère de l'époux ne savent pas signer ; les quatre témoins savent signer)",
+   "texte": "L'an mil huit cent quatre-vingt-dix-neuf le trente et un juillet à cinq heures du soir devant nous Jean Marie Renault, maire, officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, sont comparus publiquement en notre maison commune 1° Maurice Lucien Eugène Marie, domestique, âgé de trente-deux ans, demeurant à la Saudraie en Piré, né à Janzé le quinze juillet mil huit cent soixante-sept, ainsi qu'il résulte de son acte de naissance légalisé et ci-annexé, fils majeur de Maurice Eugène Marie, décédé à Janzé le six mai mil huit cent quatre-vingt-cinq, et de Marie Joséphine [?], décédée à Janzé le vingt-deux mai mil huit cent quatre-vingt-seize, ainsi que le constatent leurs actes de décès légalisés et ci-annexés ; 2° Herpin Philomène Marie, tailleuse, âgée de vingt-trois ans, demeurant à la Bellière en cette commune, née à Amanlis le vingt-cinq juin mil huit cent soixante-seize, fille majeure de Pierre Herpin et de feue Louise Marie Rose, demeurant à Nouvillon, tous deux présents et consentants [sic], lesquels nous ont requis de procéder à la célébration du mariage projeté entre eux et dont les publications ont été faites, la première à midi seize juillet mil huit cent quatre-vingt-dix-neuf et la seconde à midi le vingt-trois de ce mois devant la principale porte de notre maison commune et que pareilles publications aux mêmes jours et heures ont été faites à Piré, ainsi que constate le certificat dûment légalisé qui restera ci-annexé. Nous avons en conformité de l'art. 10 de la loi du 10 juillet 1850 interpellé la future épouse ainsi que les personnes présentes qui autorisent le mariage sur l'existence du contrat, on nous a répondu qu'il n'y en avait pas. Aucune opposition ne nous ayant été signifiée, après avoir donné lecture du chapitre VI titre V du Code civil intitulé des droits et devoirs respectifs des époux, avons demandé au futur époux et à la future épouse s'ils veulent se prendre pour mari et pour femme, chacun d'eux nous ayant répondu séparément et affirmativement, déclarons au nom de la loi que Maurice Lucien Eugène Marie et Herpin Philomène Marie sont unis par le mariage, de quoi nous avons dressé acte en présence de 1° Edelin François, charron, âgé de trente-deux ans, demeurant au Bourg, 2° Taillebois Jean Baptiste, maréchal, âgé de [quarante-trois ?] ans, demeurant au Bourg, 3° Poulain Olivier, cultivateur, demeurant au Bourg, âgé de soixante-dix ans, 4° [Guillo ?], commissionnaire au Bourg de Piré, âgé de trente-quatre ans [...]",
+   "confiance": "moyenne",
+   "notes": "L'acte commence au bas de l'image 2 (page de gauche) et finit en haut de la page de droite. Le nom de l'époux est écrit « Maurice » dans le texte et « Morice » dans la signature : à relire. Les âges de Taillebois (« trente-trois » ? : il a 42 ans en 1898) et du 4ᵉ témoin sont difficiles à lire. **Les trois témoins du bourg reviennent**, comme en [1896](/archives/registre-mariages-1896/), [1897](/archives/registre-mariages-1897/) et [1898](/archives/registre-mariages-1898/).",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "D",
+   "n": "3",
+   "date": "1899-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des mariages de 1899 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire Renault ; cachet de la mairie",
+   "texte": "Le présent registre contenant un acte a été clos et arrêté par nous soussigné le trente et un décembre mil huit cent quatre-vingt-dix-neuf. [Table] n° d'ordre 1, n° de l'acte 1 : Maurice Lucien Eugène Marie et Herpin Philomène Marie, 31 juillet. La présente table certifiée conforme au registre le trente et un décembre mil huit cent quatre-vingt-dix-neuf.",
+   "confiance": "haute",
+   "notes": "Un seul mariage à Chaumeré en 1899.",
+   "marge": ""
+  }
+ ]
+}

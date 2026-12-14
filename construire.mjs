@@ -16,6 +16,7 @@ import { pageIntrouvable } from './modeles/introuvable.mjs';
 import { pageGuide } from './modeles/guide.mjs';
 import { pageFamilles } from './modeles/familles.mjs';
 import { COMMUNES } from './communes.mjs';
+import { indexRecherche } from './recherche.mjs';
 import { pageListeArchives, pageRegistre, imagesActe } from './modeles/archives.mjs';
 import { GUIDE } from './guide.mjs';
 import { ecrireReferencement } from './referencement.mjs';
@@ -185,6 +186,12 @@ const TYPES = {
   deces: { colonnes: ['n', 'nom', 'prenoms', 'date', 'vue', 'note'], vides: ['note'], champs: ['premiereVue'] },
   couples: { colonnes: ['n', 'epoux', 'prenoms_epoux', 'epouse', 'prenoms_epouse', 'date', 'vue', 'note'], vides: ['note'], champs: ['premiereVue'] },
   recensement: { colonnes: ['n', 'quartier', 'hameau', 'maison', 'menage', 'nom', 'prenoms', 'age', 'profession', 'situation', 'vue'], vides: ['quartier', 'maison', 'prenoms', 'age', 'profession', 'situation'] },
+  // Registre paroissial de l'A3PC : les actes sont dans un fichier .json (source unique), les images restent aux Archives (lien Thot).
+  paroissial: { json: true, vides: [], champs: ['observations'] },
+  // Document en tableau (tables decennales, recensements, matrices...) : lignes dans le .json, colonnes decrites dans le .mjs.
+  // Texte transcrit page par page (memoire) : sections et pages dans le .json.
+  texte: { json: true, vides: [], champs: ['observations'] },
+  tableau: { json: true, vides: [], champs: ['observations', 'colonnes'] },
   soldats: { colonnes: ['matricule', 'vue', 'nom', 'prenoms', 'naissance', 'commune_naissance', 'commune_residence', 'profession', 'deces'], vides: ['matricule', 'prenoms', 'deces'], champs: ['fiches'] },
 };
 const registres = [];
@@ -192,19 +199,32 @@ for (const fichier of (await readdir('registres')).filter((f) => f.endsWith('.mj
   const r = (await import(pathToFileURL(`registres/${fichier}`).href)).default;
   const type = TYPES[r.type];
   if (!type) erreurs.push(`${fichier} : « type » doit être ${Object.keys(TYPES).join(' ou ')}.`);
-  for (const champ of [...(type?.champs ?? []), 'resume', 'slug', 'commune', 'annee', 'nbImages', 'cote', 'archives', 'lien', 'titre', 'seo.titre', 'seo.description', 'intro', 'analyse']) {
+  for (const champ of [...(type?.champs ?? []), 'resume', 'slug', 'commune', 'annee', 'cote', 'archives', 'lien', 'titre', 'seo.titre', 'seo.description', 'intro', ...(type?.json ? [] : ['nbImages', 'analyse'])]) {
     if (valeurA(r, champ) === undefined) erreurs.push(`${fichier} : le champ « ${champ} » manque.`);
   }
   arreterSiErreurs('Le site n’a PAS été construit :');
-  const [entete, ...lignes] = (await readFile(`registres/${r.slug}.tsv`, 'utf8')).trim().split(/\r?\n/).map((l) => l.split('\t'));
-  if (entete.join() !== type.colonnes.join()) erreurs.push(`registres/${r.slug}.tsv : les colonnes attendues sont ${type.colonnes.join(', ')}.`);
-  const actes = lignes.map((l) => Object.fromEntries(entete.map((c, i) => [c, l[i] ?? ''])));
-  for (const a of actes) {
-    for (const c of type.colonnes.filter((x) => !type.vides.includes(x))) if (!a[c]) erreurs.push(`registres/${r.slug}.tsv : ligne ${actes.indexOf(a) + 2}, « ${c} » est vide.`);
-    if (a.image && imagesActe(a).some((n) => !(n >= 1 && n <= r.nbImages))) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, image « ${a.image} » hors du registre.`);
-  }
-  for (const f of ['partage.jpg', ...Array.from({ length: r.nbImages }, (_, i) => `image-${String(i + 1).padStart(2, '0')}.webp`)]) {
-    if (!(await existe(`images/${r.slug}/${f}`))) erreurs.push(`${r.slug} : l'image images/${r.slug}/${f} est introuvable.`);
+  let actes = [];
+  if (type.json) {
+    // Registre paroissial : les actes viennent du fichier .json de meme nom ; la cote doit etre celle du fichier.
+    const brut = JSON.parse(await readFile(`registres/${r.slug}.json`, 'utf8'));
+    actes = brut.actes ?? brut.lignes ?? [];
+    if (brut.sections) r.sections = brut.sections;
+    if (brut.cote !== r.cote) erreurs.push(`registres/${r.slug}.json : la cote « ${brut.cote} » diffère de celle de ${fichier} (« ${r.cote} »).`);
+    r.images = brut.images;
+    r.pages = brut.pages;
+    r.periode ??= brut.periode;
+    if (r.illustration && !(await existe(`images/chaumere/${r.illustration.src}`))) erreurs.push(`${r.slug} : l'image images/chaumere/${r.illustration.src} est introuvable.`);
+  } else {
+    const [entete, ...lignes] = (await readFile(`registres/${r.slug}.tsv`, 'utf8')).trim().split(/\r?\n/).map((l) => l.split('\t'));
+    if (entete.join() !== type.colonnes.join()) erreurs.push(`registres/${r.slug}.tsv : les colonnes attendues sont ${type.colonnes.join(', ')}.`);
+    actes = lignes.map((l) => Object.fromEntries(entete.map((c, i) => [c, l[i] ?? ''])));
+    for (const a of actes) {
+      for (const c of type.colonnes.filter((x) => !type.vides.includes(x))) if (!a[c]) erreurs.push(`registres/${r.slug}.tsv : ligne ${actes.indexOf(a) + 2}, « ${c} » est vide.`);
+      if (a.image && imagesActe(a).some((n) => !(n >= 1 && n <= r.nbImages))) erreurs.push(`registres/${r.slug}.tsv : acte ${a.n}, image « ${a.image} » hors du registre.`);
+    }
+    for (const f of ['partage.jpg', ...Array.from({ length: r.nbImages }, (_, i) => `image-${String(i + 1).padStart(2, '0')}.webp`)]) {
+      if (!(await existe(`images/${r.slug}/${f}`))) erreurs.push(`${r.slug} : l'image images/${r.slug}/${f} est introuvable.`);
+    }
   }
   if (!COMMUNES[r.commune]) erreurs.push(`${fichier} : la commune « ${r.commune} » n’a pas de présentation dans communes.mjs.`);
   r.presentation = COMMUNES[r.commune];
@@ -238,7 +258,7 @@ const PAGES = [
   ...villages.map((v) => ({ chemin: `${v.slug}/`, rendu: (o, d) => pageVillage(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/village.mjs', v.fichier, `images/${v.slug}`], images: imagesVillage(v) })),
   ...villages.filter((v) => v.familles).map((v) => ({ chemin: `${v.slug}/familles/`, rendu: (o, d) => pageFamilles(v, o, d), sources: [...SOURCES_COMMUNES, 'modeles/familles.mjs', v.fichier], images: [] })),
   { chemin: 'archives/', rendu: (o, d) => pageListeArchives(registres, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'registres'], images: [] },
-  ...registres.map((r) => ({ chemin: `archives/${r.slug}/`, rendu: (o, d) => pageRegistre(r, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'communes.mjs', r.fichier, `registres/${r.slug}.tsv`, `images/${r.slug}`], images: [`images/${r.slug}/partage.jpg`] })),
+  ...registres.map((r) => ({ chemin: `archives/${r.slug}/`, rendu: (o, d) => pageRegistre(r, villages, o, d), sources: [...SOURCES_COMMUNES, 'modeles/archives.mjs', 'communes.mjs', r.fichier, r.type === 'paroissial' ? `registres/${r.slug}.json` : `registres/${r.slug}.tsv`, ...(r.type === 'paroissial' ? [] : [`images/${r.slug}`])], images: r.type === 'paroissial' ? [] : [`images/${r.slug}/partage.jpg`] })),
 ];
 for (const pg of PAGES) pg.dateMaj = dateSources(pg.sources);
 const dossierPage = (lang, chemin) => join(SORTIE, LANGUES[lang].prefixe, chemin);
@@ -247,6 +267,8 @@ await rm(SORTIE, { recursive: true, force: true });
 await mkdir(SORTIE, { recursive: true });
 await cp('public', SORTIE, { recursive: true });
 await cp('images', `${SORTIE}/images`, { recursive: true });
+await mkdir(`${SORTIE}/archives`, { recursive: true });
+await writeFile(`${SORTIE}/archives/recherche-actes.json`, JSON.stringify(indexRecherche(registres)));
 for (const lang of CODES_LANGUES) {
   const o = outils(lang);
   for (const pg of PAGES) {

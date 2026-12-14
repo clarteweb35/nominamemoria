@@ -1,0 +1,655 @@
+{
+ "cote": "cote en attente",
+ "lignes": [
+  {
+   "page": "Première",
+   "nom": "de La Mettrie (Mlle)",
+   "libelle": "dix livres",
+   "livres": 10,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": "Écrit « Mlle di La Mettrie » : l’initiale de « de » est à confirmer."
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour un valet, deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour une servante, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "servante",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "et pour un petit valet, dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Le Recteur (Monsieur)",
+   "libelle": "pour son frère et deux serviteurs, quatre livres dix sols",
+   "livres": 4,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": "Lecture corrigée en novembre 2026 par une relectrice locale : « Monsieur le Recteur », pas « Le Redeau » ; il paye pour son frère et deux serviteurs."
+  },
+  {
+   "page": "Première",
+   "nom": "Beaugendre Jan",
+   "libelle": "deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Maigret François",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Gaudé [?] Jan",
+   "libelle": "deux livres dix sols",
+   "livres": 2,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour sa sœur, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "autre",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Thébault Pierre",
+   "libelle": "sept livres dix sols",
+   "livres": 7,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": "Nommé en tête du rôle comme « égailleur et notable »."
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour un valet, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Redun Julien",
+   "libelle": "six livres dix sols",
+   "livres": 6,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": "Désigné plus loin comme collecteur des impositions."
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour un valet, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "et pour une servante, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "servante",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Perreu Nicolas",
+   "libelle": "cinq livres",
+   "livres": 5,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "",
+   "libelle": "pour un valet, deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Première",
+   "nom": "Lucas Henry",
+   "libelle": "deux livres dix sols",
+   "livres": 2,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Allain",
+   "libelle": "six livres dix sols",
+   "livres": 6,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": "Un seul nom écrit : nom de famille ou prénom ? À confirmer."
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour une servante, deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "servante",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gouverneur Pierre",
+   "libelle": "quatre livres dix sols",
+   "livres": 4,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": "Écrit « Gouverneu » : lire Gouverneur (correction de novembre 2026)."
+  },
+  {
+   "page": "Seconde",
+   "nom": "Rousigné Mathurin",
+   "libelle": "quatre livres dix sols",
+   "livres": 4,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour un valet, vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Peltier Perrinne",
+   "libelle": "quatre livres",
+   "livres": 4,
+   "sols": 0,
+   "role": "",
+   "lecture": "basse",
+   "note": "Nom de famille incertain."
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour une mineure, vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "autre",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Chesnard Elisabeth",
+   "libelle": "dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Rivet Pierre",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Bussart Guillaume",
+   "libelle": "trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Coulon André",
+   "libelle": "dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Morzelle André",
+   "libelle": "cinq livres dix sols",
+   "livres": 5,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": "Nommé en tête du rôle comme « égailleur et notable », avec Pierre Thébault."
+  },
+  {
+   "page": "Seconde",
+   "nom": "Mauxion François",
+   "libelle": "trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Frereu Julien",
+   "libelle": "trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Poupin René",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gingon Pierre",
+   "libelle": "deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Le Sage René",
+   "libelle": "sept livres",
+   "livres": 7,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour un valet, deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Prodhomme Jacquette",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gendron André",
+   "libelle": "sept livres",
+   "livres": 7,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour un valet et une servante, trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "valet et servante",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gislaye [?] Pierre",
+   "libelle": "trente-cinq sols",
+   "livres": 1,
+   "sols": 15,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Brisier Gilles",
+   "libelle": "deux livres dix sols",
+   "livres": 2,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Desilles Jan",
+   "libelle": "cinq livres dix sols",
+   "livres": 5,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Allaire André",
+   "libelle": "deux livres dix sols",
+   "livres": 2,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Denis Georges",
+   "libelle": "trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour une servante, trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "servante",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Geffray Julien",
+   "libelle": "trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Marchand Christophe",
+   "libelle": "quatre livres dix sols",
+   "livres": 4,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Noël Jan",
+   "libelle": "quatre livres",
+   "livres": 4,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Marcigay René",
+   "libelle": "sept livres dix sols",
+   "livres": 7,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": "Écrit « Marciguy » ou « Marcigay » : probablement Marcignay, nom connu dans les registres."
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "pour sa sœur, trois livres",
+   "livres": 3,
+   "sols": 0,
+   "role": "autre",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "",
+   "libelle": "et pour un valet, deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "valet",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Cherdon [Cheredon] Joseph",
+   "libelle": "deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Davy Olive",
+   "libelle": "trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Bourgine Nicolas",
+   "libelle": "cinq livres",
+   "livres": 5,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Raufflet Gilles",
+   "libelle": "trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Masson Marc",
+   "libelle": "vingt-cinq sols",
+   "livres": 1,
+   "sols": 5,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Rouault Julien",
+   "libelle": "dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Le Gouasble André",
+   "libelle": "vingt-cinq sols",
+   "livres": 1,
+   "sols": 5,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Le Clerc René",
+   "libelle": "dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gastinel [?] Janne",
+   "libelle": "dix sols",
+   "livres": 0,
+   "sols": 10,
+   "role": "",
+   "lecture": "basse",
+   "note": "Nom de famille incertain."
+  },
+  {
+   "page": "Seconde",
+   "nom": "Bussart Jan",
+   "libelle": "trente sols",
+   "livres": 1,
+   "sols": 10,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Bouthemy Étienne",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Paillart [Paillard] Perrinne",
+   "libelle": "deux livres",
+   "livres": 2,
+   "sols": 0,
+   "role": "",
+   "lecture": "basse",
+   "note": "Nom de famille incertain."
+  },
+  {
+   "page": "Seconde",
+   "nom": "Robert Perrinne",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Gaulard Louis",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "page": "Seconde",
+   "nom": "Allaire Pierre",
+   "libelle": "vingt sols",
+   "livres": 1,
+   "sols": 0,
+   "role": "",
+   "lecture": "haute",
+   "note": ""
+  }
+ ]
+}

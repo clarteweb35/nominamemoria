@@ -1,0 +1,1310 @@
+{
+ "cote": "10 NUM 35074/604",
+ "lignes": [
+  {
+   "type": "naissance",
+   "personne": "Aubre Jean",
+   "conjoint": "",
+   "date": "18 janvier 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Aubre Jeanne",
+   "conjoint": "",
+   "date": "[?] ventôse an 3",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Jour illisible."
+  },
+  {
+   "type": "naissance",
+   "personne": "Aubre Jeanne",
+   "conjoint": "",
+   "date": "4 floréal an 6",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Audiger François",
+   "conjoint": "",
+   "date": "21 prairial an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Arrouelle Perrine",
+   "conjoint": "",
+   "date": "13 janvier 1793",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Année peu lisible (1793 ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Barron Pierre",
+   "conjoint": "",
+   "date": "25 pluviôse an [?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Année illisible sur la page de titre."
+  },
+  {
+   "type": "naissance",
+   "personne": "Brissier Françoise",
+   "conjoint": "",
+   "date": "1 floréal an [?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Année illisible sur la page de titre."
+  },
+  {
+   "type": "naissance",
+   "personne": "Brunel Jeanne",
+   "conjoint": "",
+   "date": "6 floréal an [?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Année illisible sur la page de titre."
+  },
+  {
+   "type": "naissance",
+   "personne": "Boue Jeanne",
+   "conjoint": "",
+   "date": "[?] prairial an [?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Fin de la page de titre, bord abîmé : jour et année illisibles."
+  },
+  {
+   "type": "naissance",
+   "personne": "Boue Jeanne",
+   "conjoint": "",
+   "date": "[?] messidor an [?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Fin de la page de titre, bord abîmé : jour et année illisibles."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Sainte",
+   "conjoint": "",
+   "date": "9 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Barbolin Jacquette",
+   "conjoint": "",
+   "date": "16 ventôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bauthel Perrine",
+   "conjoint": "",
+   "date": "27 ventôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Brunel Joseph",
+   "conjoint": "",
+   "date": "11 prairial an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Brissier Marie",
+   "conjoint": "",
+   "date": "18 messidor an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Batoir Jacquette",
+   "conjoint": "",
+   "date": "11 frimaire an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Boue Jeanne",
+   "conjoint": "",
+   "date": "20 frimaire an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Jacques",
+   "conjoint": "",
+   "date": "24 floréal an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Berneur Gilles",
+   "conjoint": "",
+   "date": "6 prairial an 6",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bauthel Jean",
+   "conjoint": "",
+   "date": "17 vendémiaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Brunel Augustin",
+   "conjoint": "",
+   "date": "27 nivôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Berneur Marie",
+   "conjoint": "",
+   "date": "9 germinal an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Jacques",
+   "conjoint": "",
+   "date": "30 prairial an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Boue Marguerite",
+   "conjoint": "",
+   "date": "30 prairial an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bougard Perrine",
+   "conjoint": "",
+   "date": "20 messidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Batoir Françoise",
+   "conjoint": "",
+   "date": "28 vendémiaire an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bricier Françoise",
+   "conjoint": "",
+   "date": "2 germinal an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bauthel Gillette",
+   "conjoint": "",
+   "date": "3 frimaire an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bougard Jeanne",
+   "conjoint": "",
+   "date": "8 prairial an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Berneur Julien",
+   "conjoint": "",
+   "date": "20 messidor an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Brunel François",
+   "conjoint": "",
+   "date": "2 ventôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Jour à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Julien",
+   "conjoint": "",
+   "date": "1 frimaire an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Boitiau Renée",
+   "conjoint": "",
+   "date": "18 messidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bauthel [...]",
+   "conjoint": "",
+   "date": "6 thermidor an 10",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Prénom coupé par la déchirure du bas de page."
+  },
+  {
+   "type": "naissance",
+   "personne": "[Bal… ?] [...]",
+   "conjoint": "",
+   "date": "17 thermidor [an 10 ?]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Bas de page déchiré : ligne en partie perdue."
+  },
+  {
+   "type": "naissance",
+   "personne": "[Col… ?] [...]",
+   "conjoint": "",
+   "date": "[illisible]",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Bas de page déchiré : ligne en partie perdue."
+  },
+  {
+   "type": "naissance",
+   "personne": "Coquelin Angélique",
+   "conjoint": "",
+   "date": "6 frimaire an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Coquelin Joséphine",
+   "conjoint": "",
+   "date": "29 messidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Coquelin Julien",
+   "conjoint": "",
+   "date": "2 thermidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "De Broise Jeanne",
+   "conjoint": "",
+   "date": "21 janvier 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Susanne",
+   "conjoint": "",
+   "date": "8 septembre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Derouenne Julien",
+   "conjoint": "",
+   "date": "16 germinal an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Anne",
+   "conjoint": "",
+   "date": "28 prairial an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "De Broise François",
+   "conjoint": "",
+   "date": "27 thermidor an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Dauleux Pierre",
+   "conjoint": "",
+   "date": "25 frimaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "De Rouenne François",
+   "conjoint": "",
+   "date": "22 germinal an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Dauleux Renée",
+   "conjoint": "",
+   "date": "12 frimaire an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Angélique",
+   "conjoint": "",
+   "date": "23 ventôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Frin Perrine",
+   "conjoint": "",
+   "date": "22 nivôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Frin Jean",
+   "conjoint": "",
+   "date": "6 pluviôse an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guieux Julienne",
+   "conjoint": "",
+   "date": "27 août 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Guianne",
+   "conjoint": "",
+   "date": "16 ventôse an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guibourg Jeanne",
+   "conjoint": "",
+   "date": "23 nivôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guieux Julienne",
+   "conjoint": "",
+   "date": "9 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Jeanne",
+   "conjoint": "",
+   "date": "28 thermidor an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Guibourg Pierre",
+   "conjoint": "",
+   "date": "3 ventôse an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Jeanne",
+   "conjoint": "",
+   "date": "17 nivôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Hauvij Pierre",
+   "conjoint": "",
+   "date": "24 octobre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Hauvij Marie",
+   "conjoint": "",
+   "date": "21 frimaire an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Herraud Guianne",
+   "conjoint": "",
+   "date": "6 pluviôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Janine Rosse",
+   "conjoint": "",
+   "date": "8 ventôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jacquette",
+   "conjoint": "",
+   "date": "6 juillet 1793",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Année écrite 1790 ou 1793 : à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jacques",
+   "conjoint": "",
+   "date": "10 messidor an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jeanne",
+   "conjoint": "",
+   "date": "1 ventôse an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jeanne",
+   "conjoint": "",
+   "date": "24 fructidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Louis",
+   "conjoint": "",
+   "date": "6 novembre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Moulin Joseph",
+   "conjoint": "",
+   "date": "1 mars 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jean",
+   "conjoint": "",
+   "date": "9 novembre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Mahe Henriette",
+   "conjoint": "",
+   "date": "9 décembre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Pierre",
+   "conjoint": "",
+   "date": "13 nivôse an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Julienne",
+   "conjoint": "",
+   "date": "12 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Pierre",
+   "conjoint": "",
+   "date": "12 ventôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Moulin Perrine",
+   "conjoint": "",
+   "date": "8 germinal an 6",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Marie",
+   "conjoint": "",
+   "date": "12 nivôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Pierre",
+   "conjoint": "",
+   "date": "22 ventôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jeanne",
+   "conjoint": "",
+   "date": "30 messidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Augustinette",
+   "conjoint": "",
+   "date": "6 nivôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Jeanne",
+   "conjoint": "",
+   "date": "29 nivôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perreux Jeanne",
+   "conjoint": "",
+   "date": "27 nivôse an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perreux Louis",
+   "conjoint": "",
+   "date": "25 floréal an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Perreux Pierre",
+   "conjoint": "",
+   "date": "1 messidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Racinain Jean",
+   "conjoint": "",
+   "date": "13 ventôse an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Dernière naissance de la table."
+  },
+  {
+   "type": "mariage",
+   "personne": "Audiger Pierre",
+   "conjoint": "Le Breton Susanne",
+   "date": "10 frimaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Baron Jacques",
+   "conjoint": "Jeuveline [?] Marie",
+   "date": "6 avril 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Bagori Pierre",
+   "conjoint": "Veillian Jeanne",
+   "date": "2 juin an 8",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Mois écrit « juin » ? (prairial an 8 ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Barbie Louis",
+   "conjoint": "Busard Jeanne",
+   "date": "10 juin an 8",
+   "vue": "604",
+   "lecture": "basse",
+   "note": "Mois écrit « juin » ? (prairial an 8 ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Brissier George",
+   "conjoint": "Belin Perrine",
+   "date": "9 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Bauthel Mathurin",
+   "conjoint": "Rossant Perrine",
+   "date": "29 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Bignion Pierre",
+   "conjoint": "Batair Olive",
+   "date": "3 frimaire an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Batoir Ypollite",
+   "conjoint": "Le Sage Perrine",
+   "date": "15 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Boulet Charles",
+   "conjoint": "Malleou Marie",
+   "date": "20 frimaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Bordaige Jean",
+   "conjoint": "Chopin Françoise",
+   "date": "29 prairial an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Coquelin Julien",
+   "conjoint": "Audiger Renée",
+   "date": "19 messidor an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Chapon Pierre",
+   "conjoint": "Viel Jeanne",
+   "date": "30 messidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Gendron Guianne",
+   "conjoint": "Belin Perrine",
+   "date": "24 floréal an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Gendron Julien",
+   "conjoint": "Herraud Marguerite",
+   "date": "23 nivôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Guerin Louis",
+   "conjoint": "Beaugendre Marie",
+   "date": "30 prairial an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Gille Jean",
+   "conjoint": "Chopin Perrine",
+   "date": "12 ventôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Jamme Jean",
+   "conjoint": "Touchet Rosse",
+   "date": "30 ventôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Mahe Renne",
+   "conjoint": "Guibourg Jeanne",
+   "date": "7 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Marchand Jacques",
+   "conjoint": "Colliot Françoise",
+   "date": "10 floréal an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Patie Martin",
+   "conjoint": "Bouthemie Jeanne",
+   "date": "9 germinal an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Perrux François",
+   "conjoint": "Hamoud Louise",
+   "date": "30 thermidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Perch Jacques",
+   "conjoint": "Batoir Renée",
+   "date": "2 fructidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Rossain Pierre",
+   "conjoint": "Bussard Jeanne",
+   "date": "18 floréal an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Dernier mariage de la table."
+  },
+  {
+   "type": "décès",
+   "personne": "Audiger Marie",
+   "conjoint": "",
+   "date": "2 ventôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bulau Jean",
+   "conjoint": "",
+   "date": "20 septembre 1792",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Brissier Jean",
+   "conjoint": "",
+   "date": "2 ventôse an 2",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Année à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Bernai Julien",
+   "conjoint": "",
+   "date": "24 prairial an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Belin Gui",
+   "conjoint": "",
+   "date": "12 thermidor an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Briantain Guianne",
+   "conjoint": "",
+   "date": "7 frimaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bougard Perrine",
+   "conjoint": "",
+   "date": "20 nivôse an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batoux Gabrielle",
+   "conjoint": "",
+   "date": "10 fructidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Baron François",
+   "conjoint": "",
+   "date": "2 prairial an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batoir Jacques",
+   "conjoint": "",
+   "date": "2 ventôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bussard Luc",
+   "conjoint": "",
+   "date": "2 prairial an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batoir Jacquette",
+   "conjoint": "",
+   "date": "16 fructidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Batoir Pierre",
+   "conjoint": "",
+   "date": "29 fructidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Crosson Françoise",
+   "conjoint": "",
+   "date": "15 février 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Colliot Joseph",
+   "conjoint": "",
+   "date": "9 ventôse an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Coquelin Pierre",
+   "conjoint": "",
+   "date": "8 vendémiaire an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Coulon Joseph",
+   "conjoint": "",
+   "date": "29 messidor an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Denis Perrine",
+   "conjoint": "",
+   "date": "16 thermidor an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "De Broise Jeanne",
+   "conjoint": "",
+   "date": "12 fructidor an 6",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "De Rouenne Renée",
+   "conjoint": "",
+   "date": "24 prairial an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Dufil Julien",
+   "conjoint": "",
+   "date": "7 fructidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Frin Jean",
+   "conjoint": "",
+   "date": "8 thermidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Guieux Jeanne",
+   "conjoint": "",
+   "date": "14 pluviôse an 3",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gendron Jacquette",
+   "conjoint": "",
+   "date": "10 nivôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gautier Jacquette",
+   "conjoint": "",
+   "date": "16 vendémiaire an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Guedon Renée",
+   "conjoint": "",
+   "date": "24 brumaire an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hunaud Jean",
+   "conjoint": "",
+   "date": "20 septembre 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hunaud Julien",
+   "conjoint": "",
+   "date": "3 floréal an 6",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hauvij Julien",
+   "conjoint": "",
+   "date": "12 brumaire an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Jardin Louise",
+   "conjoint": "",
+   "date": "7 pluviôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Lucas Jean",
+   "conjoint": "",
+   "date": "16 thermidor an 8",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Lucas Pierre",
+   "conjoint": "",
+   "date": "26 thermidor an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jacquine",
+   "conjoint": "",
+   "date": "23 ventôse an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Louis",
+   "conjoint": "",
+   "date": "22 messidor an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Marie Joseph",
+   "conjoint": "",
+   "date": "20 frimaire an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Moinne Jeanne",
+   "conjoint": "",
+   "date": "27 nivôse an 4",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jeanne",
+   "conjoint": "",
+   "date": "12 fructidor an 9",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jeanne",
+   "conjoint": "",
+   "date": "29 pluviôse an 10",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Ouvrij Marguerite",
+   "conjoint": "",
+   "date": "10 thermidor an 7",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Richard François",
+   "conjoint": "",
+   "date": "6 août 1793",
+   "vue": "604",
+   "lecture": "moyenne",
+   "note": "Dernier décès de la table."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "cote": "10 NUM 35074/161",
+ "annee": 1901,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1901",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1901-01-01",
+   "type": "note",
+   "personne": "Première page du registre des mariages de 1901 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "p. le président du tribunal (signature illisible)",
+   "texte": "Le présent registre contenant deux feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de mariages qui auront lieu dans la commune, pendant l'année mil neuf cent un. A Vitré, le trente et un décembre mil neuf cent.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de deux feuillets, resté vide : aucun mariage à Chaumeré en 1901.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1901-12-31",
+   "type": "note",
+   "personne": "Page vide : aucun mariage en 1901",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "paraphe du président du tribunal (en bas de page)",
+   "texte": "[Page de gauche entièrement vide.] Coté et paraphé par premier et dernier feuillet, lesdits jour et an que devant. [Paraphe]",
+   "confiance": "haute",
+   "notes": "Aucun acte, ni clôture ni table. La page de droite de cette image est la page de titre du registre de 1902 (document suivant, 10 NUM 35074/162).",
+   "marge": ""
+  }
+ ]
+}

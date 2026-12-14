@@ -1,0 +1,42 @@
+{
+ "cote": "10 NUM 35074/162",
+ "annee": 1902,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1902",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1902-01-01",
+   "type": "note",
+   "personne": "Première page du registre des mariages de 1902 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "le président du tribunal (signature : G. Portier [?])",
+   "texte": "Le présent registre contenant deux feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de mariages qui auront lieu dans la commune, pendant l'année mil neuf cent deux. A Vitré, le trente et un décembre mil neuf cent un.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de deux feuillets, resté vide : aucun mariage à Chaumeré en 1902.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1902-12-31",
+   "type": "note",
+   "personne": "Page vide : aucun mariage en 1902",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "paraphe du président du tribunal (en bas de page)",
+   "texte": "[Page de gauche entièrement vide.] Coté et paraphé par premier et dernier feuillet, lesdits jour et an que devant. [Paraphé : G. Portier [?]]",
+   "confiance": "haute",
+   "notes": "Aucun acte, ni clôture ni table. La page de droite de cette image est la page de titre du registre de 1903 et le début du premier acte de 1903 (document suivant, 10 NUM 35074/163).",
+   "marge": ""
+  }
+ ]
+}

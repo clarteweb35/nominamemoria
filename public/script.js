@@ -38,6 +38,62 @@
     });
   }
 
+  // Recherche d'un nom dans toutes les archives (page /archives/) : l'index n'est telecharge qu'au premier clic dans le champ.
+  var rg = document.querySelector('[data-recherche-globale]');
+  if (rg) {
+    rg.hidden = false;
+    var rgTexte = rg.querySelector('[data-rg-texte]'), rgEtat = rg.querySelector('[data-rg-etat]'), rgListe = rg.querySelector('[data-rg-liste]'), rgPlus = rg.querySelector('[data-rg-plus]');
+    var rgIndex = null, rgChargement = null, rgTrouves = [], rgAffiches = 0, RG_PAGE = 30;
+    rgPlus.textContent = rg.dataset.plus;
+    // Forme simplifiee : sans accents ni majuscules, y = i, ph = f, lettres doublees reduites (Maugere, Mauger, Maugère = meme forme).
+    var norme = function (s) { return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/y/g, 'i').replace(/ph/g, 'f').replace(/[^a-z0-9]+/g, ' ').replace(/(.)\1+/g, '$1').trim(); };
+    var rgCharger = function () {
+      if (rgChargement) return rgChargement;
+      rgEtat.textContent = rg.dataset.chargement;
+      rgChargement = fetch(rg.dataset.index).then(function (r) { return r.json(); }).then(function (j) {
+        j.e.forEach(function (e) { e.h = norme(e[3] + ' ' + e[4] + ' ' + e[2]); e.c = e.h.replace(/ /g, ''); e.n = norme(e[3]).replace(/ /g, ''); });
+        rgIndex = j; rgEtat.textContent = ''; return j;
+      }).catch(function () { rgChargement = null; rgEtat.textContent = '…'; });
+      return rgChargement;
+    };
+    var rgLigne = function (e) {
+      var d = rgIndex.docs[e[5]], li = document.createElement('li');
+      var haut = document.createElement('strong'); haut.textContent = e[3]; li.appendChild(haut);
+      var det = document.createElement('div'); det.lang = 'fr'; det.textContent = e[2] + ' · ' + d[0] + (e[4] ? ' · ' + (e[4].length > 200 ? e[4].slice(0, 200) + '…' : e[4]) : ''); li.appendChild(det);
+      var a = document.createElement('a'); a.href = rg.dataset.base + d[1] + e[6]; a.textContent = rg.dataset.lire; li.appendChild(a);
+      return li;
+    };
+    var rgMontrer = function () {
+      var fin = Math.min(rgTrouves.length, rgAffiches + RG_PAGE);
+      for (var i = rgAffiches; i < fin; i++) rgListe.appendChild(rgLigne(rgTrouves[i]));
+      rgAffiches = fin; rgPlus.hidden = rgAffiches >= rgTrouves.length;
+    };
+    var rgChercher = function () {
+      rgListe.textContent = ''; rgAffiches = 0; rgTrouves = []; rgPlus.hidden = true;
+      var mots = norme(rgTexte.value).split(' ').filter(Boolean);
+      var utiles = mots.filter(function (m) { return ['le', 'la', 'les', 'de', 'du', 'des', 'et', 'en', 'au', 'aux', 'd', 'l', 'a'].indexOf(m) < 0; });
+      if (utiles.length) mots = utiles;
+      if (!mots.length) { rgEtat.textContent = ''; return; }
+      var exact = [], autres = [];
+      rgIndex.e.forEach(function (e) {
+        var dansNom = true;
+        for (var k = 0; k < mots.length; k++) {
+          if (e.h.indexOf(mots[k]) < 0 && e.c.indexOf(mots[k]) < 0) return;
+          if (e.n.indexOf(mots[k]) < 0) dansNom = false;
+        }
+        (dansNom ? exact : autres).push(e);
+      });
+      var tri = function (x, y) { return (x[1] || 0) - (y[1] || 0); };
+      rgTrouves = exact.sort(tri).concat(autres.sort(tri));
+      rgEtat.textContent = rgTrouves.length ? rgTrouves.length + ' ' + rg.dataset.resultats : rg.dataset.aucun;
+      rgMontrer();
+    };
+    var rgDelai = null;
+    rgTexte.addEventListener('focus', rgCharger);
+    rgTexte.addEventListener('input', function () { clearTimeout(rgDelai); rgDelai = setTimeout(function () { if (rgIndex) rgChercher(); else rgCharger().then(function () { if (rgIndex) rgChercher(); }); }, 200); });
+    rgPlus.addEventListener('click', rgMontrer);
+  }
+
   // Barre du haut opaque des que l'on fait defiler la page.
   var barre = document.getElementById('barre');
   // Sur une page sans grande photo d'en-tete (mentions legales), la barre est toujours opaque.

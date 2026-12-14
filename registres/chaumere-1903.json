@@ -1,0 +1,42 @@
+{
+ "cote": "10 NUM 35074/379",
+ "annee": 1903,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1903",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1903-06-21",
+   "type": "décès (état civil)",
+   "personne": "Sainte Jacquine Allain, 73 ans",
+   "famille": "fille de Jean Allain et de Marie Perrine [?]",
+   "lieu": "la Lande, chez Amand Allain, son neveu, commune de Chaumeré (décédée le 19 juin 1903 à quatre heures du matin) ; née à Chaumeré le 20 janvier 1830",
+   "presents": "déclarants : Joseph Angibault, 45 ans, demeurant à la Lande, et François Edelin, charron, 36 ans, demeurant au bourg, tous deux de cette commune, non parents",
+   "signatures": "Edelin ; Angibault ; le maire (Renault)",
+   "texte": "L'an mil neuf cent trois le vingt un juin à midi, heure légale, devant nous Jean Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, est comparu Angibault Joseph âgé de quarante cinq ans demeurant à la Lande en cette commune, 2° Edelin François charron âgé de trente six ans demeurant au bourg, tous deux de cette commune, tous deux non parents, lesquels nous ont déclaré que le dix-neuf juin à quatre heures du matin Allain Sainte Jacquine âgée de soixante treize ans, née à Chaumeré le vingt janvier mil huit cent trente, fille de Allain Jean et de Marie Perrine, est décédée chez Allain Amand, son neveu, à la Lande en cette commune, ainsi que nous nous en sommes assuré [...]",
+   "confiance": "moyenne",
+   "notes": "Seul acte du registre de 1903. L'acte commence en bas de l'image 1 et finit en haut de l'image 2. Au recensement de [1901](/archives/recensement-1901/), Sainte Allain, 70 ans, vit seule à la Salmonerie (maison 11) ; Amand Allain (36 ans) est cultivateur à la Lande : elle était donc partie vivre chez son neveu.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1903-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des décès de 1903 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire (Renault)",
+   "texte": "Le présent registre contenant un acte a été clos et arrêté par nous le trente et un décembre mil neuf cent trois. [Table (page de droite)] n° 1 : Allain Sainte Jacquine, 19 juin. Le présente table certifiée conforme au présent registre, le trente et un décembre mil neuf cent trois.",
+   "confiance": "haute",
+   "notes": "Un seul décès à Chaumeré en 1903.",
+   "marge": ""
+  }
+ ]
+}

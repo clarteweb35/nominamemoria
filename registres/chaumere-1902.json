@@ -1,0 +1,42 @@
+{
+ "cote": "10 NUM 35074/378",
+ "annee": 1902,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1902",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1902-04-16",
+   "type": "décès (état civil)",
+   "personne": "Jean Louis Montgermont, cultivateur [?], 74 ans",
+   "famille": "fils de René Montgermont et de [Randel ?] Marguerite, tous deux décédés à Janzé ; époux de Marie Rose Garnier",
+   "lieu": "le Vaubrault, commune de Chaumeré (décédé le 15 avril 1902 à huit heures du matin) ; né à [Chantepie ?] le 29 juillet 1827",
+   "presents": "déclarants : Emmanuel Bouvet, 39 ans, demeurant au Vaubrault, et François Edelin, charron, 35 ans, demeurant au bourg, tous deux de cette commune, non parents",
+   "signatures": "Bouvet ; Edelin ; le maire (Renault)",
+   "texte": "L'an mil neuf cent deux le seize avril à midi, heure légale, devant nous Jean Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, sont comparus 1° Bouvet Emmanuel âgé de trente neuf ans demeurant au Vaubrault, 2° Edelin François charron âgé de trente cinq ans demeurant au bourg, tous deux de cette commune, tous deux non parents, lesquels nous ont déclaré que le quinze avril à huit heures du matin Montgermont Jean Louis âgé de soixante quatorze ans né à [Chantepie ?] le vingt neuf juillet mil huit cent vingt sept fils de René Montgermont et de [Randel ?] Marguerite tous deux décédés à Janzé, époux de Marie Rose Garnier est décédé aux Vaubrault en cette commune ainsi que nous nous en sommes assuré [...]",
+   "confiance": "moyenne",
+   "notes": "Seul acte du registre de 1902. L'acte commence en bas de l'image 1 et finit en haut de l'image 2. Au recensement de [1901](/archives/recensement-1901/), Jean Louis Mongermont (72 ans) est chef de ménage au Vaubrault, avec sa femme « Florentine Garnier » (64 ans), son fils François et ses enfants Marie Rose et Aristide : le prénom de l'épouse diffère (Marie Rose ou Florentine ?). Ses fils se retrouvent au Vaubrault en 1906 et 1911. Né vers 1827 : 74 ans, le recensement de [1901](/archives/recensement-1901/) donne 72.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1902-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des décès de 1902 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire (Renault) ; cachet de la mairie",
+   "texte": "Le présent registre contenant un acte a été clos et arrêté par nous le trente et un décembre mil neuf cent deux. [Table (page de droite)] Nom et prénoms des décédés : Montgermont Jean Louis, 15 avril. Le présent table certifié conforme au présent registre, le trente et un décembre mil neuf cent deux.",
+   "confiance": "haute",
+   "notes": "Un seul décès à Chaumeré en 1902. La table annuelle des décès est sur la page de droite de l'image 2.",
+   "marge": ""
+  }
+ ]
+}

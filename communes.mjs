@@ -2,6 +2,10 @@
 // La cle est le champ « commune » des fichiers de registres/. Sources : Wikipedia (pages des communes, lues le 10/12/2026)
 // et a3pc.fr pour le pays de Vitre.
 export const COMMUNES = {
+  'Chaumeré': {
+    fr: '<strong>Où est-ce ?</strong> Chaumeré est un village de Bretagne, commune associée à Domagné, à l’est du département d’Ille-et-Vilaine, dans le pays de Vitré. C’est le village pilote de Nomina Memoria et le village de l’A3PC.',
+    en: '<strong>Where is it?</strong> Chaumeré is a village in Brittany, western France, an associated commune of Domagné in the east of the Ille-et-Vilaine department, in the Pays de Vitré. It is the pilot village of Nomina Memoria and home of the A3PC association.',
+  },
   'Grand-Fougeray': {
     fr: '<strong>Où est-ce ?</strong> Grand-Fougeray, souvent appelé simplement « Fougeray » (à ne pas confondre avec la ville de Fougères), est une commune de Bretagne, entre Rennes et Nantes. Elle se trouve tout au sud du département d’Ille-et-Vilaine, à la limite de la Loire-Atlantique.',
     en: '<strong>Where is it?</strong> Grand-Fougeray, often called simply “Fougeray” (not to be confused with the town of Fougères), is a small town in Brittany, western France, between Rennes and Nantes. It lies at the southern edge of the Ille-et-Vilaine department, on the border with Loire-Atlantique.',

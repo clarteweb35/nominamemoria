@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/132",
+ "annee": 1906,
+ "pages": "2 à 2 (lecture en cours)",
+ "images": 1,
+ "totalImages": 1,
+ "periode": "1906",
+ "actes": [
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "1",
+   "date": "1906-08-28",
+   "type": "décès (état civil)",
+   "personne": "Jean Alexandre Julien (enfant de 11 mois)",
+   "famille": "fils de Jean François [Julien] et de Héry [?] Morchié [?] ; né à Chaumeré le 15 août 1905",
+   "lieu": "la Haute Pelterie [?], Chaumeré",
+   "presents": "déclarants : [deux hommes, dont le début n'est pas sur cette image] ; « Métayer, Caillebais » signent avec le maire",
+   "signatures": "Caillebaïs ; Métayer [?] ; Renault, maire",
+   "texte": "[...] commune non parents, lesquels nous ont déclaré que le [vingt-]huit août, à deux heures du soir, Jean Alexandre Julien, âgé de onze mois, né à Chaumeré le quinze août mil neuf cent cinq, fils de Jean François et de Héry [?] Morchié [?], est décédé chez ses parents à la Haute Pelterie [?] en Chaumeré, ainsi que nous nous en sommes assuré. Les déclarants ont signé avec nous le présent acte après qu'il leur en a été donné lecture. [Signé :] Métayer ; Caillebaïs ; le Maire, Renault.",
+   "confiance": "basse",
+   "notes": "Image 2, page de gauche, haut. Le début de l'acte (heure, noms et âges des déclarants) est sur la page précédente, qui n'a pas été téléchargée (l'image 1 manque). La table de fin de registre donne la date du 28 août. Noms de la mère et du lieu à vérifier.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1906-05-23",
+   "type": "décès (état civil)",
+   "personne": "Constant Julien Jean Martin (67 ans)",
+   "famille": "fils de Pierre Martin et de Modeste Michelais, tous deux décédés à Chaumeré ; époux de Rosalie Camus [?] ; né à Saint-Aubin-du-Pavail le 4 septembre 1838",
+   "lieu": "la Vauranière [?], Chaumeré",
+   "presents": "déclarants : Louis Constant, cultivateur de 41 ans, demeurant au Pastis [?] ; François Edelin, charron de 39 ans, demeurant au bourg (non parents du défunt)",
+   "signatures": "Edelin ; Caillebaïs [?] ; Renault, maire",
+   "texte": "N° 1. L'an mil neuf cent six, le vingt-trois mai, à midi [?], devant nous Jean-Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département [d'Ille-et-Vilaine], est comparu Louis Constant, cultivateur âgé de quarante et un ans, demeurant au Pastis [?] en cette commune, et François Edelin, charron âgé de trente-neuf ans, demeurant au bourg de cette commune, tous deux non parents, lesquels nous ont déclaré que le vingt-deux mai, à six heures du soir, Martin Constant Julien Jean, âgé de soixante-sept ans, né à Saint-Aubin-du-Pavail le quatre septembre mil huit cent trente-huit, fils de Martin Pierre et de Michelais Modeste, tous deux décédés à Chaumeré, époux de Rosalie Camus [?], est décédé à la Vauranière [?] en cette commune, ainsi que nous nous en sommes assuré. Les déclarants ont signé avec nous le présent acte après qu'il leur en a été donné lecture. [Signé :] Edelin ; Caillebaïs ; le Maire, Renault.",
+   "confiance": "moyenne",
+   "notes": "Image 2, page de gauche, milieu. Marge : « N° 1 Martin Constant Julien Jean décédé le 22 mai 1906 ». Le défunt est inscrit « Martin » dans la table (« Martin Constant Julien Jean »). Premier registre de la série en cahier imprimé relié, avec une marge pour la table. L'ordre des actes sur la page est étrange (l'acte d'août est au-dessus de l'acte de mai) : le registre est ouvert sur une page qui reprend la fin de l'acte précédent.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "3",
+   "date": "1906-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des décès de 1906 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "Renault, maire",
+   "texte": "Le présent registre, deux actes, a été clos et arrêté par nous le trente et un décembre mil neuf cent six. Le maire, Renault. — TABLE (Nos et prénoms des décédés) : n° 1, acte 2 : Jean Alexandre Julien, 28 août ; n° 2, acte 1 : Martin Constant Julien Jean, 22 mai. La présente table certifiée conforme au présent registre le trente et un décembre mil neuf cent six. Le maire, Renault.",
+   "confiance": "moyenne",
+   "notes": "Image 2, bas de la page de gauche et page de droite (cachet bleu de la mairie). Le registre de 1906 ne compte que 2 actes de décès.",
+   "marge": ""
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/164",
+ "annee": 1904,
+ "pages": "1 à 3",
+ "images": 3,
+ "totalImages": 3,
+ "periode": "1904",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1904-01-01",
+   "type": "note",
+   "personne": "Première page du registre des mariages de 1904 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "le président du tribunal (signature illisible)",
+   "texte": "Le présent registre contenant deux feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de mariages qui auront lieu dans la commune, pendant l'année mil neuf cent quatre. A Vitré, le trente et un décembre mil neuf cent trois.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de deux feuillets, resté vide.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "D",
+   "n": "2",
+   "date": "1904-12-31",
+   "type": "note",
+   "personne": "Déclaration du maire : aucun acte de mariage en 1904",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire Renault ; cachet de la mairie",
+   "texte": "Le présent registre ne contenant aucun acte de mariage pour l'année mil neuf cent quatre. Le maire, Renault.",
+   "confiance": "haute",
+   "notes": "Le maire écrit lui-même qu'il n'y a aucun mariage en 1904 : c'est la première fois que cette formule est lue (les registres vides de 1900 à 1902 ne portent que le paraphé du président). La page de gauche de cette image est vide.",
+   "marge": ""
+  },
+  {
+   "vue": "3",
+   "page": "G",
+   "n": "3",
+   "date": "1904-12-31",
+   "type": "note",
+   "personne": "Page vide (paraphe du président du tribunal)",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "paraphe du président du tribunal",
+   "texte": "[Page vide.] Coté et paraphé par premier et dernier feuillet, lesdits jour et an que devant. [Paraphe]",
+   "confiance": "haute",
+   "notes": "La page de droite de cette image est la page de titre du registre de 1905 (document suivant, 10 NUM 35074/165).",
+   "marge": ""
+  }
+ ]
+}

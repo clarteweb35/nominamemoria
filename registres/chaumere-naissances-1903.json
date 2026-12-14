@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/584",
+ "annee": 1903,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1903",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1903-01-01",
+   "type": "note",
+   "personne": "Première page du registre des naissances de 1903 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "le président du tribunal de première instance de Vitré",
+   "texte": "Le présent registre contenant quatre feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de naissances qui auront lieu dans la commune, pendant l'année mil neuf cent trois. A Vitré, le trente et un décembre mil neuf cent deux.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de quatre feuillets, comme celui de 1902. Le maire-officier d'état civil est Jean Marie Renault.",
+   "marge": ""
+  },
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "2",
+   "date": "1903-04-27",
+   "type": "naissance (état civil)",
+   "personne": "Adélaïde Victoire [?] Marsolier (fille)",
+   "famille": "fille de François Marsolier, cultivateur, 32 ans, et de Sainte Banethel, 31 ans, cultivatrice",
+   "lieu": "la Claie, maison du père, commune de Chaumeré ; née le 27 avril 1903 à une heure du matin",
+   "presents": "présents : Jean Baptiste Taillebois, maréchal, 47 ans, et François Edelin, charron, 36 ans, tous deux demeurant au bourg, non parents",
+   "signatures": "Edelin ; Taillebois ; Marsolier ; le maire (Renault)",
+   "texte": "L'an mil neuf cent trois le vingt sept avril à une heure [du soir ?], heure légale, devant nous Jean Marie Renault, maire et officier de l'état civil de la commune de Chaumeré, canton de Châteaubourg, arrondissement de Vitré, département d'Ille-et-Vilaine, est comparu Marsolier François âgé de trente deux ans, cultivateur à la Claie en cette commune, lequel nous a présenté un enfant du sexe féminin née le vingt sept avril à une heure du matin dans sa maison de lui déclarant et de Sainte Banethel son épouse âgée de trente un ans cultivatrice demeurant avec lui en sondit domicile, auquel enfant que nous avons reconnu vivant il a donné les prénoms Adélaïde Victoire [?], les dites déclarations et présentations ont été faites en présence de Taillebois Jean Baptiste maréchal âgé de quarante sept ans, et Edelin François charron âgé de trente six ans, tous deux demeurant au bourg de cette commune, tous deux non parents, après lecture faite l'acte a été signé par nous le déclarant et les témoins.",
+   "confiance": "moyenne",
+   "notes": "Seul acte de naissance de l'année. L'acte commence au bas de l'image 1 et finit en haut de l'image 2. Prénom : « Adélaïde Victor[ine ?] » (la table écrit « Victor »). Mention marginale postérieure : mariée à [Drouyer ?] Victor Joseph Marie le 7 novembre 1928 à la mairie de Chaumeré (le maire signe Diot) ; décédée le 18 janvier 1973 à La Guerche-de-Bretagne. Parents reconnus par les recensements : François Marsolier (35 ans en 1906) et Sainte Banethel, à la Claie, avec leur fille Adélaïde (3 ans en 1906, 8 ans en 1911).",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "3",
+   "date": "1903-12-31",
+   "type": "note",
+   "personne": "Clôture du registre des naissances de 1903 et table",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "le maire (Renault) ; cachet de la mairie",
+   "texte": "Le présent registre contenant un acte de naissance a été clos et arrêté par nous le trente et un décembre mil neuf cent trois. [Table, page de droite] Marsolier Adélaïde Victor[ine ?], 27 avril. La présente table certifiée conforme au registre le trente et un décembre mil neuf cent trois.",
+   "confiance": "haute",
+   "notes": "Une seule naissance à Chaumeré en 1903 : c'est le plus bas niveau de la série lue (5 naissances en [1902](/archives/registre-naissances-1902/)). Les mentions marginales de l'acte de 1903 ont été ajoutées en 1928 et en 1973.",
+   "marge": ""
+  }
+ ]
+}

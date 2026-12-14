@@ -1,0 +1,58 @@
+{
+ "cote": "10 NUM 35074/142",
+ "annee": 1796,
+ "pages": "1 à 1 (lecture en cours)",
+ "images": 1,
+ "totalImages": 1,
+ "periode": "1796",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "G",
+   "n": "1",
+   "date": "1796-09-16",
+   "type": "note",
+   "personne": "Fin d'un acte précédent (naissance au village de La Blair)",
+   "famille": "",
+   "lieu": "",
+   "presents": "",
+   "signatures": "Desille [?], agent municipal",
+   "texte": "[...] leurs père et mère, les témoins ne savent signer. Né au village de La Blair le même jour [que ..]. Et ont les dits témoins signé [?]. [Signé :] Desille.",
+   "confiance": "moyenne",
+   "notes": "Image 1, page de gauche, haut : fin d'un acte de naissance dont le début est sur l'image précédente (non numérisée dans ce lot).",
+   "marge": ""
+  },
+  {
+   "vue": "1",
+   "page": "G",
+   "n": "2",
+   "date": "1796-09-16",
+   "type": "décès (état civil)",
+   "personne": "Jacquine Martin",
+   "famille": "fille de René Martin et de Marie Audiget",
+   "lieu": "commune de Chaumeré",
+   "presents": "déclarant : René Martin, père, du village de La Blair ; présents André Lucas et Jean Ruxineur [?] (qui ne signe pas)",
+   "signatures": "Desille ; Chazedan [?]",
+   "texte": "Le trente fructidor l'an quatre de la République française une et indivisible se présente à moi soussigné René Martin, demeurant au village de La Blair, commune de Chaumeré, qui nous a déclaré que Jacquine Martin sa fille est décédée au village de La Claye, en la présence d'André Lucas et Jean Ruxineur [?], qui ne signe, fille de lui et de Marie Audiget ses père et mère, au registre le même jour et an que dessus. [Signé :] Desille, Chazedan [?].",
+   "confiance": "basse",
+   "notes": "Image 1. 30 fructidor an IV = 16 septembre 1796. Premier acte de décès déclaré à l'officier public Desille (même famille que le maire de 1792, /126).",
+   "marge": ""
+  },
+  {
+   "vue": "1",
+   "page": "G",
+   "n": "3",
+   "date": "1796-08-31",
+   "type": "décès (état civil)",
+   "personne": "Jeanne Françoise Brunier [?]",
+   "famille": "fille de [Jean] Delacroix [?] et de Rose Le Baudrier ; âgée de [..] ; inhumée le lendemain",
+   "lieu": "commune de Chaumeré",
+   "presents": "déclarant : Jean Delavoix [?], laboureur au Champ Gautier ; témoins : Jean Desnos et Jean Moulin, du bourg",
+   "signatures": "",
+   "texte": "Aujourd'hui quatorze fructidor [an quatre ?] de la République française, devant [Nicolas ?] Sauvage, municipal de la commune de Chaumeré, canton de Domagné, a comparu le citoyen Jean Delavoix [?], laboureur demeurant au Champ Gautier, dite commune, lequel nous a, en présence des citoyens Jean Desnos et Jean Moulin, demeurant dans ledit bourg aussi de cette commune, déclaré que la citoyenne Jeanne Françoise Brunier [?], fille de Jean Delacroix et de Rose Le Baudrier ses père et mère, était décédée la veille [?] et inhumée le lendemain, âgée de [..] ans, au bourg des Champs Gautier. À la maison commune, soussigné après lecture faite, ledit déclarant a dit ne savoir faire tout seul [?].",
+   "confiance": "basse",
+   "notes": "Image 1. 14 fructidor = 31 août 1796 : les mots sont à peine lisibles (années, âge, noms). Les deux premiers actes sont de la fin de l'an IV, bien avant la date « 1797-1798 » portée au tableau de suivi : à vérifier. Page de droite : blanche.",
+   "marge": ""
+  }
+ ]
+}

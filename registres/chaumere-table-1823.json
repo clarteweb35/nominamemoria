@@ -1,0 +1,1427 @@
+{
+ "cote": "10 NUM 35074/214",
+ "lignes": [
+  {
+   "type": "naissance",
+   "personne": "Audiget Anne Augustine",
+   "conjoint": "",
+   "date": "21 janvier 1826",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Allain Renée",
+   "conjoint": "",
+   "date": "2 mai 1826",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Jour peu lisible."
+  },
+  {
+   "type": "naissance",
+   "personne": "Audiget Jean Marie François",
+   "conjoint": "",
+   "date": "28 mars 1827",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Dernier chiffre de l'année effacé."
+  },
+  {
+   "type": "naissance",
+   "personne": "Allain Sainte Jacquine",
+   "conjoint": "",
+   "date": "21 janvier 1830",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Marie Rose",
+   "conjoint": "",
+   "date": "19 septembre 1824",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bougard François",
+   "conjoint": "",
+   "date": "28 avril 1824",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Année écrite « id »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Perrine Françoise",
+   "conjoint": "",
+   "date": "15 avril 1831",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Jacques René Jean",
+   "conjoint": "",
+   "date": "14 juin 1831",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Colliot Joséphine Pauline Julie",
+   "conjoint": "",
+   "date": "septembre 1824",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Jour effacé."
+  },
+  {
+   "type": "naissance",
+   "personne": "Colinet Mathurin Pierre René",
+   "conjoint": "",
+   "date": "février 1826",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Jour effacé."
+  },
+  {
+   "type": "naissance",
+   "personne": "Colinet Perrine",
+   "conjoint": "",
+   "date": "27 avril 1827",
+   "vue": "1",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Colinet Marie Rose",
+   "conjoint": "",
+   "date": "24 octobre 1828",
+   "vue": "1",
+   "lecture": "basse",
+   "note": "Mois peu lisible."
+  },
+  {
+   "type": "naissance",
+   "personne": "Colliot Joséphine Louise Véronique",
+   "conjoint": "",
+   "date": "14 juin 1829",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Colinet Philomène Perrine Renée",
+   "conjoint": "",
+   "date": "16 mars 1830",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Colinet René Pierre François",
+   "conjoint": "",
+   "date": "11 juin 1831",
+   "vue": "1",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Colombel Pierre Augustin",
+   "conjoint": "",
+   "date": "9 novembre 1831",
+   "vue": "1",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille François Julien",
+   "conjoint": "",
+   "date": "7 janvier 1825",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Jean Baptiste Victor",
+   "conjoint": "",
+   "date": "16 janvier 1825",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Victoire Louise",
+   "conjoint": "",
+   "date": "11 mars 1826",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille Perrine Marie Rose",
+   "conjoint": "",
+   "date": "27 avril 1826",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Drouyer Jacques Pierre",
+   "conjoint": "",
+   "date": "20 mars 1826",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Écrit « Derouyer », corrigé en marge « Drouyer »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Joseph François",
+   "conjoint": "",
+   "date": "20 juin 1826",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Marie Rose Julienne",
+   "conjoint": "",
+   "date": "6 juin 1827",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Rose Marie",
+   "conjoint": "",
+   "date": "17 novembre 1827",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille Julien Marie",
+   "conjoint": "",
+   "date": "20 septembre 1827",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Dervalle Julien Marie",
+   "conjoint": "",
+   "date": "1er juin 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Denis Sainte Emmanuelle",
+   "conjoint": "",
+   "date": "16 juillet 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Julien Marie",
+   "conjoint": "",
+   "date": "13 novembre 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille Anne Marie Joséphine",
+   "conjoint": "",
+   "date": "15 mars 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "de Broise Perrine Marie",
+   "conjoint": "",
+   "date": "15 novembre 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Eugère Rose Jeanne",
+   "conjoint": "",
+   "date": "18 mars 1830",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Morte huit jours plus tard."
+  },
+  {
+   "type": "naissance",
+   "personne": "Fouquet Jean Marie Pierre",
+   "conjoint": "",
+   "date": "27 juin 1827",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gilbert Benjamin Ostérien [?] Hyacinthe Marie",
+   "conjoint": "",
+   "date": "30 juillet 1825",
+   "vue": "2",
+   "lecture": "basse",
+   "note": "Année peu lisible (1825 ou 1830)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Hyacinthe Julien",
+   "conjoint": "",
+   "date": "15 août 1824",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Mort en février 1825."
+  },
+  {
+   "type": "naissance",
+   "personne": "Gendron Anne Marie",
+   "conjoint": "",
+   "date": "24 avril 1826",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Gilbert Marie Rose Aurélie",
+   "conjoint": "",
+   "date": "9 mai 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Hérault Jean Marie Pierre",
+   "conjoint": "",
+   "date": "11 mars 1828",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Mort six jours plus tard."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hérault Marie Magdeleine Perrine",
+   "conjoint": "",
+   "date": "22 juillet 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Jan Eustache Théodore Victor",
+   "conjoint": "",
+   "date": "27 avril 1830",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Louapre Françoise Anne",
+   "conjoint": "",
+   "date": "30 juin 1823",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Charles Michel Marie",
+   "conjoint": "",
+   "date": "29 septembre 1830",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Faust Aimé François Perrine",
+   "conjoint": "",
+   "date": "21 mai 1831",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Jeanne Marie",
+   "conjoint": "",
+   "date": "17 novembre 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Sage Julien Jacques Joseph",
+   "conjoint": "",
+   "date": "15 décembre 1832",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Maugère Marie Rose",
+   "conjoint": "",
+   "date": "28 mars 1823",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Florentine Augustine",
+   "conjoint": "",
+   "date": "7 décembre 1823",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Martin Joseph Emmanuel",
+   "conjoint": "",
+   "date": "29 mars 1827",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Michelais Pierre Jean",
+   "conjoint": "",
+   "date": "28 mai 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Michelais Jean Marie",
+   "conjoint": "",
+   "date": "29 décembre 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Nicolas Pierre Jean Marie Jean",
+   "conjoint": "",
+   "date": "12 avril 1831",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Rosier Michel René",
+   "conjoint": "",
+   "date": "28 janvier 1823",
+   "vue": "2",
+   "lecture": "basse",
+   "note": "Mort le 26 février 1823."
+  },
+  {
+   "type": "naissance",
+   "personne": "Renault Marie Rose",
+   "conjoint": "",
+   "date": "16 octobre 1824",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Soriot Julien Marie",
+   "conjoint": "",
+   "date": "25 octobre 1824",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Soriot Marie Rose",
+   "conjoint": "",
+   "date": "26 mai 1827",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Soriot Jean Baptiste",
+   "conjoint": "",
+   "date": "25 novembre 1829",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Savatte Anne Marie",
+   "conjoint": "",
+   "date": "18 juin 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Soriot Joséphine Julienne Françoise",
+   "conjoint": "",
+   "date": "16 janvier 1832",
+   "vue": "2",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Turpin Jean Marie",
+   "conjoint": "",
+   "date": "15 mai 1828",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Mort le 31 mai 1828."
+  },
+  {
+   "type": "naissance",
+   "personne": "Thébault Pierre Joseph René",
+   "conjoint": "",
+   "date": "25 mai 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Turpin Augustin Jacques René",
+   "conjoint": "",
+   "date": "28 juin 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Turpin Jeanne Jacquine",
+   "conjoint": "",
+   "date": "9 mars 1831",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Thébault Marie Rose Jeanne",
+   "conjoint": "",
+   "date": "11 juin 1832",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Turpin Anne Marie Rose",
+   "conjoint": "",
+   "date": "16 août 1832",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Viel Jeanne Marie Jacquine",
+   "conjoint": "",
+   "date": "11 janvier 1829",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Viel Julien Charles Félix",
+   "conjoint": "",
+   "date": "8 juillet 1830",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Viel Pierre Jean Marie",
+   "conjoint": "",
+   "date": "20 octobre 1832",
+   "vue": "2",
+   "lecture": "moyenne",
+   "note": "Total des naissances : 66 (greffier Provost)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Audiget René Joseph Pierre Marie",
+   "conjoint": "Allaire Jeanne Victoire",
+   "date": "28 juin 1831",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Belin Jean François",
+   "conjoint": "Chevalier Rose",
+   "date": "16 mai 1827",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Boureaux René Alexis",
+   "conjoint": "Martin Marguerite Renée",
+   "date": "20 mai 1827",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Baron Jean",
+   "conjoint": "Guillopée Charlotte Jeanne",
+   "date": "15 juin 1830",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Collinet René",
+   "conjoint": "Bactel [?] Perrine",
+   "date": "18 juin 1824",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Colombel Pierre Julien",
+   "conjoint": "Dézilles Renée Jeanne Julienne",
+   "date": "24 janvier 1831",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Duhoux [?] Julien",
+   "conjoint": "Desbois Jeanne Marie Julienne",
+   "date": "29 mai 1825",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "de Broise Julien François Louis",
+   "conjoint": "Bigot Perrine Félicité",
+   "date": "25 janvier 1831",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Gendron Jean Julien",
+   "conjoint": "Baluel Rose Renée",
+   "date": "20 juin 1828",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Gendron Pierre Gabriel",
+   "conjoint": "Tortaux Perrine Françoise",
+   "date": "18 avril 1831",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": "Pierre Gabriel Gendron, né à la Lande en l'an XI ([naissances de l'an XI](/archives/registre-naissances-1803/)), épouse Perrine Françoise Tortaux, née au bourg en 1808 ([naissances de 1808](/archives/registre-naissances-1808/))."
+  },
+  {
+   "type": "mariage",
+   "personne": "Legendre Jacques Louis",
+   "conjoint": "Baron Sainte Perrine",
+   "date": "11 juin 1824",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Lefeuvre Julien Modeste",
+   "conjoint": "Lebaron [?] Perrine Jeanne Marie",
+   "date": "14 mai 1829",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Lucas Jean",
+   "conjoint": "Pelé Julienne",
+   "date": "25 juin 1832",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Morlay [?] Jean François Alexis",
+   "conjoint": "Batais Jeanne Jacquine",
+   "date": "20 janvier 1826",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Michelais Augustin Jean Baptiste",
+   "conjoint": "Soriot Anne Perrine",
+   "date": "2 novembre 1829",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Mercier Pierre Olivier",
+   "conjoint": "Gastel Françoise Jeanne",
+   "date": "12 juin 1830",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Savatte Pierre Marie",
+   "conjoint": "Desmottes Anne Marie Perrine",
+   "date": "15 février 1828",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Turpin Jean Pierre",
+   "conjoint": "Batais Jacquine",
+   "date": "19 juillet 1827",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Vallée Antoine Pierre",
+   "conjoint": "Le Sage Jeanne Marie",
+   "date": "9 juillet 1827",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Viel Julien Jean François",
+   "conjoint": "[...] Jeanne Jacquine Perrine",
+   "date": "26 juin 1827",
+   "vue": "3",
+   "lecture": "basse",
+   "note": "Nom de l'épouse raturé. Total des mariages : 20."
+  },
+  {
+   "type": "décès",
+   "personne": "Auger (enfant anonyme)",
+   "conjoint": "",
+   "date": "20 mai 1826",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Artur [?] Julien",
+   "conjoint": "",
+   "date": "26 juillet 1826",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Audiget Jean Marie",
+   "conjoint": "",
+   "date": "19 avril 1827",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Auger (enfant anonyme)",
+   "conjoint": "",
+   "date": "14 avril 1828",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Audiget Anne",
+   "conjoint": "",
+   "date": "22 avril 1828",
+   "vue": "3",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Barbet Jean Baptiste",
+   "conjoint": "",
+   "date": "27 avril 1823",
+   "vue": "3",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Boré Suzanne",
+   "conjoint": "",
+   "date": "27 avril 1823",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Blavais [?] Joseph",
+   "conjoint": "",
+   "date": "5 mai 1827",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bussard Julienne",
+   "conjoint": "",
+   "date": "2 mai 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Banctel Mathurin",
+   "conjoint": "",
+   "date": "16 janvier 1828",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bour [?] Julienne",
+   "conjoint": "",
+   "date": "22 mars 1828",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Baron Marie Rose",
+   "conjoint": "",
+   "date": "22 avril 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Baron Perrine",
+   "conjoint": "",
+   "date": "23 avril 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bougard François",
+   "conjoint": "",
+   "date": "29 novembre 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Chaurellière (enfant anonyme)",
+   "conjoint": "",
+   "date": "11 septembre 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Colinet René",
+   "conjoint": "",
+   "date": "14 septembre 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Colliot Joséphine",
+   "conjoint": "",
+   "date": "30 mars 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Cherel François",
+   "conjoint": "",
+   "date": "5 avril 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Chauvel Magdeleine",
+   "conjoint": "",
+   "date": "14 février 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desmottes Guy",
+   "conjoint": "",
+   "date": "14 mars 1824",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desille Marie",
+   "conjoint": "",
+   "date": "29 décembre 1824",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desille Louis",
+   "conjoint": "",
+   "date": "8 avril 1825",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Louis Desille, de la Claye, témoin de presque tous les actes de 1805 à 1811 ?"
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise François",
+   "conjoint": "",
+   "date": "20 octobre 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Denis Joseph",
+   "conjoint": "",
+   "date": "10 septembre 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "de Broise Anne",
+   "conjoint": "",
+   "date": "6 juillet 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desille François",
+   "conjoint": "",
+   "date": "15 mars 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desille Julien",
+   "conjoint": "",
+   "date": "22 septembre 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Né le 20 septembre 1827."
+  },
+  {
+   "type": "décès",
+   "personne": "Denis Joseph",
+   "conjoint": "",
+   "date": "27 avril 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Denis Rose",
+   "conjoint": "",
+   "date": "25 octobre 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Desnos Jean",
+   "conjoint": "",
+   "date": "20 septembre 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Drouet Jeanne",
+   "conjoint": "",
+   "date": "26 janvier 1830",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Delreze [?] Rose",
+   "conjoint": "",
+   "date": "20 septembre 1832",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Edeline Amand",
+   "conjoint": "",
+   "date": "10 octobre 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Eugère Rose Jeanne",
+   "conjoint": "",
+   "date": "26 mars 1830",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Fouchet Michel",
+   "conjoint": "",
+   "date": "15 mai 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Fouchet François",
+   "conjoint": "",
+   "date": "10 septembre 1832",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gendron Julien",
+   "conjoint": "",
+   "date": "26 septembre 1823",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Julien Gendron, de la Lande ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Gendron Guillaume",
+   "conjoint": "",
+   "date": "12 octobre 1824",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gendron Marguerite",
+   "conjoint": "",
+   "date": "5 décembre 1824",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gendron Hyacinthe",
+   "conjoint": "",
+   "date": "26 février 1825",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Guilleux Perrine",
+   "conjoint": "",
+   "date": "25 septembre 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Guilleux Jean",
+   "conjoint": "",
+   "date": "17 mai 1829",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Gastel Jean Pierre",
+   "conjoint": "",
+   "date": "18 janvier 1830",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hairy Jeanne",
+   "conjoint": "",
+   "date": "11 novembre 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hairy Joséphine",
+   "conjoint": "",
+   "date": "2 juin 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hairy Jean Marie",
+   "conjoint": "",
+   "date": "16 juin 1827",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Hérault Jean Marie",
+   "conjoint": "",
+   "date": "17 mars 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Jacques Jean",
+   "conjoint": "",
+   "date": "19 mai 1826",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Louapre Joseph",
+   "conjoint": "",
+   "date": "3 janvier 1825",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "Joseph Louapre, du Pâtis ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Legendre Jean",
+   "conjoint": "",
+   "date": "8 janvier 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Lelièvre Renée",
+   "conjoint": "",
+   "date": "8 avril 1828",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Levesque René",
+   "conjoint": "",
+   "date": "2 mars 1829",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": "René Levêque, de la Haute Pelterie ([mariages de 1809](/archives/registre-mariages-1809/)) ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage Constance Françoise Perrine",
+   "conjoint": "",
+   "date": "2 juin 1831",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Le Sage Jeanne Marie",
+   "conjoint": "",
+   "date": "21 septembre 1831",
+   "vue": "4",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Loret [?] Pierre",
+   "conjoint": "",
+   "date": "28 mars 1832",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Pierre",
+   "conjoint": "",
+   "date": "1er avril 1827",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jacques",
+   "conjoint": "",
+   "date": "10 septembre 1825",
+   "vue": "4",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Louise",
+   "conjoint": "",
+   "date": "1er novembre 1829",
+   "vue": "4",
+   "lecture": "basse",
+   "note": "Dates des trois Martin mal alignées sur l'image."
+  },
+  {
+   "type": "décès",
+   "personne": "Monnier Anne",
+   "conjoint": "",
+   "date": "avril 1830",
+   "vue": "5",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Métayer Julienne",
+   "conjoint": "",
+   "date": "18 janvier 1831",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Michel Pierre",
+   "conjoint": "",
+   "date": "11 septembre 1832",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Poirier Jeanne",
+   "conjoint": "",
+   "date": "9 décembre 1827",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Pichard Anne",
+   "conjoint": "",
+   "date": "17 septembre 1828",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Rosier Michel",
+   "conjoint": "",
+   "date": "26 février 1823",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Rosier Pierre",
+   "conjoint": "",
+   "date": "4 janvier 1825",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Renouel Julienne",
+   "conjoint": "",
+   "date": "14 septembre 1826",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Renoche [?] Pierre",
+   "conjoint": "",
+   "date": "26 janvier 1829",
+   "vue": "5",
+   "lecture": "basse",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Soriot Julien",
+   "conjoint": "",
+   "date": "25 octobre 1826",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Tortault Julien",
+   "conjoint": "",
+   "date": "1er mai 1824",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Turpin Jeanne",
+   "conjoint": "",
+   "date": "6 janvier 1825",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Turpin Jean Marie",
+   "conjoint": "",
+   "date": "31 mai 1828",
+   "vue": "5",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Vissault Nicolas",
+   "conjoint": "",
+   "date": "17 juillet 1825",
+   "vue": "5",
+   "lecture": "basse",
+   "note": "Total des décès : 72. Récapitulation du greffier (Provost) : 66 naissances, 20 mariages, 72 décès ; frais 4 francs 28. La page de droite de l'image est le début de la [table 1843-1853](/archives/table-1843/), déjà publiée."
+  }
+ ]
+}

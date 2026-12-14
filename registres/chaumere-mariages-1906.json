@@ -1,0 +1,42 @@
+{
+ "cote": "10 NUM 35074/166",
+ "annee": 1906,
+ "pages": "1 à 2",
+ "images": 2,
+ "totalImages": 2,
+ "periode": "1906",
+ "actes": [
+  {
+   "vue": "1",
+   "page": "D",
+   "n": "1",
+   "date": "1906-01-01",
+   "type": "note",
+   "personne": "Première page du registre des mariages de 1906 (Chaumeré)",
+   "famille": "",
+   "lieu": "Vitré",
+   "presents": "",
+   "signatures": "le président du tribunal (P. Cahierre [?])",
+   "texte": "Le présent registre contenant deux feuillets de papier timbré, a été coté et paraphé par nous, Président du Tribunal de première instance de l'arrondissement de Vitré, département d'Ille-et-Vilaine, pour servir à l'officier de l'état civil à inscrire les actes de mariages qui auront lieu dans la commune, pendant l'année mil neuf cent six. A Vitré, le trente et un décembre mil neuf cent cinq.",
+   "confiance": "haute",
+   "notes": "Registre imprimé de deux feuillets, resté vide. La page de gauche de cette image est le verso de la couverture ou une page vide.",
+   "marge": ""
+  },
+  {
+   "vue": "2",
+   "page": "G",
+   "n": "2",
+   "date": "1906-12-31",
+   "type": "note",
+   "personne": "Pages vides : aucun mariage en 1906",
+   "famille": "",
+   "lieu": "Chaumeré",
+   "presents": "",
+   "signatures": "",
+   "texte": "[Page de gauche et page de droite (numérotée 2) entièrement vides, sans clôture ni table.]",
+   "confiance": "haute",
+   "notes": "Aucun acte, aucune déclaration du maire. Le registre n'est ni clos ni signé.",
+   "marge": ""
+  }
+ ]
+}

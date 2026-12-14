@@ -91,3 +91,11 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 ## 10/12/2026
 
 - Présentation de chaque commune en haut de ses pages d’archives (`communes.mjs`), règle de réutilisation CC BY-NC-SA (mentions légales, `#reutilisation`) et invitation à adhérer à l’A3PC en bas de chaque page d’archive.
+
+## Fait le 14/12/2026 — bascule des archives de Chaumeré depuis a3pc.fr
+
+- Décision de Julien : l'objet principal (registres + transcriptions) vit sur Nomina ; a3pc.fr garde l'histoire, l'enquête, les révélations et les morts pour la France (qui renvoient ici). Rien de l'arbre familial / Geneanet, ni ici ni à l'A3PC.
+- Nouveaux types de registre dans `construire.mjs` : `paroissial` (actes d'un registre paroissial, `.json`), `tableau` (tables décennales, recensements 1872-1911, matricules 1895, matrices cadastrales, capitation 1739, presse : colonnes décrites dans le `.mjs`), `texte` (mémoire Portrait). Les images restent aux Archives (lien Thot), non hébergées ici.
+- 193 registres paroissiaux + 5 tables décennales + 5 recensements + matricules + 2 matrices + capitation + presse + mémoire Portrait publiés (`registres/chaumere-*.mjs` + `.json`, générés depuis le site de l'A3PC).
+- `/archives/` : recherche d'un nom dans toutes les archives (`recherche.mjs` écrit `dist/archives/recherche-actes.json`, `public/script.js` la lit).
+- Reste : textes d'analyse des pages de tables/recensements/matrices (restés sur a3pc.fr), traductions anglaises des titres (génériques), relecture des transcriptions.

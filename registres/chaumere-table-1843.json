@@ -1,0 +1,1463 @@
+{
+ "cote": "10 NUM 35074/215",
+ "lignes": [
+  {
+   "type": "naissance",
+   "personne": "Boureau Pierre René",
+   "conjoint": "",
+   "date": "26 juin 1843",
+   "vue": "62",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Bouget Jean Marie",
+   "conjoint": "",
+   "date": "18 [janv ?] 45",
+   "vue": "62",
+   "lecture": "moyenne",
+   "note": "Mois abrégé difficile à lire (janvier ?). Année écrite « 45 » : lue 1845."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bouget Julien Baptiste",
+   "conjoint": "",
+   "date": "28 8bre 45",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 8bre » = octobre ; année « 45 » lue 1845."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bantell Anne Marie",
+   "conjoint": "",
+   "date": "3 août 47",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "Année « 47 » lue 1847. Nom « Bantell », « Bantelle » ou « Bantille » (écrit de plusieurs façons dans la table)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Pierre Marie",
+   "conjoint": "",
+   "date": "5 9bre 47",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre ; année « 47 » lue 1847."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Lorance Marie Rose",
+   "conjoint": "",
+   "date": "2 9bre 48",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre ; année « 48 » lue 1848. Prénom « Lorance » ou « Lorence »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bantelle Marie Rose",
+   "conjoint": "",
+   "date": "3 juin 49",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "Année « 49 » lue 1849."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron [Catherine ?] Jeanne",
+   "conjoint": "",
+   "date": "13 8bre 49",
+   "vue": "62",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre ; année « 49 » lue 1849. Premier prénom à confirmer (Catherine ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bantell Perrine [Célina ?]",
+   "conjoint": "",
+   "date": "22 août 51",
+   "vue": "62",
+   "lecture": "moyenne",
+   "note": "Second prénom à confirmer ; année « 51 » lue 1851."
+  },
+  {
+   "type": "naissance",
+   "personne": "Baron Marie Rose",
+   "conjoint": "",
+   "date": "25 août 52",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "Année « 52 » lue 1852."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bobille Anne Marie",
+   "conjoint": "",
+   "date": "18 mai 52",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "Année « 52 » lue 1852. Nom « Bobille » ou « Bobelle »."
+  },
+  {
+   "type": "naissance",
+   "personne": "Bantel Mathurin Amand",
+   "conjoint": "",
+   "date": "19 7bre 52",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre ; année « 52 » lue 1852."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Marie Julienne",
+   "conjoint": "",
+   "date": "15 août 43",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "Début de la lettre C. Année « 43 » lue 1843."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Perrine Marie",
+   "conjoint": "",
+   "date": "23 9bre 44",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre ; année « 44 » lue 1844."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Amand",
+   "conjoint": "",
+   "date": "17 8bre 46",
+   "vue": "62",
+   "lecture": "haute",
+   "note": "« 8bre » = octobre ; année « 46 » lue 1846."
+  },
+  {
+   "type": "naissance",
+   "personne": "Cotin Françoise Julienne",
+   "conjoint": "",
+   "date": "13 mars 184?",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Année peu lisible (1847 ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Clément Julien Jean Marie",
+   "conjoint": "",
+   "date": "8 juin 48",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Joséphine Lucie",
+   "conjoint": "",
+   "date": "23 juin 48",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Second prénom : Lucie ou Louise."
+  },
+  {
+   "type": "naissance",
+   "personne": "Chopin Philomène Eugénie",
+   "conjoint": "",
+   "date": "10 7bre 50",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille Joséphine Françoise",
+   "conjoint": "",
+   "date": "21 mars 45",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Début de la lettre D."
+  },
+  {
+   "type": "naissance",
+   "personne": "Débroise Françoise Marie Rose",
+   "conjoint": "",
+   "date": "27 avril 48",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Année écrite sur 2 chiffres, lue 18... Nom à confirmer (Débroise, Déboise ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Desille Marie Rose Amélie",
+   "conjoint": "",
+   "date": "22 9bre 48",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre. Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Edeline Virginie Louise",
+   "conjoint": "",
+   "date": "6 8bre 49",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Année écrite sur 2 chiffres, lue 18... Début de la lettre E. Second prénom à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Edeline François Marie",
+   "conjoint": "",
+   "date": "10 9bre 50",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre. Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Edeline Jean Marie",
+   "conjoint": "",
+   "date": "20 7bre 52",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Fouque Perrine Virginie",
+   "conjoint": "",
+   "date": "21 mai 46",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Début de la lettre F. Nom : Fouque ou Fauque."
+  },
+  {
+   "type": "naissance",
+   "personne": "Gilbert Victorine Caroline",
+   "conjoint": "",
+   "date": "30 janv. 43",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Début de la lettre G."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hervageaux François Jean",
+   "conjoint": "",
+   "date": "15 fév. 46",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Début de la lettre H. Même nom et mêmes prénoms que le numéro 29 (un an plus tard) : un enfant mort jeune, puis un autre du même nom ? (hypothèse)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hervageaux François Jean Louis [?]",
+   "conjoint": "",
+   "date": "12 janv. 47",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Année écrite sur 2 chiffres, lue 18... Dernier prénom à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hervagault Perrine Françoise",
+   "conjoint": "",
+   "date": "21 fév. 49",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année « 49 » repassée plus tard au crayon noir par un lecteur. Le nom s'écrit Hervageaux ou Hervagault selon les lignes."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hervagault Jeanne Marie",
+   "conjoint": "",
+   "date": "11 9bre 50",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre. Année écrite sur 2 chiffres, lue 18.."
+  },
+  {
+   "type": "naissance",
+   "personne": "Hervagault Léonore Victorine",
+   "conjoint": "",
+   "date": "18 avr. 52",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Année écrite sur 2 chiffres, lue 18... Premier prénom : Léonore ou Éléonore."
+  },
+  {
+   "type": "naissance",
+   "personne": "Jame Cécile Marie",
+   "conjoint": "",
+   "date": "25 7bre 43",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Année écrite sur 2 chiffres, lue 18... Début de la lettre J."
+  },
+  {
+   "type": "naissance",
+   "personne": "Jame Perrine Marie",
+   "conjoint": "",
+   "date": "11 fév. 1846",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Premier prénom à confirmer (Perrine ou Pierre ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Jame Marie Rose",
+   "conjoint": "",
+   "date": "11 mars 1848",
+   "vue": "63",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucas Joséphine Sophie",
+   "conjoint": "",
+   "date": "6 mai 1844",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Début de la lettre L."
+  },
+  {
+   "type": "naissance",
+   "personne": "Lesage Rosalie Marie",
+   "conjoint": "",
+   "date": "7 9bre id.",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre ; « id. » (idem) = même année que la ligne précédente, 1844."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Constant Michel",
+   "conjoint": "",
+   "date": "13 juin 1846",
+   "vue": "63",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Marie Rose",
+   "conjoint": "",
+   "date": "13 juin id.",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Même nom, même jour que le numéro 38 : des jumeaux ? (hypothèse, à vérifier sur l'acte)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Legourd René Joseph",
+   "conjoint": "",
+   "date": "13 fév. 1847",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Prénom : René ou Rose ? Nom : Legourd ou Le Gourd."
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucasse Marie Rose",
+   "conjoint": "",
+   "date": "17 [?]bre id.",
+   "vue": "63",
+   "lecture": "basse",
+   "note": "Mois abrégé difficile à lire ; « id. » = même année (1847)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Françoise Julie Anne",
+   "conjoint": "",
+   "date": "26 mars 184?",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Dernier chiffre de l'année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Lucas Alexandre Marie",
+   "conjoint": "",
+   "date": "7 mai id.",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "« id. » = même année que la ligne précédente. Nom : Lucas ou Lucar."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Jeanne Perrine",
+   "conjoint": "",
+   "date": "7 août 1849",
+   "vue": "63",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Legourd Marie [Anne ?]",
+   "conjoint": "",
+   "date": "26 mars 1850",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Second prénom à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Le Prêtre Armand François",
+   "conjoint": "",
+   "date": "6 mars 1851",
+   "vue": "63",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Loyète Victorin François",
+   "conjoint": "",
+   "date": "30 9bre 52",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre. Nom à confirmer (Loyète, Loyère ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Ménardais Armand Léon",
+   "conjoint": "",
+   "date": "26 mai 1844",
+   "vue": "63",
+   "lecture": "haute",
+   "note": "Début de la lettre M."
+  },
+  {
+   "type": "naissance",
+   "personne": "Merie Victoire Marie",
+   "conjoint": "",
+   "date": "14 fév. 1845",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Nom : Merie, Mari ou Meri ? (revient dans les décès sous « Merie »)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Merie Sainte Jeanne",
+   "conjoint": "",
+   "date": "18 7bre 1846",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Premier prénom à confirmer (« Sainte » ?)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Marcille Marie Rose [Constance ?]",
+   "conjoint": "",
+   "date": "19 mai 1851",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Dernier prénom à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Naté Perrine Jeanne",
+   "conjoint": "",
+   "date": "13 fév. 184?",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "Début de la lettre N. Nom et année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Paty Alexandre Marie",
+   "conjoint": "",
+   "date": "18 9bre 184?",
+   "vue": "63",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre. Début de la lettre P. Nom : Paty, Pati ou Paté ; année à confirmer."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pien René Pierre",
+   "conjoint": "",
+   "date": "22 mars 18[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "Nom : Pien ou Pieu. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pien Joseph Marie",
+   "conjoint": "",
+   "date": "22 mars id.",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "« id. » = même année que la ligne précédente (jumeaux ? hypothèse). Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Patis Joseph François",
+   "conjoint": "",
+   "date": "11 Xbre id.",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "« Xbre » = décembre. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Paté Julien Marie",
+   "conjoint": "",
+   "date": "8 Xbre 18[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "« Xbre » = décembre. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pieut René [?] Jean Marie",
+   "conjoint": "",
+   "date": "8 juin 18[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "Premier prénom à confirmer. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pieut Émile Pierre",
+   "conjoint": "",
+   "date": "22 9bre 18[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "« 9bre » = novembre. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pien Aristide Amand",
+   "conjoint": "",
+   "date": "19 mars 185[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Pieut Jean Marie",
+   "conjoint": "",
+   "date": "30 7bre 185[?]",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "« 7bre » = septembre. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Perrot Marie Rose",
+   "conjoint": "",
+   "date": "11 août 1852",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Nom : Perrot ou Perret."
+  },
+  {
+   "type": "naissance",
+   "personne": "Rouaux Joseph Baptiste",
+   "conjoint": "",
+   "date": "15 Xbre 185?",
+   "vue": "64",
+   "lecture": "basse",
+   "note": "Début de la lettre R. « Xbre » = décembre. Année peu lisible (photo floue)."
+  },
+  {
+   "type": "naissance",
+   "personne": "Rousset Philomène Julienne",
+   "conjoint": "",
+   "date": "20 8bre 1852",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Nom : Rousset ou Rouxel."
+  },
+  {
+   "type": "naissance",
+   "personne": "Savatte Anne Marie",
+   "conjoint": "",
+   "date": "25 7bre 1843",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Début de la lettre S."
+  },
+  {
+   "type": "naissance",
+   "personne": "Sandrais Jean Marie",
+   "conjoint": "",
+   "date": "3 fév. 1844",
+   "vue": "64",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "naissance",
+   "personne": "Savate Frédéric Victor",
+   "conjoint": "",
+   "date": "26 8bre 1844",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "« 8bre » = octobre."
+  },
+  {
+   "type": "naissance",
+   "personne": "Souvrille François Jules",
+   "conjoint": "",
+   "date": "12 7bre 1851",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom : Souvrille ou Sourville."
+  },
+  {
+   "type": "naissance",
+   "personne": "Valet Marie Rose",
+   "conjoint": "",
+   "date": "22 fév. 1850",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "Début de la lettre V : dernière naissance de la table."
+  },
+  {
+   "type": "mariage",
+   "personne": "Briantais René Jean",
+   "conjoint": "Bigot Rose Perrine",
+   "date": "13 avr. 1843",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Mariage avec une famille Bigot. Début de la lettre B (mariages)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Barbier Jean Marie",
+   "conjoint": "Cannieu Victoire Marie Joséphine",
+   "date": "31 août id.",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "« id. » = même année que la ligne précédente, 1843."
+  },
+  {
+   "type": "mariage",
+   "personne": "Beaulieu Pierre Louis",
+   "conjoint": "Hervagaut Perrine",
+   "date": "16 7bre 1844",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Épouse : famille Hervagaut (écrit Hervagod)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Bouthemie Pierre Jean",
+   "conjoint": "Dénie Angélique Renée",
+   "date": "2 7bre 1844",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Noms Bouthemie et Dénie à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Baron Pierre",
+   "conjoint": "Chasardé Rose Françoise",
+   "date": "22 juin 1846",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Le jour peut se lire 22 ou 23. Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Brunel Julien",
+   "conjoint": "Gendron Françoise",
+   "date": "22 7bre 1850",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "mariage",
+   "personne": "Crozalle René Julien",
+   "conjoint": "Colliot Véronique",
+   "date": "21 9bre 1844",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre. Début de la lettre C (mariages)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Clément Julien",
+   "conjoint": "Maugier [?] Perrine",
+   "date": "29 juin 1850",
+   "vue": "64",
+   "lecture": "haute",
+   "note": "Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Desile Joseph Julien",
+   "conjoint": "Bagaure [?] Rose Victoire",
+   "date": "15 mai 1843",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Début de la lettre D (mariages). Le jour et le nom de l'épouse sont à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Edeline François Gabriel",
+   "conjoint": "Chosier [?] Michelle",
+   "date": "18 fév. 1843",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Début de la lettre E (mariages). Nom de l'épouse à confirmer (Chosier ou Rosier ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Edeline Jean",
+   "conjoint": "Maugier [?] Françoise",
+   "date": "22 fév. 1848",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Mois abrégé à confirmer. Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Fieule René",
+   "conjoint": "Lemoire [?] Renée [?]",
+   "date": "17 juin 1847",
+   "vue": "64",
+   "lecture": "moyenne",
+   "note": "Début de la lettre F (mariages). Noms à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Frereux Julien",
+   "conjoint": "Sarselle Jeanne",
+   "date": "23 7bre 1850",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Année à confirmer (1850 ?). Noms à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Gean Julien",
+   "conjoint": "Bantelle Rosalie",
+   "date": "24 fév. 1846",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre G (mariages). Nom : Gean ou Jean. Année à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Hervagault François Jean",
+   "conjoint": "Rosier Perrine Jacquine",
+   "date": "27 9bre 1843",
+   "vue": "65",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre. Début de la lettre H (mariages)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Hamel Georges Pierre",
+   "conjoint": "Pient Jeanne Marie",
+   "date": "6 juin 1846",
+   "vue": "65",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "mariage",
+   "personne": "Havil Jean François",
+   "conjoint": "Chasardé Perrine",
+   "date": "5 mai id.",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "« id. » = même année que la ligne précédente (1846)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lange Pierre",
+   "conjoint": "Gendron [?] Renée",
+   "date": "23 avr. 1847",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre L (mariages). Nom de l'épouse à confirmer (Gendron ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lucas Alexandre Nicolas",
+   "conjoint": "Debraise [?] Françoise Perrine",
+   "date": "20 fév. 1843",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Nom de l'épouse à confirmer (Debraise ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lerat Jean François",
+   "conjoint": "Bantelle Jeanne Marie",
+   "date": "20 9bre id.",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre ; « id. » = même année que la ligne précédente (1843)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Lintant Pierre",
+   "conjoint": "Marcille Adélaïde",
+   "date": "6 janv. 1848",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Nom : Lintant ou Liutant."
+  },
+  {
+   "type": "mariage",
+   "personne": "Maugier Félix Jacques",
+   "conjoint": "Colliot Joséphine",
+   "date": "11 fév. 1847",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre M (mariages). Nom : Maugier, Mangin ?"
+  },
+  {
+   "type": "mariage",
+   "personne": "Marcille Jean Baptiste",
+   "conjoint": "Gilbert Consolive [?]",
+   "date": "10 mai 1850",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Prénom de l'épouse à confirmer (Consolive ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Martin René Pierre",
+   "conjoint": "Lange Marie Françoise",
+   "date": "16 9bre 1852",
+   "vue": "65",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre."
+  },
+  {
+   "type": "mariage",
+   "personne": "Pien Joseph",
+   "conjoint": "Perette [?] Jeanne Marie",
+   "date": "27 mai 1844",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre P (mariages). Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Pichot Hyacinthe",
+   "conjoint": "Cannieu [?] Anne Marie",
+   "date": "14 8bre 1846",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Rouaux Joseph",
+   "conjoint": "Bouthemy Célesté [?]",
+   "date": "26 juin 1851",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre R (mariages). Prénom de l'épouse à confirmer (Célesté ?)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Turpin Jean Pierre",
+   "conjoint": "Galeron [?] Angélique Perrine",
+   "date": "9 juin 1845",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Nom : Turpin ou Curpin. Nom de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Cruchet [?] Jean Baptiste",
+   "conjoint": "Guillandeu [?] Jeanne Marie",
+   "date": "23 9bre 1846",
+   "vue": "65",
+   "lecture": "basse",
+   "note": "« 9bre » = novembre. Nom de l'époux et de l'épouse à confirmer."
+  },
+  {
+   "type": "mariage",
+   "personne": "Valet René",
+   "conjoint": "Sarselle Marie",
+   "date": "10 fév. 1848",
+   "vue": "65",
+   "lecture": "moyenne",
+   "note": "Début de la lettre V (mariages)."
+  },
+  {
+   "type": "mariage",
+   "personne": "Visseault Julien",
+   "conjoint": "Delalande Victoire",
+   "date": "2 fév. 1844",
+   "vue": "65",
+   "lecture": "haute",
+   "note": "Dernier mariage de la table : 31 mariages en dix ans."
+  },
+  {
+   "type": "décès",
+   "personne": "Alain Jean",
+   "conjoint": "",
+   "date": "27 juin 1852",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Début des actes de décès, lettre A. Nom : Alain ou Blain."
+  },
+  {
+   "type": "décès",
+   "personne": "Batais Jacqueline",
+   "conjoint": "",
+   "date": "22 Xbre 1843",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« Xbre » = décembre. Début de la lettre B (décès). Nom : Batais, Bataus ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Beaugendre Marie",
+   "conjoint": "",
+   "date": "19 avr. 1844",
+   "vue": "66",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Baron mort-né",
+   "conjoint": "",
+   "date": "8 juin 1844",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "Enfant mort-né (« mort né »)."
+  },
+  {
+   "type": "décès",
+   "personne": "Bouget Jean Marie Julien",
+   "conjoint": "",
+   "date": "21 janv. 1845",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Mois abrégé à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Beaureaux Pierre",
+   "conjoint": "",
+   "date": "23 août 1846",
+   "vue": "66",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Bouget Julien Baptiste",
+   "conjoint": "",
+   "date": "1er janv. 1846",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Mois abrégé à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Bantelle Perrine",
+   "conjoint": "",
+   "date": "21 7bre 1851",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre. Une Perrine Bantell est née le 22 août 1851 (naissance n° 9) : même enfant, morte à un mois ? (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Bertrand Anne",
+   "conjoint": "",
+   "date": "2 mai 1848",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Nom : Bertrand ou Bestand."
+  },
+  {
+   "type": "décès",
+   "personne": "Baron Laurence",
+   "conjoint": "",
+   "date": "6 mai 1850",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "Une Lorance Marie Rose Baron est née le 2 novembre 1848 (naissance n° 6) : même enfant ? (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Baron Françoise",
+   "conjoint": "",
+   "date": "16 7bre 1851",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Clément Jeanne Marie",
+   "conjoint": "",
+   "date": "19 7bre 1844",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Début de la lettre C (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Chopin Marguerite",
+   "conjoint": "",
+   "date": "7 avr. 1846",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Mois abrégé à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Clément Armand",
+   "conjoint": "",
+   "date": "28 7bre 1847",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Croyalle Anne",
+   "conjoint": "",
+   "date": "13 7bre 1851",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Edeline Françoise",
+   "conjoint": "",
+   "date": "14 fév. 1844",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "Début de la lettre E (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Enfant mort-né",
+   "conjoint": "",
+   "date": "7 mai 1844",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Enfant mort-né (« mort né »). Nom de famille non indiqué."
+  },
+  {
+   "type": "décès",
+   "personne": "Enfant mort-né",
+   "conjoint": "",
+   "date": "6 janv. 1851",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Enfant mort-né (« mort né »). Nom de famille non indiqué."
+  },
+  {
+   "type": "décès",
+   "personne": "Edeline François",
+   "conjoint": "",
+   "date": "23 8bre 1851",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 8bre » = octobre. Un François Marie Edeline est né le 10 novembre 1850 (naissance n° 24) : même enfant, mort à 11 mois ? (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Enfant mort-né",
+   "conjoint": "",
+   "date": "30 9bre 1851",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "Enfant mort-né (« mort né »). « 9bre » = novembre. Nom de famille non indiqué."
+  },
+  {
+   "type": "décès",
+   "personne": "Edeline Jean",
+   "conjoint": "",
+   "date": "9 avr. 1852",
+   "vue": "66",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Fouchet Rose",
+   "conjoint": "",
+   "date": "25 Xbre 1852",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« Xbre » = décembre. Début de la lettre F (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Frereux Jeanne Marie",
+   "conjoint": "",
+   "date": "10 7bre 1850",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Guillet Perrine",
+   "conjoint": "",
+   "date": "2 mars 1848",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "Début de la lettre G (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Géfraud Françoise",
+   "conjoint": "",
+   "date": "1er 7bre 1852",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom : Géfraud, Gefrau ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Hérault Guillaume",
+   "conjoint": "",
+   "date": "4 8bre 1845",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Début de la lettre H (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Hervageaux François Jean",
+   "conjoint": "",
+   "date": "4 mars 1846",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "François Jean Hervageaux est né le 15 février 1846 (naissance n° 28) : mort à 17 jours, très probablement le même enfant. Un autre François Jean [Louis ?] naît en janvier 1847 (n° 29)."
+  },
+  {
+   "type": "décès",
+   "personne": "Jame Marie Cécile",
+   "conjoint": "",
+   "date": "20 [?]bre 1845",
+   "vue": "66",
+   "lecture": "basse",
+   "note": "Mois abrégé illisible. Une Cécile Marie Jame est née le 25 septembre 1843 (naissance n° 33) : même enfant, morte à 2 ans ? (hypothèse). Début de la lettre J (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Jame Perrine Marie",
+   "conjoint": "",
+   "date": "6 8bre 1851",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre."
+  },
+  {
+   "type": "décès",
+   "personne": "Jamier Perrine Marie",
+   "conjoint": "",
+   "date": "3 7bre 1851",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom : Jamier ou Jamer."
+  },
+  {
+   "type": "décès",
+   "personne": "Jan Joseph",
+   "conjoint": "",
+   "date": "26 mai 1846",
+   "vue": "66",
+   "lecture": "haute",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Jardin Marguerite",
+   "conjoint": "",
+   "date": "18 7bre 1851",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Lesage Jacques",
+   "conjoint": "",
+   "date": "17 août 1844",
+   "vue": "66",
+   "lecture": "haute",
+   "note": "Début de la lettre L (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Prêtre Jacques",
+   "conjoint": "",
+   "date": "3 7bre 1846",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Lesage Jeanne",
+   "conjoint": "",
+   "date": "6 8bre id.",
+   "vue": "66",
+   "lecture": "basse",
+   "note": "« 8bre » = octobre ; « id. » = même année que la ligne précédente (1846). Jour à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Lucasse Marie Rose Julienne",
+   "conjoint": "",
+   "date": "4 7bre 1847",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre (à confirmer). Une Marie Rose Lucasse est née en 1847 (naissance n° 41) : même enfant ? (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Le Prêtre Armand",
+   "conjoint": "",
+   "date": "14 7bre 1851",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Un Armand François Le Prêtre est né le 6 mars 1851 (naissance n° 46) : même enfant, mort à 6 mois ? (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Lebez René",
+   "conjoint": "",
+   "date": "28 7bre id.",
+   "vue": "66",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre ; « id. » = même année que la ligne précédente (1851). Nom : Lebez ou Lebé."
+  },
+  {
+   "type": "décès",
+   "personne": "Marcille Ferdinand François",
+   "conjoint": "",
+   "date": "1er avr. 1843",
+   "vue": "67",
+   "lecture": "haute",
+   "note": "Début de la lettre M (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Ménardais Léon [?]",
+   "conjoint": "",
+   "date": "4 9bre 1845",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre. Le prénom se lit « Léon » (à confirmer). Même nom et même prénom que le numéro 41, deux mois plus tard : deux enfants ? (à vérifier)."
+  },
+  {
+   "type": "décès",
+   "personne": "Ménardais Léon [?]",
+   "conjoint": "",
+   "date": "28 Xbre 1845",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« Xbre » = décembre. Prénom à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Marchande Marguerite",
+   "conjoint": "",
+   "date": "15 7bre 1844",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom : Marchande ou Marchand."
+  },
+  {
+   "type": "décès",
+   "personne": "Merie [Sainte ?] Jeanne Marie",
+   "conjoint": "",
+   "date": "9 7bre id.",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre ; « id. » = même année que la ligne précédente (1844)."
+  },
+  {
+   "type": "décès",
+   "personne": "Martin Jean Marie",
+   "conjoint": "",
+   "date": "9 8bre 1852",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Jour à confirmer (5 ou 9)."
+  },
+  {
+   "type": "décès",
+   "personne": "Patis Julien",
+   "conjoint": "",
+   "date": "22 8bre 1843",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Début de la lettre P (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Paty René",
+   "conjoint": "",
+   "date": "21 9bre 1844",
+   "vue": "67",
+   "lecture": "haute",
+   "note": "« 9bre » = novembre."
+  },
+  {
+   "type": "décès",
+   "personne": "Pien Pierre",
+   "conjoint": "",
+   "date": "20 mai 1845",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "Nom : Pien ou Pieu."
+  },
+  {
+   "type": "décès",
+   "personne": "Pannetière Suzanne",
+   "conjoint": "",
+   "date": "14 7bre 1846",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom à confirmer (Pannetière, Cannetière ?)."
+  },
+  {
+   "type": "décès",
+   "personne": "Paté Joseph François",
+   "conjoint": "",
+   "date": "16 fév. 1848",
+   "vue": "67",
+   "lecture": "haute",
+   "note": "Un Joseph François Patis est né un 11 décembre (naissance n° 56, année illisible) : mort deux mois plus tard, la naissance serait alors du 11 décembre 1847 (hypothèse)."
+  },
+  {
+   "type": "décès",
+   "personne": "Pari Julien",
+   "conjoint": "",
+   "date": "8 9bre 1848",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre. Nom : Pari, Pâté ?"
+  },
+  {
+   "type": "décès",
+   "personne": "Paté Julien",
+   "conjoint": "",
+   "date": "7 8bre 1849",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre."
+  },
+  {
+   "type": "décès",
+   "personne": "Parautre René",
+   "conjoint": "",
+   "date": "25 7bre 1850",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom à confirmer (Parautre, Paraitre ?)."
+  },
+  {
+   "type": "décès",
+   "personne": "Pien René",
+   "conjoint": "",
+   "date": "25 mai 185[?]",
+   "vue": "67",
+   "lecture": "basse",
+   "note": "Année illisible, probablement 1851 (les lignes voisines sont de 1850 et 1851)."
+  },
+  {
+   "type": "décès",
+   "personne": "Paty Marie",
+   "conjoint": "",
+   "date": "13 7bre id.",
+   "vue": "67",
+   "lecture": "basse",
+   "note": "« 7bre » = septembre ; « id. » = même année que la ligne précédente, probablement 1851."
+  },
+  {
+   "type": "décès",
+   "personne": "Pien Aristide",
+   "conjoint": "",
+   "date": "15 8bre 1851",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Un Aristide Amand Pien est né en mars [année ?] (naissance n° 60)."
+  },
+  {
+   "type": "décès",
+   "personne": "Pellé Victoire",
+   "conjoint": "",
+   "date": "13 9bre id.",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 9bre » = novembre ; « id. » = 1851. Nom : Pellé ou Sellé."
+  },
+  {
+   "type": "décès",
+   "personne": "Sarcelle Georges",
+   "conjoint": "",
+   "date": "28 8bre 1845",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 8bre » = octobre. Début de la lettre S (décès). Jour à confirmer."
+  },
+  {
+   "type": "décès",
+   "personne": "Saulnier Anne Marie",
+   "conjoint": "",
+   "date": "29 mars 185[?]",
+   "vue": "67",
+   "lecture": "basse",
+   "note": "Année illisible (1852 ou 1854 ? Si 1854, hors de la décennie 1843-1853)."
+  },
+  {
+   "type": "décès",
+   "personne": "Visseault Louise",
+   "conjoint": "",
+   "date": "12 7bre 1843",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Début de la lettre V (décès)."
+  },
+  {
+   "type": "décès",
+   "personne": "Visseault Perrine",
+   "conjoint": "",
+   "date": "1er avr. 1845",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": ""
+  },
+  {
+   "type": "décès",
+   "personne": "Vissaude Joséphine",
+   "conjoint": "",
+   "date": "29 7bre 1846",
+   "vue": "67",
+   "lecture": "moyenne",
+   "note": "« 7bre » = septembre. Nom : Vissaude ou Visseault."
+  },
+  {
+   "type": "décès",
+   "personne": "Valet Marie Rose Renée",
+   "conjoint": "",
+   "date": "24 fév. 1850",
+   "vue": "67",
+   "lecture": "haute",
+   "note": "Une Marie Rose Valet est née le 22 février 1850 (naissance n° 69) : morte deux jours après sa naissance (très probablement). Dernier décès de la table."
+  }
+ ]
+}
