@@ -99,3 +99,9 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - 193 registres paroissiaux + 5 tables décennales + 5 recensements + matricules + 2 matrices + capitation + presse + mémoire Portrait publiés (`registres/chaumere-*.mjs` + `.json`, générés depuis le site de l'A3PC).
 - `/archives/` : recherche d'un nom dans toutes les archives (`recherche.mjs` écrit `dist/archives/recherche-actes.json`, `public/script.js` la lit).
 - Reste : textes d'analyse des pages de tables/recensements/matrices (restés sur a3pc.fr), traductions anglaises des titres (génériques), relecture des transcriptions.
+
+## 16/12/2026 — table décennale 1823-1832 de Grand-Fougeray (10 NUM 35124/653)
+
+- FAIT (build OK) : `/archives/grand-fougeray-naissances-1823-1832/` (1 707, vues 1 à 37), `/archives/grand-fougeray-mariages-table-1823-1832/` (375, vues 37 à 45), `/archives/grand-fougeray-deces-1823-1832/` (1 502, vues 45 à 76), avec images et analyses.
+- Toutes les dates « 7bre » contrôlées sur les images (32 corrigées en « Xbre »). Noms non relus ; « 8bre » / « 9bre » non recontrôlés.
+- Note : les tables 1853-1863 n’ont pas eu ce contrôle « 7bre » / « Xbre » : à vérifier un jour.
