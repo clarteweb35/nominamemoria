@@ -113,3 +113,7 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - Les mois « 7bre » / « Xbre » de ces deux tables n’ont PAS été revérifiés sur les images (confusion constatée sur la table 1823-1832) ; la page le dit. À faire, comme pour 1853-1863 et 1863-1872.
 - Table 1873-1882 : classement par année puis à peu près alphabétique, donc l’ordre des mois ne permet pas de contrôler les lectures. Table 1843-1852 : 55 lignes hors ordre chronologique signalées en note.
 - Lignes non reprises (1843-1852) : 1 naissance, 4 décès, restées visibles sur les images.
+
+## Fait et en ligne (17/12/2026) — décès de 1858 de Grand-Fougeray
+
+- `grand-fougeray-deces-1858` (10 NUM 35124/392) : 107 actes lus à 60 % de résolution (âges et hameaux douteux marqués [?]), 22 images, ordre 1.21. Pas encore de relecture à pleine résolution.
