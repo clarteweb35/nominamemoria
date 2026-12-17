@@ -129,3 +129,8 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - `grand-fougeray-recensement-1851` (11 NUM 35124/4, 6 M 12404) : 3 420 personnes lues à pleine résolution (numéros 1 à 3 510 du registre), 117 images (vue NN = image-NN), ordre 1.22. Bourg : 829 personnes en 7 rues ; campagne : 2 591, ~122 hameaux nommés (tous [?], lus en marge) + 228 lignes « Hameau non lu ».
 - Limites : 3 pages manquent dans le téléchargement ThotSync (lignes 661-690, 2041-2070, 2941-2970 = 90 personnes) ; vue 71 = doublon de la vue 70 ; aucune récapitulation vérifiée ; 1 290 lignes avec un doute ; orthographe non relue.
 - Les ménages gardent le numéro du registre (jusqu'à 822, un « 168 bis »).
+
+## 17/12/2026 — contrôle « 7bre » / « Xbre » des tables 1843-1852, 1853-1863 et 1873-1882
+
+- Contrôle ciblé sur les images : lignes de septembre/décembre dont la date rompait l’ordre chronologique (1843-1852 et 1853-1863, naissances et décès, environ 40 lignes) puis sondage de 12 lignes dans 1873-1882 : AUCUNE confusion trouvée (dans 1873-1882, « Xbre » est écrit « Hbre »). Les anomalies d’ordre venaient d’autres lectures (7bre/9bre voisins), non corrigées ici.
+- Contrôle NON exhaustif : les mariages et le reste des lignes de septembre/décembre n’ont pas été revus un à un ; les pages le disent. Table 1863-1872 non revue.
