@@ -105,3 +105,11 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - FAIT (build OK) : `/archives/grand-fougeray-naissances-1823-1832/` (1 707, vues 1 à 37), `/archives/grand-fougeray-mariages-table-1823-1832/` (375, vues 37 à 45), `/archives/grand-fougeray-deces-1823-1832/` (1 502, vues 45 à 76), avec images et analyses.
 - Toutes les dates « 7bre » contrôlées sur les images (32 corrigées en « Xbre »). Noms non relus ; « 8bre » / « 9bre » non recontrôlés.
 - Note : les tables 1853-1863 n’ont pas eu ce contrôle « 7bre » / « Xbre » : à vérifier un jour.
+
+## Fait et en ligne (17/12/2026) — mariages de 1919 de La Noë-Blanche et tables 1843-1852 et 1873-1882 de Grand-Fougeray
+
+- `noe-blanche-mariages-1919` (10 NUM 35202/208) : 20 actes, 13 images, ordre 3.25.
+- Tables décennales de Fougeray 1843-1852 (10 NUM 35124/655 : 1 703 naissances, 393 mariages, 1 375 décès) et 1873-1882 (10 NUM 35124/658 : 1 742 / 449 / 1 321), 3 pages chacune, ordres 1.15 à 1.20. Données issues des transcriptions du 06-09/12/2026 (non relues).
+- Les mois « 7bre » / « Xbre » de ces deux tables n’ont PAS été revérifiés sur les images (confusion constatée sur la table 1823-1832) ; la page le dit. À faire, comme pour 1853-1863 et 1863-1872.
+- Table 1873-1882 : classement par année puis à peu près alphabétique, donc l’ordre des mois ne permet pas de contrôler les lectures. Table 1843-1852 : 55 lignes hors ordre chronologique signalées en note.
+- Lignes non reprises (1843-1852) : 1 naissance, 4 décès, restées visibles sur les images.
