@@ -123,3 +123,9 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 - `noe-blanche-recensement-1891` (11 NUM 35202/12, 6 M 20212) : 1 261 habitants, 299 ménages, 45 images, ordre 3.15. Totaux identiques à la page de récapitulation (bourg 225, Sévrignac 180, population éparse 1 036). Orthographe non relue ; 53 lignes avec [?].
 - Les noms de hameaux sont lus en marge (écriture verticale) puis rapprochés de la liste de la récapitulation (vue 45) ; ceux suivis de [?] restent à confirmer (Tréhel, Le Plessis, La Cannetais, La Basse-Robert, La Brosse, etc.). Deux groupes distincts portent le nom Crélan.
 - Les 15 élèves de la vue 9 (numéros de maison et de ménage non répétés) sont rattachés au ménage 46 de la page précédente.
+
+## Fait et en ligne (17/12/2026) — recensement de 1851 de Grand-Fougeray
+
+- `grand-fougeray-recensement-1851` (11 NUM 35124/4, 6 M 12404) : 3 420 personnes lues à pleine résolution (numéros 1 à 3 510 du registre), 117 images (vue NN = image-NN), ordre 1.22. Bourg : 829 personnes en 7 rues ; campagne : 2 591, ~122 hameaux nommés (tous [?], lus en marge) + 228 lignes « Hameau non lu ».
+- Limites : 3 pages manquent dans le téléchargement ThotSync (lignes 661-690, 2041-2070, 2941-2970 = 90 personnes) ; vue 71 = doublon de la vue 70 ; aucune récapitulation vérifiée ; 1 290 lignes avec un doute ; orthographe non relue.
+- Les ménages gardent le numéro du registre (jusqu'à 822, un « 168 bis »).
