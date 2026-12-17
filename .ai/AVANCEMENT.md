@@ -117,3 +117,9 @@ Dernière mise à jour : 30/11/2026. À tenir à jour à la fin de chaque sessio
 ## Fait et en ligne (17/12/2026) — décès de 1858 de Grand-Fougeray
 
 - `grand-fougeray-deces-1858` (10 NUM 35124/392) : 107 actes lus à 60 % de résolution (âges et hameaux douteux marqués [?]), 22 images, ordre 1.21. Pas encore de relecture à pleine résolution.
+
+## Fait et en ligne (17/12/2026) — recensement de 1891 de La Noë-Blanche
+
+- `noe-blanche-recensement-1891` (11 NUM 35202/12, 6 M 20212) : 1 261 habitants, 299 ménages, 45 images, ordre 3.15. Totaux identiques à la page de récapitulation (bourg 225, Sévrignac 180, population éparse 1 036). Orthographe non relue ; 53 lignes avec [?].
+- Les noms de hameaux sont lus en marge (écriture verticale) puis rapprochés de la liste de la récapitulation (vue 45) ; ceux suivis de [?] restent à confirmer (Tréhel, Le Plessis, La Cannetais, La Basse-Robert, La Brosse, etc.). Deux groupes distincts portent le nom Crélan.
+- Les 15 élèves de la vue 9 (numéros de maison et de ménage non répétés) sont rattachés au ménage 46 de la page précédente.
