@@ -1,5 +1,6 @@
 // Morceaux communs a toutes les pages : textes bilingues, en-tete HTML, barre du haut, pied de page.
 import { PROGRAMME, METHODE } from '../programme.mjs';
+import { NOEL, flocons } from './guirlande.mjs';
 
 // Langues du site : source unique (l'ordre est celui du selecteur FR / EN de la barre du haut).
 // prefixe : dossier de la version linguistique ; locale : langue et pays annonces aux reseaux sociaux
@@ -210,7 +211,7 @@ ${imageFond ? `<link rel="preload" href="${imageFond}" as="image" fetchpriority=
 <script type="application/ld+json">${JSON.stringify(graphe).replace(/</g, '\\u003c')}</script>
 </head>
 <body data-gtm="${PROGRAMME.idGoogleTagManager}">
-
+${NOEL ? flocons() : ''}
 <header class="barre" id="barre">
   <div class="conteneur">
     ${marque}
