@@ -52,7 +52,7 @@
    "prenom": "Marie",
    "age": "51",
    "profession": "chef, ouvrière",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 2,
    "lecture": "basse"
   },
@@ -129,7 +129,7 @@
    "prenom": "[Victor ?]",
    "age": "19",
    "profession": "domestique, laboureur",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 2,
    "lecture": "basse"
   },
@@ -173,7 +173,7 @@
    "prenom": "Jeanne",
    "age": "72",
    "profession": "chef, tailleuse",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 2,
    "lecture": "moyenne"
   },
@@ -228,7 +228,7 @@
    "prenom": "Julien",
    "age": "[53 ?]",
    "profession": "chef, ouvrier",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 2,
    "lecture": "basse"
   },
@@ -239,7 +239,7 @@
    "prenom": "Anne Marie",
    "age": "[65 ?]",
    "profession": "femme, ouvrière",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 2,
    "lecture": "basse"
   },
@@ -1614,7 +1614,7 @@
    "prenom": "Théodore",
    "age": "13",
    "profession": "fils, laboureur",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 6,
    "lecture": "basse"
   },
@@ -1625,7 +1625,7 @@
    "prenom": "Joséphine",
    "age": "20",
    "profession": "fille, laboureuse",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 6,
    "lecture": "moyenne"
   },
@@ -1757,7 +1757,7 @@
    "prenom": "Jules",
    "age": "32",
    "profession": "chef, [cultivateur ?]",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 7,
    "lecture": "moyenne"
   },
@@ -1856,7 +1856,7 @@
    "prenom": "Constant",
    "age": "[29 ?]",
    "profession": "domestique, [cultivateur ?]",
-   "naissance": "[Vosé ?]",
+   "naissance": "Ossé",
    "vue": 7,
    "lecture": "basse"
   },
