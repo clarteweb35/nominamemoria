@@ -811,7 +811,7 @@
    "prenom": "[Venée ?]",
    "age": "[40 ?]",
    "profession": "chef, cultivateur",
-   "naissance": "Vosé",
+   "naissance": "Ossé",
    "vue": 4,
    "lecture": "basse"
   },
@@ -910,7 +910,7 @@
    "prenom": "Julie",
    "age": "52",
    "profession": "femme, cultivateur",
-   "naissance": "Vosé",
+   "naissance": "Ossé",
    "vue": 4,
    "lecture": "moyenne"
   },
@@ -1097,7 +1097,7 @@
    "prenom": "Constant",
    "age": "34",
    "profession": "domestique, cultivateur",
-   "naissance": "Vosé",
+   "naissance": "Ossé",
    "vue": 5,
    "lecture": "moyenne"
   },
@@ -1119,7 +1119,7 @@
    "prenom": "Julie",
    "age": "29",
    "profession": "domestique, cultivateur",
-   "naissance": "Vosé",
+   "naissance": "Ossé",
    "vue": 5,
    "lecture": "moyenne"
   },
